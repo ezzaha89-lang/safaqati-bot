@@ -5,7 +5,7 @@ import urllib.error
 from datetime import datetime, timedelta
 from bs4 import BeautifulSoup
 
-SUPABASE_URL = "https://lovable.cloud"
+SUPABASE_URL = "https://supabase.co"
 SUPABASE_KEY = "sb_publishable_1Bsb_8TprfIKUTfo_9k15g_1sv4B8VP"
 
 MONTHS_FR = {
@@ -107,9 +107,7 @@ def push_to_supabase(tenders):
         "Content-Type": "application/json",
         "apikey": SUPABASE_KEY,
         "Prefer": "resolution=ignore-duplicates,return=minimal",
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
-        "Origin": "https://lovable.app",
-        "Referer": "https://lovable.app/"
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
     })
     try:
         with urllib.request.urlopen(req, timeout=20) as resp:
