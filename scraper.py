@@ -32,17 +32,18 @@ def fetch_tenders():
         for row in rows:
             cols = [c.get_text(" ", strip=True) for c in row.find_all("td")]
             if len(cols) >= 4:
-                ref_match = re.search(r"([A-Z0-9\-/]{4,40})", cols[0] + " " + cols[1])
-                ref = ref_match.group(1) if ref_match else f"AO-{abs(hash(cols[1])) % 100000}"
-                objet = cols[2] if len(cols[2]) > 10 else cols[1]
-                mo = cols[3] if len(cols) > 3 and cols[3] else "Administration Publique"
-                ville = cols[4] if len(cols) > 4 and cols[4] else "Maroc"
-                source = "bc" if "bc" in (cols[0] + cols[1]).lower() or "bon" in objet.lower() else "pmmp"
+                row_text = " ".join(cols)
+                ref_match = re.search(r"([A-Z0-9\-/]{4,40})", row_text)
+                ref = ref_match.group(1) if ref_match else f"AO-{abs(hash(row_text)) % 100000}"
+                objet = max(cols, key=len)
+                mo = cols[2] if len(cols) > 2 and cols[2] else "Administration Publique"
+                ville = cols[3] if len(cols) > 3 and cols[3] else "Maroc"
+                source = "bc" if ("bc" in row_text.lower() or "bon" in objet.lower()) else "pmmp"
 
-                date_match = re.search(r"(\d{2})/(\d{2})/(\d{4})", " ".join(cols))
+                date_match = re.search(r"(\d{2})/(\d{2})/(\d{4})", row_text)
                 deadline = f"{date_match.group(3)}-{date_match.group(2)}-{date_match.group(1)}" if date_match else default_deadline
 
-                if len(objet) > 8:
+                if len(objet) > 10:
                     tenders.append({
                         "reference": ref[:120],
                         "objet": objet[:1900],
@@ -70,7 +71,6 @@ def push_to_safaqati(tenders):
     with urllib.request.urlopen(req, timeout=20) as resp:
         print("Response:", resp.status, resp.read().decode("utf-8"))
 
-if _name_ == "_main_":
-    items = fetch_tenders()
-    print(f"Fetched {len(items)} tenders")
-    push_to_safaqati(items)
+items = fetch_tenders()
+print("Fetched tenders:", len(items))
+push_to_safaqati(items)
