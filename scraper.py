@@ -1,6 +1,7 @@
 import re
 import json
 import urllib.request
+import urllib.error
 from datetime import datetime, timedelta
 from bs4 import BeautifulSoup
 
@@ -12,14 +13,6 @@ MONTHS_FR = {
     "avr": "04", "mai": "05", "juin": "06", "juil": "07", "août": "08", "aout": "08",
     "sept": "09", "sep": "09", "oct": "10", "nov": "11", "déc": "12", "dec": "12"
 }
-
-def guess_category(text):
-    t = text.lower()
-    if any(k in t for k in ["travaux", "construction", "aménagement", "route", "bâtiment", "réhabilitation", "voirie", "assainissement"]):
-        return "travaux"
-    if any(k in t for k in ["fourniture", "achat", "acquisition", "matériel", "équipement", "vehicule", "informatique"]):
-        return "fournitures"
-    return "services"
 
 def parse_fr_date(text):
     m = re.search(r"(\d{1,2})\s+([a-zéû]+)\.?\s+(\d{4})", text.lower())
@@ -33,11 +26,12 @@ def parse_fr_date(text):
 
 def fetch_tenders():
     tenders = []
-    urls = [
-        "https://appeldoffres.ma/",
-        "https://appeldoffres.ma"
+    sources = [
+        ("https://appeldoffres.ma", "travaux"),
+        ("https://appeldoffres.ma", "fournitures"),
+        ("https://appeldoffres.ma", "services"),
     ]
-    for url in urls:
+    for url, cat in sources:
         try:
             req = urllib.request.Request(url, headers={
                 "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
@@ -47,20 +41,21 @@ def fetch_tenders():
                 html = resp.read().decode("utf-8", errors="ignore")
             soup = BeautifulSoup(html, "html.parser")
 
-            for h4 in soup.find_all(["h3", "h4"]):
-                objet = h4.get_text(" ", strip=True)
-                if len(objet) < 18 or "appels d'offres" in objet.lower():
+            for a in soup.find_all("a", href=True):
+                href = a["href"]
+                if "/marche/" not in href and "/appel-doffres/" not in href and "/consultation/" not in href:
                     continue
-                parent = h4.parent
-                block_text = parent.get_text(" | ", strip=True) if parent else objet
-                grand_text = parent.parent.get_text(" | ", strip=True) if (parent and parent.parent) else block_text
+                objet = a.get_text(" ", strip=True)
+                if len(objet) < 18:
+                    continue
+                card = a.parent.parent if (a.parent and a.parent.parent) else a.parent
+                card_text = card.get_text(" | ", strip=True) if card else objet
 
-                link_tag = h4.find("a") or (parent.find("a") if parent else None)
-                href = link_tag["href"] if (link_tag and link_tag.has_attr("href")) else ""
-                ref_m = re.search(r"([A-Z0-9\-/]{4,30})", href.split("/")[-1].upper())
-                ref = ref_m.group(1) if ref_m else f"AO-{abs(hash(objet)) % 900000 + 100000}"
+                slug = href.rstrip("/").split("/")[-1]
+                ref_m = re.search(r"([a-z0-9\-]{4,35})", slug, re.I)
+                ref = ref_m.group(1).upper() if ref_m else f"AO-{abs(hash(objet)) % 900000 + 100000}"
 
-                est_m = re.search(r"Estimation\s*:?\s*([\d\s.,]+)\s*DH", grand_text, re.I)
+                est_m = re.search(r"Estimation\s*:?\s*([\d\s.,]+)\s*(?:MAD|DH)", card_text, re.I)
                 estimation = None
                 if est_m:
                     num_clean = re.sub(r"[^\d]", "", est_m.group(1))
@@ -69,15 +64,15 @@ def fetch_tenders():
 
                 ville = "Maroc"
                 for v in ["Casablanca", "Rabat", "Berrechid", "Settat", "Marrakech", "Fès", "Tanger", "Agadir", "Meknès", "Oujda", "Kénitra", "Salé", "El Jadida", "Béni Mellal", "Nador", "Errachidia", "Safi", "Mohammedia", "Tétouan", "Laâyoune"]:
-                    if v.lower() in grand_text.lower():
+                    if v.lower() in card_text.lower():
                         ville = v
                         break
 
-                mo = "Administration / Établissement Public"
-                parts = [p.strip() for p in block_text.split("|") if p.strip() and p.strip() != objet]
-                for p in parts:
-                    if any(k in p.upper() for k in ["MINIST", "COMMUNE", "PROVINCE", "SOCIETE", "OFFICE", "ONCF", "ONEE", "DIRECTION", "AGENCE", "UNIVERSIT", "CHU", "SRM", "REGION"]):
-                        mo = p[:250]
+                mo = "Établissement Public"
+                for p in card_text.split("|"):
+                    p_clean = p.strip()
+                    if p_clean != objet and 5 < len(p_clean) < 140 and any(k in p_clean.upper() for k in ["MINIST", "COMMUNE", "PROVINCE", "SOCIETE", "OFFICE", "ONCF", "ONEE", "DIRECTION", "AGENCE", "UNIVERSIT", "CHU", "SRM", "REGION", "FACULTE", "ECOLE", "ANP", "ADM"]):
+                        mo = p_clean
                         break
 
                 tenders.append({
@@ -85,10 +80,10 @@ def fetch_tenders():
                     "objet": objet[:1900],
                     "maitre_ouvrage": mo,
                     "ville": ville,
-                    "category": guess_category(objet),
-                    "source": "bc" if "bon de commande" in grand_text.lower() else "pmmp",
+                    "category": cat,
+                    "source": "bc" if "bon de commande" in card_text.lower() else "pmmp",
                     "estimation_mad": estimation,
-                    "deadline_date": parse_fr_date(grand_text)
+                    "deadline_date": parse_fr_date(card_text)
                 })
         except Exception as e:
             print("Fetch error on", url, ":", e)
@@ -99,23 +94,25 @@ def fetch_tenders():
         if t["objet"] not in seen:
             seen.add(t["objet"])
             unique.append(t)
-    return unique[:40]
+    return unique[:45]
 
 def push_to_safaqati(tenders):
+    print("Total fetched tenders:", len(tenders))
     if not tenders:
-        print("No tenders found.")
         return
     payload = json.dumps({"tenders": tenders}).encode("utf-8")
     req = urllib.request.Request(API_URL, data=payload, method="POST", headers={
         "Content-Type": "application/json",
+        "Accept": "application/json",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
         "x-bot-secret": BOT_SECRET
     })
     try:
         with urllib.request.urlopen(req, timeout=20) as resp:
             print("API Success:", resp.status, resp.read().decode("utf-8"))
+    except urllib.error.HTTPError as e:
+        print("API HTTP Error:", e.code, e.read().decode("utf-8", errors="ignore"))
     except Exception as e:
         print("API Error:", e)
 
-items = fetch_tenders()
-print("Total fetched tenders:", len(items))
-push_to_safaqati(items)
+push_to_safaqati(fetch_tenders())
