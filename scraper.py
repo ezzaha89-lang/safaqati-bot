@@ -5,8 +5,8 @@ import urllib.error
 from datetime import datetime, timedelta
 from bs4 import BeautifulSoup
 
-API_URL = "https://lovable.app"
-BOT_SECRET = "SAFAQATI_BOT_2026"
+SUPABASE_URL = "https://lovable.cloud"
+SUPABASE_KEY = "sb_publishable_1Bsb_8TprfIKUTfo_9k15g_1sv4B8VP"
 
 MONTHS_FR = {
     "janv": "01", "jan": "01", "févr": "02", "fév": "02", "mars": "03", "mar": "03",
@@ -91,28 +91,29 @@ def fetch_tenders():
     seen = set()
     unique = []
     for t in tenders:
-        if t["objet"] not in seen:
+        if t["reference"] not in seen and t["objet"] not in seen:
+            seen.add(t["reference"])
             seen.add(t["objet"])
             unique.append(t)
     return unique[:45]
 
-def push_to_safaqati(tenders):
+def push_to_supabase(tenders):
     print("Total fetched tenders:", len(tenders))
     if not tenders:
         return
-    payload = json.dumps({"tenders": tenders}).encode("utf-8")
-    req = urllib.request.Request(API_URL, data=payload, method="POST", headers={
+    endpoint = f"{SUPABASE_URL}/rest/v1/tenders?on_conflict=reference"
+    payload = json.dumps(tenders).encode("utf-8")
+    req = urllib.request.Request(endpoint, data=payload, method="POST", headers={
         "Content-Type": "application/json",
-        "Accept": "application/json",
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
-        "x-bot-secret": BOT_SECRET
+        "apikey": SUPABASE_KEY,
+        "Prefer": "resolution=ignore-duplicates,return=minimal"
     })
     try:
         with urllib.request.urlopen(req, timeout=20) as resp:
-            print("API Success:", resp.status, resp.read().decode("utf-8"))
+            print("DB Insert Success! Status:", resp.status)
     except urllib.error.HTTPError as e:
-        print("API HTTP Error:", e.code, e.read().decode("utf-8", errors="ignore"))
+        print("DB HTTP Error:", e.code, e.read().decode("utf-8", errors="ignore"))
     except Exception as e:
-        print("API Error:", e)
+        print("DB Error:", e)
 
-push_to_safaqati(fetch_tenders())
+push_to_supabase(fetch_tenders())
