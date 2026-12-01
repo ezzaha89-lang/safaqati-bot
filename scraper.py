@@ -119,7 +119,6 @@ def fetch_results():
             page.goto("https://marchespublics.gov.ma", timeout=45000, wait_until="domcontentloaded")
             page.wait_for_timeout(3000)
 
-            # محاولة الضغط على زر البحث إذا كان موجوداً
             search_btn = page.locator("input[type='submit'][value*='Rechercher'], button:has-text('Rechercher')").first
             if search_btn.count() > 0:
                 search_btn.click()
@@ -149,7 +148,7 @@ def fetch_results():
                     ref = ref_m.group(1).strip() if ref_m else f"RES-{idx+1}-{datetime.utcnow().strftime('%Y%m%d')}"
 
                     obj_m = re.search(r"Objet\s*:?\s*([^\n\r]+)", body_text, re.I)
-                    objet = obj_m.group(1).strip() if obj_m else summary_text.split("\n")[:200]
+                    objet = obj_m.group(1).strip() if obj_m else summary_text.split("\n")[0][:200]
 
                     mo_m = re.search(r"(?:Organisme|Acheteur public|Maître d'ouvrage)\s*:?\s*([^\n\r]+)", body_text, re.I)
                     mo = mo_m.group(1).strip() if mo_m else "Administration Publique"
@@ -160,7 +159,6 @@ def fetch_results():
                     montant_m = re.search(r"(?:Montant attribué|Montant TTC|Montant de l'offre retenue|Montant)\s*:?\s*([\d\s.,]+\s*(?:MAD|DH|Dhs)?)", body_text, re.I)
                     montant = parse_amount(montant_m.group(1)) if montant_m else None
 
-                    # استخراج ترتيب الشركات المشاركة من الجداول الموجودة في صفحة النتيجة
                     classement = []
                     tables = page.locator("table")
                     for t_idx in range(tables.count()):
@@ -182,18 +180,20 @@ def fetch_results():
                                             "rang": len(classement) + 1,
                                             "entreprise": company[:150],
                                             "montant": offer_val,
-                                            "statut": "Fائز" if len(classement) == 0 else "مشارك"
+                                            "statut": "فائز" if len(classement) == 0 else "مشارك"
                                         })
                             if classement:
                                 break
 
                     if not attributaire and classement:
-                        attributaire = classement["entreprise"]
+                        attributaire = classement[0]["entreprise"]
                         if not montant:
-                            montant = classement["montant"]
+                            montant = classement[0]["montant"]
 
                     if attributaire or len(objet) > 10:
                         results.append({
                             "id": f"res-{idx}-{abs(hash(ref + objet)) % 100000}",
                             "reference": ref[:120],
                             "objet": objet[:1900],
+                            "maitre_ouvrage": mo[:250],
+                            "ville": "Maroc",
