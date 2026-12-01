@@ -1,12 +1,8 @@
 import re
 import json
-import subprocess
 import urllib.request
 from datetime import datetime, timedelta
 from bs4 import BeautifulSoup
-
-SUPABASE_URL = "https://lovable.cloud"
-SUPABASE_KEY = "sb_publishable_1Bsb_8TprfIKUTfo_9k15g_1sv4B8VP"
 
 MONTHS_FR = {
     "janv": "01", "jan": "01", "févr": "02", "fév": "02", "mars": "03", "mar": "03",
@@ -41,7 +37,7 @@ def fetch_tenders():
                 html = resp.read().decode("utf-8", errors="ignore")
             soup = BeautifulSoup(html, "html.parser")
 
-            for a in soup.find_all("a", href=True):
+            for idx, a in enumerate(soup.find_all("a", href=True)):
                 href = a["href"]
                 if "/marche/" not in href and "/appel-doffres/" not in href and "/consultation/" not in href:
                     continue
@@ -76,6 +72,7 @@ def fetch_tenders():
                         break
 
                 tenders.append({
+                    "id": f"auto-{idx}-{abs(hash(objet)) % 100000}",
                     "reference": ref[:120],
                     "objet": objet[:1900],
                     "maitre_ouvrage": mo,
@@ -83,7 +80,8 @@ def fetch_tenders():
                     "category": cat,
                     "source": "bc" if "bon de commande" in card_text.lower() else "pmmp",
                     "estimation_mad": estimation,
-                    "deadline_date": parse_fr_date(card_text)
+                    "deadline_date": parse_fr_date(card_text),
+                    "created_at": datetime.utcnow().isoformat() + "Z"
                 })
         except Exception as e:
             print("Fetch error on", url, ":", e)
@@ -97,25 +95,7 @@ def fetch_tenders():
             unique.append(t)
     return unique[:45]
 
-def push_to_supabase(tenders):
-    print("Total fetched tenders:", len(tenders))
-    if not tenders:
-        return
-    with open("tenders.json", "w", encoding="utf-8") as f:
-        json.dump(tenders, f, ensure_ascii=False)
-
-    endpoint = f"{SUPABASE_URL}/rest/v1/tenders?on_conflict=reference"
-    cmd = [
-        "curl", "-s",
-        "-w", "\nHTTP_STATUS:%{http_code}\n",
-        "-X", "POST", endpoint,
-        "-H", "Content-Type: application/json",
-        "-H", f"apikey: {SUPABASE_KEY}",
-        "-H", "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
-        "-H", "Prefer: resolution=ignore-duplicates,return=minimal",
-        "-d", "@tenders.json"
-    ]
-    res = subprocess.run(cmd, capture_output=True, text=True)
-    print(res.stdout)
-
-push_to_supabase(fetch_tenders())
+items = fetch_tenders()
+print("Saved tenders to JSON:", len(items))
+with open("tenders.json", "w", encoding="utf-8") as f:
+    json.dump(items, f, ensure_ascii=False, indent=2)
