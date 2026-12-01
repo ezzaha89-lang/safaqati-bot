@@ -48,8 +48,9 @@ def fetch_results():
     try:
         with sync_playwright() as p:
             browser = p.chromium.launch(headless=True)
-            page = browser.new_page(user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/122.0.0.0")
-            page.goto("https://marchespublics.gov.ma", timeout=45000)
+            ctx = browser.new_context(ignore_https_errors=True, user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/122.0.0.0")
+            page = ctx.new_page()
+            page.goto("https://marchespublics.gov.ma", timeout=45000, wait_until="domcontentloaded")
             page.wait_for_timeout(3000)
             btn = page.locator("input[type='submit'][value*='Rechercher'], button:has-text('Rechercher')").first
             if btn.count() > 0:
@@ -61,16 +62,16 @@ def fetch_results():
                 a = row.locator("a").first
                 href = a.get_attribute("href") if a.count() > 0 else ""
                 if href and not href.startswith("http"): href = "https://marchespublics.gov.ma" + href.lstrip("/")
-                if "marchespublics.gov.ma" in href: links.append((href, row.inner_text()))
+                if "www.marchespublics.gov.ma" in href: links.append((href, row.inner_text()))
             for idx, (url, summ) in enumerate(links):
                 try:
-                    page.goto(url, timeout=30000)
+                    page.goto(url, timeout=30000, wait_until="domcontentloaded")
                     page.wait_for_timeout(2000)
                     body = page.locator("body").inner_text()
-                    ref = (re.search(r"Référence\s*:?\s*([^\n\r]+)", body, re.I) or [None, f"RES-{idx+1}"])[1].strip()
-                    obj = (re.search(r"Objet\s*:?\s*([^\n\r]+)", body, re.I) or [None, summ.split("\n")[0]])[1].strip()
-                    mo = (re.search(r"(?:Organisme|Acheteur public)\s*:?\s*([^\n\r]+)", body, re.I) or [None, "Administration Publique"])[1].strip()
-                    attr = (re.search(r"(?:Attributaire|Titulaire|Entreprise retenue)\s*:?\s*([^\n\r]+)", body, re.I) or [None, ""])[1].strip()
+                    ref = (re.search(r"Référence\s*:?\s*([^\n\r]+)", body, re.I) or [None, f"RES-{idx+1}"]).strip()
+                    obj = (re.search(r"Objet\s*:?\s*([^\n\r]+)", body, re.I) or [None, summ.split("\n")]).strip()
+                    mo = (re.search(r"(?:Organisme|Acheteur public)\s*:?\s*([^\n\r]+)", body, re.I) or [None, "Administration Publique"]).strip()
+                    attr = (re.search(r"(?:Attributaire|Titulaire|Entreprise retenue)\s*:?\s*([^\n\r]+)", body, re.I) or [None, ""]).strip()
                     mnt_m = re.search(r"(?:Montant attribué|Montant TTC|Montant)\s*:?\s*([\d\s.,]+\s*(?:MAD|DH)?)", body, re.I)
                     mnt = parse_num(mnt_m.group(1)) if mnt_m else None
                     classement = []
@@ -85,7 +86,7 @@ def fetch_results():
                                     if len(comp) > 2: classement.append({"rang":len(classement)+1,"entreprise":comp[:150],"montant":val,"statut":"فائز" if not classement else "مشارك"})
                             if classement: break
                     if not attr and classement:
-                        attr, mnt = classement[0]["entreprise"], mnt or classement[0]["montant"]
+                        attr, mnt = classement["entreprise"], mnt or classement["montant"]
                     results.append({"id":f"res-{idx}-{abs(hash(ref+obj))%100000}","reference":ref[:120],"objet":obj[:1900],"maitre_ouvrage":mo[:250],"ville":"Maroc","attributaire":attr[:200] or "قيد التحديث","montant_attribue":mnt,"date_attribution":datetime.utcnow().strftime("%Y-%m-%d"),"classement":classement,"source_url":url})
                 except Exception as e: print("Detail err:", e)
             browser.close()
