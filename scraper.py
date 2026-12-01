@@ -1,7 +1,6 @@
 import re, json, urllib.request
 from datetime import datetime, timedelta
 from bs4 import BeautifulSoup
-from playwright.sync_api import sync_playwright
 
 MONTHS = {"janv":"01","jan":"01","févr":"02","fév":"02","mars":"03","mar":"03","avr":"04","mai":"05","juin":"06","juil":"07","août":"08","aout":"08","sept":"09","sep":"09","oct":"10","nov":"11","déc":"12","dec":"12"}
 
@@ -44,54 +43,55 @@ def fetch_tenders():
     return tenders[:45]
 
 def fetch_results():
-    results = []
-    try:
-        with sync_playwright() as p:
-            browser = p.chromium.launch(headless=True)
-            ctx = browser.new_context(ignore_https_errors=True, user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/122.0.0.0")
-            page = ctx.new_page()
-            page.goto("https://marchespublics.gov.ma", timeout=45000, wait_until="domcontentloaded")
-            page.wait_for_timeout(3000)
-            btn = page.locator("input[type='submit'][value*='Rechercher'], button:has-text('Rechercher')").first
-            if btn.count() > 0:
-                btn.click()
-                page.wait_for_timeout(4000)
-            links = []
-            for i in range(min(page.locator("table tbody tr").count(), 12)):
-                row = page.locator("table tbody tr").nth(i)
-                a = row.locator("a").first
-                href = a.get_attribute("href") if a.count() > 0 else ""
-                if href and not href.startswith("http"): href = "https://marchespublics.gov.ma" + href.lstrip("/")
-                if "www.marchespublics.gov.ma" in href: links.append((href, row.inner_text()))
-            for idx, (url, summ) in enumerate(links):
-                try:
-                    page.goto(url, timeout=30000, wait_until="domcontentloaded")
-                    page.wait_for_timeout(2000)
-                    body = page.locator("body").inner_text()
-                    ref = (re.search(r"Référence\s*:?\s*([^\n\r]+)", body, re.I) or [None, f"RES-{idx+1}"]).strip()
-                    obj = (re.search(r"Objet\s*:?\s*([^\n\r]+)", body, re.I) or [None, summ.split("\n")]).strip()
-                    mo = (re.search(r"(?:Organisme|Acheteur public)\s*:?\s*([^\n\r]+)", body, re.I) or [None, "Administration Publique"]).strip()
-                    attr = (re.search(r"(?:Attributaire|Titulaire|Entreprise retenue)\s*:?\s*([^\n\r]+)", body, re.I) or [None, ""]).strip()
-                    mnt_m = re.search(r"(?:Montant attribué|Montant TTC|Montant)\s*:?\s*([\d\s.,]+\s*(?:MAD|DH)?)", body, re.I)
-                    mnt = parse_num(mnt_m.group(1)) if mnt_m else None
-                    classement = []
-                    for t in range(page.locator("table").count()):
-                        tbl = page.locator("table").nth(t)
-                        if any(k in tbl.inner_text().lower() for k in ["concurrent","soumissionnaire","entreprise","offre","classement"]):
-                            for r in range(1, min(tbl.locator("tr").count(), 15)):
-                                cells = [c.strip() for c in tbl.locator("tr").nth(r).locator("td, th").all_inner_texts() if c.strip()]
-                                if len(cells) >= 2:
-                                    comp = max(cells, key=lambda x: len(x) if not re.match(r"^[\d\s.,]+$", x) else 0)
-                                    val = next((parse_num(c) for c in cells if re.search(r"\d{3,}", c) and parse_num(c)), None)
-                                    if len(comp) > 2: classement.append({"rang":len(classement)+1,"entreprise":comp[:150],"montant":val,"statut":"فائز" if not classement else "مشارك"})
-                            if classement: break
-                    if not attr and classement:
-                        attr, mnt = classement["entreprise"], mnt or classement["montant"]
-                    results.append({"id":f"res-{idx}-{abs(hash(ref+obj))%100000}","reference":ref[:120],"objet":obj[:1900],"maitre_ouvrage":mo[:250],"ville":"Maroc","attributaire":attr[:200] or "قيد التحديث","montant_attribue":mnt,"date_attribution":datetime.utcnow().strftime("%Y-%m-%d"),"classement":classement,"source_url":url})
-                except Exception as e: print("Detail err:", e)
-            browser.close()
-    except Exception as e: print("Results err:", e)
-    return results
+    results, seen = [], set()
+    sources = [
+        "https://avismaroc.com",
+        "https://avismaroc.com",
+        "https://marches-publics.info"
+    ]
+    for url in sources:
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/122.0.0.0"})
+            html = urllib.request.urlopen(req, timeout=25).read().decode("utf-8", "ignore")
+            soup = BeautifulSoup(html, "html.parser")
+            for idx, item in enumerate(soup.select("article, .post, .item, tr, .entry")):
+                txt = item.get_text(" | ", strip=True)
+                if len(txt) < 40 or not any(k in txt.lower() for k in ["attributaire", "résultat", "attribution", "adjudicataire", "retenu", "ouvert"]):
+                    continue
+                title_el = item.find(["h2", "h3", "h4", "a"])
+                objet = title_el.get_text(" ", strip=True) if title_el else txt[:180]
+                if len(objet) < 15 or objet in seen:
+                    continue
+                seen.add(objet)
+
+                ref_m = re.search(r"(?:N°|Réf|AO)\s*:?\s*([A-Z0-9\-/]{3,30})", txt, re.I)
+                ref = ref_m.group(1) if ref_m else f"RES-{abs(hash(objet))%900000+100000}"
+
+                attr_m = re.search(r"(?:Attributaire|Titulaire|Entreprise|Société)\s*:?\s*([^|\n\r]{3,120})", txt, re.I)
+                attr = attr_m.group(1).strip() if attr_m else "Voir détail PV"
+
+                mnt_m = re.search(r"(?:Montant|Prix|Offre)\s*:?\s*([\d\s.,]+\s*(?:MAD|DH|Dhs)?)", txt, re.I)
+                mnt = parse_num(mnt_m.group(1)) if mnt_m else None
+
+                ville = next((v for v in ["Casablanca","Rabat","Berrechid","Settat","Marrakech","Fès","Tanger","Agadir","Meknès","Oujda","Kénitra","Salé","El Jadida","Béni Mellal","Nador","Safi","Mohammedia","Tétouan"] if v.lower() in txt.lower()), "Maroc")
+                link_el = item.find("a", href=True)
+                src_url = link_el["href"] if link_el else url
+
+                results.append({
+                    "id": f"res-{idx}-{abs(hash(objet))%100000}",
+                    "reference": ref[:120],
+                    "objet": objet[:1900],
+                    "maitre_ouvrage": "Administration / Établissement Public",
+                    "ville": ville,
+                    "attributaire": attr[:200],
+                    "montant_attribue": mnt,
+                    "date_attribution": datetime.utcnow().strftime("%Y-%m-%d"),
+                    "classement": [{"rang": 1, "entreprise": attr[:150], "montant": mnt, "statut": "فائز"}] if attr != "Voir détail PV" else [],
+                    "source_url": src_url
+                })
+        except Exception as e:
+            print("Source err on", url, ":", e)
+    return results[:30]
 
 t = fetch_tenders()
 print("Saved tenders:", len(t))
