@@ -1,11 +1,11 @@
 import re
 import json
+import subprocess
 import urllib.request
-import urllib.error
 from datetime import datetime, timedelta
 from bs4 import BeautifulSoup
 
-SUPABASE_URL = "https://supabase.co"
+SUPABASE_URL = "https://lovable.cloud"
 SUPABASE_KEY = "sb_publishable_1Bsb_8TprfIKUTfo_9k15g_1sv4B8VP"
 
 MONTHS_FR = {
@@ -97,33 +97,25 @@ def fetch_tenders():
             unique.append(t)
     return unique[:45]
 
-def send_post(url, payload, headers):
-    req = urllib.request.Request(url, data=payload, method="POST", headers=headers)
-    try:
-        with urllib.request.urlopen(req, timeout=20) as resp:
-            print("DB Insert Success! Status:", resp.status)
-    except urllib.error.HTTPError as e:
-        if e.code in (301, 302, 307, 308) and e.headers.get("Location"):
-            new_url = e.headers.get("Location")
-            print("Redirecting to:", new_url)
-            send_post(new_url, payload, headers)
-        else:
-            print("DB HTTP Error:", e.code, e.read().decode("utf-8", errors="ignore"))
-    except Exception as e:
-        print("DB Error:", e)
-
 def push_to_supabase(tenders):
     print("Total fetched tenders:", len(tenders))
     if not tenders:
         return
+    with open("tenders.json", "w", encoding="utf-8") as f:
+        json.dump(tenders, f, ensure_ascii=False)
+
     endpoint = f"{SUPABASE_URL}/rest/v1/tenders?on_conflict=reference"
-    payload = json.dumps(tenders).encode("utf-8")
-    headers = {
-        "Content-Type": "application/json",
-        "apikey": SUPABASE_KEY,
-        "Prefer": "resolution=ignore-duplicates,return=minimal",
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-    }
-    send_post(endpoint, payload, headers)
+    cmd = [
+        "curl", "-s",
+        "-w", "\nHTTP_STATUS:%{http_code}\n",
+        "-X", "POST", endpoint,
+        "-H", "Content-Type: application/json",
+        "-H", f"apikey: {SUPABASE_KEY}",
+        "-H", "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+        "-H", "Prefer: resolution=ignore-duplicates,return=minimal",
+        "-d", "@tenders.json"
+    ]
+    res = subprocess.run(cmd, capture_output=True, text=True)
+    print(res.stdout)
 
 push_to_supabase(fetch_tenders())
