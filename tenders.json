@@ -1,6 +1,6 @@
 [
   {
-    "id": "auto-21-98962",
+    "id": "auto-21-1129",
     "reference": "LOCATION-DU-SOUK-HEBDOMADAIRE-DE-LA",
     "objet": "Ouvert Services généraux Dans 21 jours Location du Souk hebdomadaire de la commune d’Ourika Al Haouz Clôture 29 décembre 2026",
     "maitre_ouvrage": "Location du Souk hebdomadaire de la commune d’Ourika",
@@ -9,10 +9,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-29",
-    "created_at": "2026-12-08T01:05:27.009733Z"
+    "created_at": "2026-12-08T05:03:57.078842Z"
   },
   {
-    "id": "auto-22-13725",
+    "id": "auto-22-43499",
     "reference": "GESTION-DES-STATIONS-DE-POMPAGE-D-A",
     "objet": "Ouvert VRD & voirie Dans 21 jours Gestion des stations de pompage d'assainissement CHAALA et SAADA relevant de la Direction Provinciale de Nador Nador Clôture 29 décembre 2026",
     "maitre_ouvrage": "Location du Souk hebdomadaire de la commune d’Ourika",
@@ -21,10 +21,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-29",
-    "created_at": "2026-12-08T01:05:27.009820Z"
+    "created_at": "2026-12-08T05:03:57.078950Z"
   },
   {
-    "id": "auto-43-47735",
+    "id": "auto-43-132",
     "reference": "ELECTRIFICATION-2EME-1ERE-CATEGORIE",
     "objet": "Electrification 2ème/1ere catégorie de la station de reprise du réservoir de l’agropole de la commune Madagh – Province Berkane –",
     "maitre_ouvrage": "Établissement Public",
@@ -33,10 +33,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-28",
-    "created_at": "2026-12-08T01:05:27.009897Z"
+    "created_at": "2026-12-08T05:03:57.079039Z"
   },
   {
-    "id": "auto-44-90825",
+    "id": "auto-44-35624",
     "reference": "ELECTRIFICATION-2EME-1ERE-CATEGORIE",
     "objet": "Télécharger le DCE",
     "maitre_ouvrage": "Electrification 2ème/1ere catégorie de la station de reprise du réservoir de l’agropole de la commune Madagh – Province Berkane –",
@@ -45,10 +45,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-30",
-    "created_at": "2026-12-08T01:05:27.009972Z"
+    "created_at": "2026-12-08T05:03:57.079138Z"
   },
   {
-    "id": "auto-46-72148",
+    "id": "auto-46-92394",
     "reference": "RENFORCEMENT-RESEAU-BT-AU-QUARTIER-",
     "objet": "Renforcement réseau BT au quartier HOUAR - Province de Berkane -",
     "maitre_ouvrage": "Établissement Public",
@@ -57,10 +57,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-28",
-    "created_at": "2026-12-08T01:05:27.010003Z"
+    "created_at": "2026-12-08T05:03:57.079181Z"
   },
   {
-    "id": "auto-49-82814",
+    "id": "auto-49-31770",
     "reference": "ELECTRIFICATION-HTA-BT-DES-LOTS-NON",
     "objet": "Électrification HTA/BT des lots non électrifiés du lotissement HAKAMAT, situé au centre de la Commune d’Aït'Ikkou (Province de Khémisset).",
     "maitre_ouvrage": "Établissement Public",
@@ -69,10 +69,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-28",
-    "created_at": "2026-12-08T01:05:27.010041Z"
+    "created_at": "2026-12-08T05:03:57.079235Z"
   },
   {
-    "id": "auto-52-47660",
+    "id": "auto-52-10858",
     "reference": "LA-GESTION-DELEGUEE-DU-SOUK-HEBDOMA",
     "objet": "La gestion déléguée du souk hebdomadaire de la commune territoriale de Guigou et la réalisation des travaux relatif à l’aménagements de ses annexes.",
     "maitre_ouvrage": "Établissement Public",
@@ -81,10 +81,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-28",
-    "created_at": "2026-12-08T01:05:27.010081Z"
+    "created_at": "2026-12-08T05:03:57.079294Z"
   },
   {
-    "id": "auto-56-66519",
+    "id": "auto-56-93033",
     "reference": "TRAVAUX-DE-CONSTRUCTION-DU-STADE-HA",
     "objet": "Travaux de construction du stade hassan ii a fes. lot n°2 : ascenseurs, monte-charges.",
     "maitre_ouvrage": "Établissement Public",
@@ -93,10 +93,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-28",
-    "created_at": "2026-12-08T01:05:27.010111Z"
+    "created_at": "2026-12-08T05:03:57.079356Z"
   },
   {
-    "id": "auto-60-87743",
+    "id": "auto-60-79313",
     "reference": "GROS-TRAVAUX-DE-MAINTENANCE-DES-VOI",
     "objet": "Gros travaux de maintenance des voiries urbaines a la commune de selouane - province de nador -",
     "maitre_ouvrage": "Établissement Public",
@@ -105,10 +105,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-28",
-    "created_at": "2026-12-08T01:05:27.010136Z"
+    "created_at": "2026-12-08T05:03:57.079392Z"
   },
   {
-    "id": "auto-64-49766",
+    "id": "auto-64-12607",
     "reference": "PRESTATION-D-IMPRESSION-DE-PAPETERI",
     "objet": "Prestation d'impression de papeterie personnalisée et d'imprimés'au profit de l'AMMC",
     "maitre_ouvrage": "Établissement Public",
@@ -117,10 +117,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-28",
-    "created_at": "2026-12-08T01:05:27.010168Z"
+    "created_at": "2026-12-08T05:03:57.079433Z"
   },
   {
-    "id": "auto-67-93630",
+    "id": "auto-67-27883",
     "reference": "ACQUISITION-DE-DEUX-CHARIOTS-ELEVAT",
     "objet": "Acquisition de deux chariots élévateurs pour le compte de la SRM-ORI",
     "maitre_ouvrage": "Établissement Public",
@@ -129,10 +129,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-28",
-    "created_at": "2026-12-08T01:05:27.010193Z"
+    "created_at": "2026-12-08T05:03:57.079469Z"
   },
   {
-    "id": "auto-70-59413",
+    "id": "auto-70-84623",
     "reference": "L-ACQUISITION-DES-EQUIPEMENTS-DE-CO",
     "objet": "L’acquisition des équipements de couchage (Couvertures polaires) destinés'aux plateformes régionales de réserves de première nécessité (lot unique).",
     "maitre_ouvrage": "Établissement Public",
@@ -141,10 +141,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-28",
-    "created_at": "2026-12-08T01:05:27.010229Z"
+    "created_at": "2026-12-08T05:03:57.079518Z"
   },
   {
-    "id": "auto-73-37903",
+    "id": "auto-73-564",
     "reference": "FOURNITURE-D-HUILES-POUR-LES-INSTAL",
     "objet": "Fourniture d’huiles pour les installations de la chaufferie de la Direction Exploitation Mohammedia",
     "maitre_ouvrage": "Établissement Public",
@@ -153,10 +153,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-28",
-    "created_at": "2026-12-08T01:05:27.010257Z"
+    "created_at": "2026-12-08T05:03:57.079559Z"
   },
   {
-    "id": "auto-76-84775",
+    "id": "auto-76-94874",
     "reference": "ACQUISITION-DE-TELEVISEURS-AU-PROFI",
     "objet": "Acquisition de téléviseurs au profit du nouvel hôpital ibn sina Relevant du GST-RSK",
     "maitre_ouvrage": "Établissement Public",
@@ -165,10 +165,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-28",
-    "created_at": "2026-12-08T01:05:27.010284Z"
+    "created_at": "2026-12-08T05:03:57.079602Z"
   },
   {
-    "id": "auto-79-66306",
+    "id": "auto-79-6875",
     "reference": "ACHAT-D-UN-CAISSON-HYPERBARE-MULTIP",
     "objet": "Achat d’un caisson hyperbare multiplace (six (06) places plus deux (02) places), destiné aux besoins pédagogiques de formation initiale et continue, au profit des stagiaires, formateurs et professionnels de la plongée sous-marine, y compris sa livraison, son installation et sa mise en service, dispensée par le centre multidisciplinaire de formation dans les métiers de la mer d’al hoceima, relevant du ministère délégué auprès du ministre de l’agriculture, de la pêche maritime et de la souveraineté alimentaire, chargé de la pêche maritime, en lot unique.",
     "maitre_ouvrage": "Établissement Public",
@@ -177,10 +177,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-28",
-    "created_at": "2026-12-08T01:05:27.010367Z"
+    "created_at": "2026-12-08T05:03:57.079716Z"
   },
   {
-    "id": "auto-83-62376",
+    "id": "auto-83-78519",
     "reference": "ACQUISITION-ET-ACTUALISATION-DU-LOG",
     "objet": "Acquisition et actualisation du logiciel CYMDIST pour le compte de la SRM-ORI",
     "maitre_ouvrage": "Établissement Public",
@@ -189,10 +189,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-28",
-    "created_at": "2026-12-08T01:05:27.010388Z"
+    "created_at": "2026-12-08T05:03:57.079749Z"
   },
   {
-    "id": "auto-86-9192",
+    "id": "auto-86-20399",
     "reference": "PRESTATION-DE-MAINTENANCE-ET-ASSIST",
     "objet": "Prestation de maintenance et assistance / support du logiciel de gestion des campagnes publicitaires des supports TV et Radio de la SNRT.",
     "maitre_ouvrage": "Établissement Public",
@@ -201,10 +201,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-28",
-    "created_at": "2026-12-08T01:05:27.010411Z"
+    "created_at": "2026-12-08T05:03:57.079783Z"
   },
   {
-    "id": "auto-89-14159",
+    "id": "auto-89-70608",
     "reference": "ACQUISITION-DES-CONSOMMABLES-INFORM",
     "objet": "Acquisition des consommables informatiques pour la direction du port de casablanca et région (dpcr)",
     "maitre_ouvrage": "Établissement Public",
@@ -213,10 +213,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-28",
-    "created_at": "2026-12-08T01:05:27.010446Z"
+    "created_at": "2026-12-08T05:03:57.079812Z"
   },
   {
-    "id": "auto-92-33472",
+    "id": "auto-92-18390",
     "reference": "L-ACQUISITION-DE-MATERIEL-INFORMATI",
     "objet": "L’Acquisition de matériel informatique pour l'Établissement de Coopération Intercommunale « Achamal Al Gharbi »",
     "maitre_ouvrage": "Établissement Public",
@@ -225,10 +225,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-28",
-    "created_at": "2026-12-08T01:05:27.010484Z"
+    "created_at": "2026-12-08T05:03:57.079856Z"
   },
   {
-    "id": "auto-95-44764",
+    "id": "auto-95-23814",
     "reference": "ACQUISITION-DE-MATERIEL-INFORMATIQU",
     "objet": "Acquisition de matériel informatique au profit du conseil provincial d’Azilal.",
     "maitre_ouvrage": "Établissement Public",
@@ -237,10 +237,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-28",
-    "created_at": "2026-12-08T01:05:27.010510Z"
+    "created_at": "2026-12-08T05:03:57.079893Z"
   },
   {
-    "id": "auto-98-23591",
+    "id": "auto-98-62441",
     "reference": "L-ACQUISITION-DES-LICENCES-DU-LOGIC",
     "objet": "L'acquisition des licences du logiciel Microsoft Office pour le compte de la Trésorerie Générale du Royaume, en lot unique.",
     "maitre_ouvrage": "Établissement Public",
@@ -249,10 +249,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-28",
-    "created_at": "2026-12-08T01:05:27.010542Z"
+    "created_at": "2026-12-08T05:03:57.079937Z"
   },
   {
-    "id": "auto-102-82547",
+    "id": "auto-102-90940",
     "reference": "LOCATION-DU-SOUK-HEBDOMADAIRE-DE-LA",
     "objet": "Location du Souk hebdomadaire de la commune d’Ourika",
     "maitre_ouvrage": "Établissement Public",
@@ -261,10 +261,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-28",
-    "created_at": "2026-12-08T01:05:27.010566Z"
+    "created_at": "2026-12-08T05:03:57.079972Z"
   },
   {
-    "id": "auto-105-87755",
+    "id": "auto-105-54942",
     "reference": "AFFERMAGE-DE-L-ABATTOIR-DE-LA-COMMU",
     "objet": "Affermage de l'abattoir de la commune ras ain rhamna pour l'annee 2027",
     "maitre_ouvrage": "Établissement Public",
@@ -273,10 +273,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-28",
-    "created_at": "2026-12-08T01:05:27.010586Z"
+    "created_at": "2026-12-08T05:03:57.080001Z"
   },
   {
-    "id": "auto-108-96948",
+    "id": "auto-108-45681",
     "reference": "LOCATION-DU-SOUK-HEBDOMADAIRE-DE-SI",
     "objet": "Location du souk hebdomadaire de sidi bettache pour 2027",
     "maitre_ouvrage": "Établissement Public",
@@ -285,10 +285,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-28",
-    "created_at": "2026-12-08T01:05:27.010604Z"
+    "created_at": "2026-12-08T05:03:57.080028Z"
   },
   {
-    "id": "auto-111-69142",
+    "id": "auto-111-98243",
     "reference": "LOCATION-DE-PARKINGS-POUR-VOITURES-",
     "objet": "Location de parkings pour voitures, camions, Motos et vélos De la communauté Ourika « lot 1 : du station n° 1 jusqu’à station n°5 »",
     "maitre_ouvrage": "Établissement Public",
@@ -297,10 +297,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-28",
-    "created_at": "2026-12-08T01:05:27.010641Z"
+    "created_at": "2026-12-08T05:03:57.080078Z"
   },
   {
-    "id": "auto-114-36557",
+    "id": "auto-114-89169",
     "reference": "LE-SERVICE-DE-NETTOIEMENT-DES-VOIES",
     "objet": "Le service de nettoiement des voies, parking et places urbaines ; elimination des points noire et evacuation du sable eolien, collecte des ordures menageres, de la commune d’el-ouatia province de tan-tan",
     "maitre_ouvrage": "Établissement Public",
@@ -309,10 +309,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-28",
-    "created_at": "2026-12-08T01:05:27.010683Z"
+    "created_at": "2026-12-08T05:03:57.080135Z"
   },
   {
-    "id": "auto-117-15039",
+    "id": "auto-117-82026",
     "reference": "LOCATION-DES-BIENS-COMMUNAUX-Q0X-10",
     "objet": "Location des biens communaux",
     "maitre_ouvrage": "Établissement Public",
@@ -321,10 +321,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-28",
-    "created_at": "2026-12-08T01:05:27.010702Z"
+    "created_at": "2026-12-08T05:03:57.080162Z"
   },
   {
-    "id": "auto-121-65287",
+    "id": "auto-121-76396",
     "reference": "PRESTATIONS-DE-GARDIENNAGE-ET-DE-SU",
     "objet": "Prestations de gardiennage et de surveillance des locaux de la societe al omrane tanger – tetouan – al hoceima et de ses agences territoriales",
     "maitre_ouvrage": "Établissement Public",
@@ -333,10 +333,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-28",
-    "created_at": "2026-12-08T01:05:27.010728Z"
+    "created_at": "2026-12-08T05:03:57.080200Z"
   },
   {
-    "id": "auto-124-75263",
+    "id": "auto-124-48229",
     "reference": "LA-REALISATION-DES-PRESTATIONS-DE-G",
     "objet": "La realisation des prestations de gardiennage et de surveillance des locaux de la commune d’el jadida",
     "maitre_ouvrage": "Établissement Public",
@@ -345,10 +345,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-28",
-    "created_at": "2026-12-08T01:05:27.010755Z"
+    "created_at": "2026-12-08T05:03:57.080238Z"
   },
   {
-    "id": "auto-127-26363",
+    "id": "auto-127-4392",
     "reference": "GESTION-ET-SURVEILLANCE-DES-OUVRAGE",
     "objet": "Gestion et surveillance des ouvrages de production d’eau potable relevant de l’unité de production Nord Agadir du secteur de production Agadir Inezgane",
     "maitre_ouvrage": "Établissement Public",
@@ -357,10 +357,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-28",
-    "created_at": "2026-12-08T01:05:27.010782Z"
+    "created_at": "2026-12-08T05:03:57.080275Z"
   },
   {
-    "id": "auto-130-57538",
+    "id": "auto-130-79228",
     "reference": "PRESTATION-DE-SECURITE-ET-DE-SURVEI",
     "objet": "Prestation de securite et de surveillance des infrastructures sportives relevant de la region rabat sale kenitra.",
     "maitre_ouvrage": "Établissement Public",
@@ -369,10 +369,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-28",
-    "created_at": "2026-12-08T01:05:27.010802Z"
+    "created_at": "2026-12-08T05:03:57.080301Z"
   },
   {
-    "id": "auto-133-99006",
+    "id": "auto-133-9012",
     "reference": "PRESTATIONS-DE-GARDIENNAGE-DES-SITE",
     "objet": "Prestations de gardiennage des sites gérés par la Société Casablanca Baïa Pour le compte de la commune de Casablanca",
     "maitre_ouvrage": "Établissement Public",
@@ -381,10 +381,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-28",
-    "created_at": "2026-12-08T01:05:27.010823Z"
+    "created_at": "2026-12-08T05:03:57.080368Z"
   },
   {
-    "id": "auto-136-23013",
+    "id": "auto-136-92760",
     "reference": "PRESTATIONS-DE-GARDIENNAGE-SURVEILL",
     "objet": "Prestations de gardiennage, surveillance et de maintenance des equipements publics sportifs, hydrauliques et sanitaires de la ville de dakhla",
     "maitre_ouvrage": "Établissement Public",
@@ -393,6 +393,6 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-28",
-    "created_at": "2026-12-08T01:05:27.010847Z"
+    "created_at": "2026-12-08T05:03:57.080410Z"
   }
 ]
