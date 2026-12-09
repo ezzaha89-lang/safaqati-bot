@@ -1,186 +1,198 @@
 [
   {
-    "id": "auto-21-61993",
-    "reference": "ACHAT-DE-RAMES-DE-PAPIER-POUR-NOUVE",
-    "objet": "Ouvert Fournitures Dans 2 jours Achat de rames de papier pour nouveaux établissements relèvent de l’Université Ibn Zohr. Agadir Clôture 11 décembre 2026",
-    "maitre_ouvrage": "Achat de rames de papier pour nouveaux établissements relèvent de l’Université Ibn Zohr.",
-    "ville": "Agadir",
-    "category": "travaux",
-    "source": "pmmp",
-    "estimation_mad": null,
-    "deadline_date": "2026-12-11",
-    "created_at": "2026-12-09T09:52:52.230780Z"
-  },
-  {
-    "id": "auto-22-31226",
-    "reference": "ACHAT-DE-CONSOMMABLES-ET-D-ACCESSOI",
-    "objet": "Ouvert Informatique & digital Dans 2 jours Achat de consommables et d’accessoires pour le matériel informatique pour les nouveaux établissements relèvent de l’Université Ibn Zohr. Agadir Clôture 11 décembre 2026",
-    "maitre_ouvrage": "Achat de rames de papier pour nouveaux établissements relèvent de l’Université Ibn Zohr.",
-    "ville": "Agadir",
-    "category": "travaux",
-    "source": "pmmp",
-    "estimation_mad": null,
-    "deadline_date": "2026-12-11",
-    "created_at": "2026-12-09T09:52:52.230883Z"
-  },
-  {
-    "id": "auto-43-27851",
-    "reference": "FOURNITURE-ET-INSTALLATION-DES-EQUI",
-    "objet": "Fourniture et installation des equipements muséographique et scénographiques du musee timitar de la ville d’agadir",
+    "id": "auto-21-13906",
+    "reference": "ACHAT-DE-CAFETIERE-POUR-LES-BESOINS",
+    "objet": "Ouvert Fournitures Dans 5 jours ACHAT DE CAFETIERE POUR LES BESOINS DE L'ECOLE (SALLES DE RÉUNION - BUREAU DU DIRECTEUR & DIRECTEUR ADJOINT) Oujda Clôture 14 décembre 2026",
     "maitre_ouvrage": "Établissement Public",
     "ville": "Agadir",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2026-12-29",
-    "created_at": "2026-12-09T09:52:52.230955Z"
+    "deadline_date": "2026-12-14",
+    "created_at": "2026-12-09T13:29:29.615868Z"
   },
   {
-    "id": "auto-44-47526",
-    "reference": "FOURNITURE-ET-INSTALLATION-DES-EQUI",
+    "id": "auto-22-49116",
+    "reference": "ACHAT-DE-FOURNITURE-DE-VERRERIE-PET",
+    "objet": "Ouvert Fournitures Dans 5 jours Achat de fourniture de verrerie, petit matériel et outillage de laboratoire Agadir Clôture 14 décembre 2026",
+    "maitre_ouvrage": "Établissement Public",
+    "ville": "Agadir",
+    "category": "travaux",
+    "source": "pmmp",
+    "estimation_mad": null,
+    "deadline_date": "2026-12-14",
+    "created_at": "2026-12-09T13:29:29.615965Z"
+  },
+  {
+    "id": "auto-43-64876",
+    "reference": "TRAVAUX-DE-MAINTENANCE-DES-EQUIPEME",
+    "objet": "Travaux de maintenance des équipements hydromécaniques et électriques relevant de la SRM-BK, répartis en deux lots :",
+    "maitre_ouvrage": "Établissement Public",
+    "ville": "Maroc",
+    "category": "travaux",
+    "source": "pmmp",
+    "estimation_mad": null,
+    "deadline_date": "2026-12-29",
+    "created_at": "2026-12-09T13:29:29.616033Z"
+  },
+  {
+    "id": "auto-44-1307",
+    "reference": "TRAVAUX-DE-MAINTENANCE-DES-EQUIPEME",
     "objet": "Télécharger le DCE",
-    "maitre_ouvrage": "Établissement Public",
-    "ville": "Agadir",
+    "maitre_ouvrage": "Travaux de maintenance des équipements hydromécaniques et électriques relevant de la SRM-BK, répartis en deux lots :",
+    "ville": "Béni Mellal",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2026-12-29",
-    "created_at": "2026-12-09T09:52:52.231064Z"
+    "deadline_date": "2026-12-30",
+    "created_at": "2026-12-09T13:29:29.616108Z"
   },
   {
-    "id": "auto-47-71633",
-    "reference": "REALISATION-DE-LA-ROUTE-RELIANT-ENT",
-    "objet": "Realisation de la route reliant entre la commune bradia et la commune hel merbaa passant par douar hajjaj commune bradia",
-    "maitre_ouvrage": "Établissement Public",
-    "ville": "Maroc",
-    "category": "travaux",
-    "source": "pmmp",
-    "estimation_mad": null,
-    "deadline_date": "2026-12-29",
-    "created_at": "2026-12-09T09:52:52.231104Z"
-  },
-  {
-    "id": "auto-51-62418",
-    "reference": "GROS-TRAVAUX-D-AMENAGEMENT-DES-ESPA",
-    "objet": "Gros travaux d’amenagement des espaces verts a la ville d’essaouira",
+    "id": "auto-46-74882",
+    "reference": "TRAVAUX-DE-GESTION-D-ENTRETIEN-ET-S",
+    "objet": "Travaux de gestion, d’entretien et surveillance des ouvrages de production du secteur de production LAAYOUNE - TARFAYA",
     "maitre_ouvrage": "Établissement Public",
     "ville": "Maroc",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-29",
-    "created_at": "2026-12-09T09:52:52.231168Z"
+    "created_at": "2026-12-09T13:29:29.616158Z"
   },
   {
-    "id": "auto-54-26497",
-    "reference": "TRAVAUX-D-AMENAGEMENT-D-UNE-PLACE-P",
-    "objet": "Travaux d'amenagement d'une place publique a hay al idari et une fontaine a l'intersection du bd hassan ii et bd zerktouni a el ouatia province de tan tan",
+    "id": "auto-49-13877",
+    "reference": "LE-GARDIENNAGE-ET-LA-SURVEILLANCE-P",
+    "objet": "Le gardiennage et la surveillance physique des locaux, des biens et des personnes des bâtiments et des établissements de formation relevant de la Direction Régionale des Provinces du sud Laâyoune",
     "maitre_ouvrage": "Établissement Public",
     "ville": "Maroc",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-29",
-    "created_at": "2026-12-09T09:52:52.231210Z"
+    "created_at": "2026-12-09T13:29:29.616208Z"
   },
   {
-    "id": "auto-57-223",
-    "reference": "ETUDES-TECHNIQUES-ET-SUIVI-DES-TRAV",
-    "objet": "Études techniques et suivi des travaux d’extension de (25) Vingt Cinq salles de classes relevant de la direction provinciale de Mohammedia AREF-CS en 03 lots séparés, comme suit : Lot 01 : Etudes techniques et suivi des travaux d’extension de (12) Douze salles de classe réparties comme suit : (06) Six salles de classe à l’école Jazouli à la commune d’Ech-chalalate et (06) Six salles de classe à l’école Oum Lbanine à la commune Ben Yakhlef; Relevant de la direction provinciale de Mohammedia, AREF-CS Lot 02 : Etudes techniques et suivi des travaux d’extension de (05) Cinq salles de classe réparties comme suit : (03) Trois salles de classe à l’école Bir Bross à la commune Sidi Moussa Lmajdoub et (02) deux salles de classe à l’école Moualine Lâarsa à la commune Sidi Moussa Ben Ali ; Relevant de la direction provinciale de Mohammedia, AREF-CS Lot 03 : Etudes techniques et suivi des travaux d’extension de (08) Huit salles de classe réparties comme suit : (04) Quatre salles de classe au lycée qualifiant IBN ROCHD à la commune Ben Yakhlef et (04) Quatre salles de classe au lycée qualifiant IBN BANAE à la commune Ben Yakhlef ; Relevant de la direction provinciale de Mohammedia, AREF-CS",
+    "id": "auto-52-12963",
+    "reference": "TRAVAUX-DE-CONSTRUCTION-EN-GROS-OEU",
+    "objet": "Travaux de construction en gros œuvre et étanchéité de logements r+1 à la ville de marrakech dans le cadre du programme habous.",
     "maitre_ouvrage": "Établissement Public",
-    "ville": "Mohammedia",
+    "ville": "Marrakech",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-29",
-    "created_at": "2026-12-09T09:52:52.231408Z"
+    "created_at": "2026-12-09T13:29:29.616233Z"
   },
   {
-    "id": "auto-60-83428",
-    "reference": "TRAVAUX-D-ECLAIRAGE-PUBLIC-DU-LOTIS",
-    "objet": "Travaux d’éclairage public du lotissement dyar daoura à la commune de daoura province de tarfaya.",
-    "maitre_ouvrage": "Établissement Public",
-    "ville": "Maroc",
-    "category": "travaux",
-    "source": "pmmp",
-    "estimation_mad": null,
-    "deadline_date": "2026-12-29",
-    "created_at": "2026-12-09T09:52:52.231452Z"
-  },
-  {
-    "id": "auto-64-632",
-    "reference": "L-ACQUISITION-D-UNE-CHARGEUSE-PELLE",
-    "objet": "L’acquisition d’une chargeuse- pelleteuse",
+    "id": "auto-56-29000",
+    "reference": "TRAVAUX-D-AMENAGEMENT-D-UN-JARDIN-P",
+    "objet": "Travaux d’aménagement d’un jardin public",
     "maitre_ouvrage": "Établissement Public",
     "ville": "Maroc",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-29",
-    "created_at": "2026-12-09T09:52:52.231488Z"
+    "created_at": "2026-12-09T13:29:29.616257Z"
   },
   {
-    "id": "auto-67-4364",
-    "reference": "L-ACQUISITION-D-UNE-TRACTOPELLE-CHA",
-    "objet": "L’acquisition d’une tractopelle (chargeuse-pelleteuse) au profit de la commune iguerferouane",
+    "id": "auto-59-93885",
+    "reference": "TRAVAUX-D-AMENAGEMENTS-DES-PISTES-D",
+    "objet": "Travaux d’amenagements des pistes dans des divers douars de la commune sidi jaber commune sidi jaber province de beni mellal",
     "maitre_ouvrage": "Établissement Public",
     "ville": "Maroc",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-29",
-    "created_at": "2026-12-09T09:52:52.231529Z"
+    "created_at": "2026-12-09T13:29:29.616290Z"
   },
   {
-    "id": "auto-70-66448",
-    "reference": "ACQUISITION-DES-CHAUSSURES-DE-SECUR",
-    "objet": "Acquisition des chaussures de sécurité pour le personnel de la société Régionale Multiservices Drâa Tafilalet.",
+    "id": "auto-63-41499",
+    "reference": "ACQUISITION-DE-DEUX-GROUPES-ELECTRO",
+    "objet": "Acquisition de deux groupes électropompes à la province de Fkih Ben Saleh",
     "maitre_ouvrage": "Établissement Public",
     "ville": "Maroc",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-29",
-    "created_at": "2026-12-09T09:52:52.231572Z"
+    "created_at": "2026-12-09T13:29:29.616318Z"
   },
   {
-    "id": "auto-73-25825",
-    "reference": "EQUIPEMENT-DE-LA-SALLE-DE-CONFERENC",
-    "objet": "Equipement de la salle de conférence au siège de la commune d'inezgane en matériel et mobilier de bureau",
+    "id": "auto-66-17024",
+    "reference": "ACQUISITION-DE-VEHICULES-EQUIPES-DE",
+    "objet": "Acquisition de véhicules équipés de matériel de détection de fuites",
     "maitre_ouvrage": "Établissement Public",
     "ville": "Maroc",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-29",
-    "created_at": "2026-12-09T09:52:52.231614Z"
+    "created_at": "2026-12-09T13:29:29.616345Z"
   },
   {
-    "id": "auto-76-33311",
-    "reference": "PRESTATION-D-IMPRESSION-DE-PAPETERI",
-    "objet": "Prestation d'impression de papeterie personnalisée et d'imprimés'au profit de l'AMMC",
+    "id": "auto-69-32772",
+    "reference": "ACQUISITION-D-UN-CAMION-16-T-EQUIPE",
+    "objet": "Acquisition d’un camion 16 t'équipé d’une benne tasseuse de 15 m³au profit de la commune almajjatia-ouled-taleb - province de mediouna",
     "maitre_ouvrage": "Établissement Public",
     "ville": "Maroc",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-29",
-    "created_at": "2026-12-09T09:52:52.231658Z"
+    "created_at": "2026-12-09T13:29:29.616382Z"
   },
   {
-    "id": "auto-79-22207",
-    "reference": "ACQUISITION-DE-DEUX-CHARIOTS-ELEVAT",
-    "objet": "Acquisition de deux chariots élévateurs pour le compte de la SRM-ORI",
+    "id": "auto-72-69981",
+    "reference": "ACQUISITION-DES-REGULATEURS-DE-TENS",
+    "objet": "Acquisition des régulateurs de tension pour le compte de la Direction Transport Région Centre Casablanca",
+    "maitre_ouvrage": "Établissement Public",
+    "ville": "Casablanca",
+    "category": "travaux",
+    "source": "pmmp",
+    "estimation_mad": null,
+    "deadline_date": "2026-12-29",
+    "created_at": "2026-12-09T13:29:29.616401Z"
+  },
+  {
+    "id": "auto-75-92691",
+    "reference": "ACQUISITION-D-UNE-TRACTOPELLE-AU-PR",
+    "objet": "Acquisition d’une tractopelle au profit de la commune afsou province de nador",
+    "maitre_ouvrage": "Établissement Public",
+    "ville": "Nador",
+    "category": "travaux",
+    "source": "pmmp",
+    "estimation_mad": null,
+    "deadline_date": "2026-12-29",
+    "created_at": "2026-12-09T13:29:29.616426Z"
+  },
+  {
+    "id": "auto-78-60865",
+    "reference": "CESSION-DE-MATERIEL-REFORME-RELEVAN",
+    "objet": "Cession de matériel reformé relevant de la Direction Transport Région Centre Casablanca (Trois (03) lots séparés)",
+    "maitre_ouvrage": "Établissement Public",
+    "ville": "Casablanca",
+    "category": "travaux",
+    "source": "pmmp",
+    "estimation_mad": null,
+    "deadline_date": "2026-12-29",
+    "created_at": "2026-12-09T13:29:29.616445Z"
+  },
+  {
+    "id": "auto-82-13726",
+    "reference": "FOURNITURE-DE-CONSOMMABLES-D-IMPRES",
+    "objet": "Fourniture de consommables d’impression pour les équipements informatiques de la plateforme logistique MITA",
     "maitre_ouvrage": "Établissement Public",
     "ville": "Maroc",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-29",
-    "created_at": "2026-12-09T09:52:52.231695Z"
+    "created_at": "2026-12-09T13:29:29.616477Z"
   },
   {
-    "id": "auto-83-15505",
+    "id": "auto-85-85",
     "reference": "LA-LOCATION-DE-LONGUE-DUREE-SANS-OP",
     "objet": "La location de longue durée, sans option d'achat, de matériel informatique pour le compte de la CNSS en 2 lots distincts et en vue de conclure un marché-cadre : • Lot1: Ordinateurs de bureau, Ordinateurs portables. • Lot2: Imprimantes multifonctions Noir/Blanc et Couleur, et consommables.",
     "maitre_ouvrage": "Établissement Public",
@@ -189,10 +201,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-29",
-    "created_at": "2026-12-09T09:52:52.231772Z"
+    "created_at": "2026-12-09T13:29:29.616532Z"
   },
   {
-    "id": "auto-86-75189",
+    "id": "auto-88-56696",
     "reference": "ACQUISITION-ET-ACTUALISATION-DU-LOG",
     "objet": "Acquisition et actualisation du logiciel CYMDIST pour le compte de la SRM-ORI",
     "maitre_ouvrage": "Établissement Public",
@@ -201,10 +213,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-29",
-    "created_at": "2026-12-09T09:52:52.231802Z"
+    "created_at": "2026-12-09T13:29:29.616552Z"
   },
   {
-    "id": "auto-89-52150",
+    "id": "auto-91-9403",
     "reference": "PRESTATION-DE-MAINTENANCE-ET-ASSIST",
     "objet": "Prestation de maintenance et assistance / support du logiciel de gestion des campagnes publicitaires des supports TV et Radio de la SNRT.",
     "maitre_ouvrage": "Établissement Public",
@@ -213,10 +225,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-29",
-    "created_at": "2026-12-09T09:52:52.231834Z"
+    "created_at": "2026-12-09T13:29:29.616575Z"
   },
   {
-    "id": "auto-92-55582",
+    "id": "auto-94-69049",
     "reference": "ACQUISITION-DES-CONSOMMABLES-INFORM",
     "objet": "Acquisition des consommables informatiques pour la direction du port de casablanca et région (dpcr)",
     "maitre_ouvrage": "Établissement Public",
@@ -225,10 +237,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-29",
-    "created_at": "2026-12-09T09:52:52.231869Z"
+    "created_at": "2026-12-09T13:29:29.616596Z"
   },
   {
-    "id": "auto-95-54216",
+    "id": "auto-97-27042",
     "reference": "L-ACQUISITION-DE-MATERIEL-INFORMATI",
     "objet": "L’Acquisition de matériel informatique pour l'Établissement de Coopération Intercommunale « Achamal Al Gharbi »",
     "maitre_ouvrage": "Établissement Public",
@@ -237,94 +249,106 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-29",
-    "created_at": "2026-12-09T09:52:52.231915Z"
+    "created_at": "2026-12-09T13:29:29.616626Z"
   },
   {
-    "id": "auto-98-88524",
-    "reference": "ACQUISITION-DE-MATERIEL-INFORMATIQU",
-    "objet": "Acquisition de matériel informatique au profit du conseil provincial d’Azilal.",
+    "id": "auto-101-93683",
+    "reference": "LOCATION-VEHICULE-LONGUE-DUREE-POUR",
+    "objet": "Location vehicule longue duree pour le compte de tmu",
     "maitre_ouvrage": "Établissement Public",
     "ville": "Maroc",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-29",
-    "created_at": "2026-12-09T09:52:52.231952Z"
+    "created_at": "2026-12-09T13:29:29.616646Z"
   },
   {
-    "id": "auto-102-68846",
-    "reference": "RENOUVELLEMENT-ANNUEL-DE-SUPPORT-DE",
-    "objet": "Renouvellement annuel de support des licences SAP S/4HANA",
+    "id": "auto-104-15718",
+    "reference": "CARACTERISATION-D-EAUX-USEES-BRUTES",
+    "objet": "Caractérisation d’eaux usées brutes, d’eaux usées épurées dans le périmètre d’action de la SRM-BK pour le compte du SPC-BK",
     "maitre_ouvrage": "Établissement Public",
     "ville": "Maroc",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-29",
-    "created_at": "2026-12-09T09:52:52.231981Z"
+    "created_at": "2026-12-09T13:29:29.616679Z"
   },
   {
-    "id": "auto-105-17099",
-    "reference": "L-EXPLOITATION-DU-PRODUIT-DES-STATI",
-    "objet": "L’exploitation du produit des stations de stationnement des bicyclettes, voitures et camions dans la ville de Beni-Mellal au titre de l’exercice 2027 concernant le lot Stationnement en ville",
+    "id": "auto-107-11221",
+    "reference": "CARACTERISATION-DE-L-EAU-POTABLE-DA",
+    "objet": "Caractérisation de l’eau potable dans le périmètre d’action de la société régionale multiservices région Béni Mellal-Khénifra (SRM-BK) pour le compte du SPC-BK",
+    "maitre_ouvrage": "Établissement Public",
+    "ville": "Béni Mellal",
+    "category": "travaux",
+    "source": "pmmp",
+    "estimation_mad": null,
+    "deadline_date": "2026-12-29",
+    "created_at": "2026-12-09T13:29:29.616712Z"
+  },
+  {
+    "id": "auto-110-40165",
+    "reference": "ORGANISATION-ET-DEPLOIEMENT-DES-ANI",
+    "objet": "Organisation et Déploiement Des Animations Street Marketing pour le compte de la SOREC, en lot unique.",
     "maitre_ouvrage": "Établissement Public",
     "ville": "Maroc",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-29",
-    "created_at": "2026-12-09T09:52:52.232038Z"
+    "created_at": "2026-12-09T13:29:29.616743Z"
   },
   {
-    "id": "auto-108-26564",
-    "reference": "LA-VENTE-DES-OBJETS-SAISIS-QUI-N-ON",
-    "objet": "La vente des objets saisis qui n’ont pas été retirés dans les délais impartis auprès de la fourrière communale de la commune de Khénifra.",
+    "id": "auto-113-23995",
+    "reference": "VENTE-AUX-ENCHERES-AU-PROFIT-DE-LA-",
+    "objet": "Vente aux enchères au profit de la polyclinique CNSS ZIRAOUI , en lot unique.",
     "maitre_ouvrage": "Établissement Public",
     "ville": "Maroc",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-29",
-    "created_at": "2026-12-09T09:52:52.232089Z"
+    "created_at": "2026-12-09T13:29:29.616770Z"
   },
   {
-    "id": "auto-111-74415",
-    "reference": "LOCATION-DU-PARKING-D-AUTOMOBILES-E",
-    "objet": "Location du parking d'automobiles et motos au souk hebdomadaire Tnin de Berrechid",
+    "id": "auto-116-40446",
+    "reference": "PRESTATION-DE-RESTAURATION-DES-INTE",
+    "objet": "Prestation de restauration des internats des etablissements scolaires relevant de la direction provinciale d’oujda angad arefo-zone 1",
     "maitre_ouvrage": "Établissement Public",
-    "ville": "Berrechid",
+    "ville": "Oujda",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-29",
-    "created_at": "2026-12-09T09:52:52.232115Z"
+    "created_at": "2026-12-09T13:29:29.616797Z"
   },
   {
-    "id": "auto-114-75237",
-    "reference": "GESTION-DE-L-EXPLOITATION-DU-SOUK-H",
-    "objet": "Gestion de l’exploitation du souk hebdomadaire de sebt gzoula",
-    "maitre_ouvrage": "Établissement Public",
-    "ville": "Maroc",
-    "category": "travaux",
-    "source": "pmmp",
-    "estimation_mad": null,
-    "deadline_date": "2026-12-29",
-    "created_at": "2026-12-09T09:52:52.232165Z"
-  },
-  {
-    "id": "auto-117-3775",
-    "reference": "ENTRETIEN-DES-ESPACES-VERTS-ET-JARD",
-    "objet": "Entretien des espaces verts et jardinage de la ville de fes.",
+    "id": "auto-120-45983",
+    "reference": "LA-REALISATION-DES-PRESTATIONS-DE-G",
+    "objet": "La Réalisation des Prestations de gardiennage des équipements et ouvrages de la STEP-SP de la zone industrielle de Tiznit -Commune de Tiznit –Province de Tiznit",
     "maitre_ouvrage": "Établissement Public",
     "ville": "Maroc",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-29",
-    "created_at": "2026-12-09T09:52:52.232195Z"
+    "created_at": "2026-12-09T13:29:29.616834Z"
   },
   {
-    "id": "auto-121-9851",
+    "id": "auto-123-3932",
+    "reference": "LA-REALISATION-DES-PRESTATIONS-DE-S",
+    "objet": "La Réalisation des Prestations de Sécurité, de gardiennage, de maintenance, et d’entretien de l’Opération AMELEN 1ére TRANCHE, sis à La Commune territoriale TIZNIT, Province de TIZNIT.",
+    "maitre_ouvrage": "Établissement Public",
+    "ville": "Maroc",
+    "category": "travaux",
+    "source": "pmmp",
+    "estimation_mad": null,
+    "deadline_date": "2026-12-29",
+    "created_at": "2026-12-09T13:29:29.616874Z"
+  },
+  {
+    "id": "auto-126-9440",
     "reference": "PRESTATIONS-DE-GARDIENNAGE-ET-DE-SU",
     "objet": "Prestations de gardiennage et de surveillance des locaux de la societe al omrane tanger – tetouan – al hoceima et de ses agences territoriales",
     "maitre_ouvrage": "Établissement Public",
@@ -333,10 +357,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-29",
-    "created_at": "2026-12-09T09:52:52.232234Z"
+    "created_at": "2026-12-09T13:29:29.616902Z"
   },
   {
-    "id": "auto-124-50414",
+    "id": "auto-129-36359",
     "reference": "LA-REALISATION-DES-PRESTATIONS-DE-G",
     "objet": "La realisation des prestations de gardiennage et de surveillance des locaux de la commune d’el jadida",
     "maitre_ouvrage": "Établissement Public",
@@ -345,10 +369,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-29",
-    "created_at": "2026-12-09T09:52:52.232271Z"
+    "created_at": "2026-12-09T13:29:29.616928Z"
   },
   {
-    "id": "auto-127-33679",
+    "id": "auto-132-7401",
     "reference": "GESTION-ET-SURVEILLANCE-DES-OUVRAGE",
     "objet": "Gestion et surveillance des ouvrages de production d’eau potable relevant de l’unité de production Nord Agadir du secteur de production Agadir Inezgane",
     "maitre_ouvrage": "Établissement Public",
@@ -357,10 +381,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-29",
-    "created_at": "2026-12-09T09:52:52.232309Z"
+    "created_at": "2026-12-09T13:29:29.616954Z"
   },
   {
-    "id": "auto-130-444",
+    "id": "auto-135-78586",
     "reference": "PRESTATION-DE-SECURITE-ET-DE-SURVEI",
     "objet": "Prestation de securite et de surveillance des infrastructures sportives relevant de la region rabat sale kenitra.",
     "maitre_ouvrage": "Établissement Public",
@@ -369,30 +393,6 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-29",
-    "created_at": "2026-12-09T09:52:52.232334Z"
-  },
-  {
-    "id": "auto-133-26350",
-    "reference": "PRESTATIONS-DE-GARDIENNAGE-DES-SITE",
-    "objet": "Prestations de gardiennage des sites gérés par la Société Casablanca Baïa Pour le compte de la commune de Casablanca",
-    "maitre_ouvrage": "Établissement Public",
-    "ville": "Casablanca",
-    "category": "travaux",
-    "source": "pmmp",
-    "estimation_mad": null,
-    "deadline_date": "2026-12-29",
-    "created_at": "2026-12-09T09:52:52.232365Z"
-  },
-  {
-    "id": "auto-136-25014",
-    "reference": "PRESTATIONS-DE-GARDIENNAGE-SURVEILL",
-    "objet": "Prestations de gardiennage, surveillance et de maintenance des equipements publics sportifs, hydrauliques et sanitaires de la ville de dakhla",
-    "maitre_ouvrage": "Établissement Public",
-    "ville": "Maroc",
-    "category": "travaux",
-    "source": "pmmp",
-    "estimation_mad": null,
-    "deadline_date": "2026-12-29",
-    "created_at": "2026-12-09T09:52:52.232402Z"
+    "created_at": "2026-12-09T13:29:29.616971Z"
   }
 ]
