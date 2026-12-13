@@ -1,30 +1,30 @@
 [
   {
-    "id": "auto-21-12306",
+    "id": "auto-21-66534",
     "reference": "FOURNITURE-INSTALLATION-ET-MISE-EN-",
-    "objet": "Ouvert Fournitures Dans 4 jours Fourniture, installation et mise en service de boîtes au sol à l’Aéroport Rabat-Salé. Salé Clôture 16 décembre 2026",
+    "objet": "Ouvert Fournitures Dans 3 jours Fourniture, installation et mise en service de boîtes au sol à l’Aéroport Rabat-Salé. Salé Clôture 16 décembre 2026",
     "maitre_ouvrage": "Établissement Public",
     "ville": "Rabat",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-16",
-    "created_at": "2026-12-12T20:58:17.457366Z"
+    "created_at": "2026-12-13T01:35:10.978711Z"
   },
   {
-    "id": "auto-22-4242",
+    "id": "auto-22-92000",
     "reference": "EXTERNALISATION-DES-SERVICES-SUPPOR",
-    "objet": "Ouvert Services généraux Dans 4 jours Externalisation des services « Support aux passagers » Information - Orientation & Gestion des flux au niveau de l’Aéroport Rabat-Salé. Salé Clôture 16 décembre 2026",
+    "objet": "Ouvert Services généraux Dans 3 jours Externalisation des services « Support aux passagers » Information - Orientation & Gestion des flux au niveau de l’Aéroport Rabat-Salé. Salé Clôture 16 décembre 2026",
     "maitre_ouvrage": "Établissement Public",
     "ville": "Rabat",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-16",
-    "created_at": "2026-12-12T20:58:17.457472Z"
+    "created_at": "2026-12-13T01:35:10.978776Z"
   },
   {
-    "id": "auto-43-98732",
+    "id": "auto-43-5760",
     "reference": "TRAVAUX-DE-RECONSTRUCTION-DES-DEUX-",
     "objet": "Travaux de reconstruction des deux (02) mosquées et leurs dépendances affectées par le séisme d’Al Haouz à Chichaoua en lot unique. 1. Mosquée Inbdour - code : 161030664 - commune Assif ElMal 2. Mosquée Sidi Bouathman - code : 161030653- commune Assif ElMal",
     "maitre_ouvrage": "Établissement Public",
@@ -32,11 +32,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-01",
-    "created_at": "2026-12-12T20:58:17.457586Z"
+    "deadline_date": "2027-01-02",
+    "created_at": "2026-12-13T01:35:10.978841Z"
   },
   {
-    "id": "auto-44-59337",
+    "id": "auto-44-80479",
     "reference": "TRAVAUX-DE-RECONSTRUCTION-DES-DEUX-",
     "objet": "Télécharger le DCE",
     "maitre_ouvrage": "MHAI / DM - Direction des Mosquées",
@@ -45,10 +45,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-04",
-    "created_at": "2026-12-12T20:58:17.457684Z"
+    "created_at": "2026-12-13T01:35:10.978898Z"
   },
   {
-    "id": "auto-46-36713",
+    "id": "auto-46-25796",
     "reference": "ETUDE-TECHNIQUE-ET-LE-SUIVI-DU-PROJ",
     "objet": "Etude technique et le suivi du projet de construction de dar talib et taliba assebbab province de guercif",
     "maitre_ouvrage": "Établissement Public",
@@ -56,11 +56,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-01",
-    "created_at": "2026-12-12T20:58:17.457717Z"
+    "deadline_date": "2027-01-02",
+    "created_at": "2026-12-13T01:35:10.978918Z"
   },
   {
-    "id": "auto-49-90031",
+    "id": "auto-49-28856",
     "reference": "TRAVAUX-DE-REALISATION-DES-LOTS-TEC",
     "objet": "Travaux de réalisation des lots techniques et architecturaux d’un équipement sur pilotis sur l’Oued Bouregreg",
     "maitre_ouvrage": "Établissement Public",
@@ -68,11 +68,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-01",
-    "created_at": "2026-12-12T20:58:17.457761Z"
+    "deadline_date": "2027-01-02",
+    "created_at": "2026-12-13T01:35:10.978943Z"
   },
   {
-    "id": "auto-52-9013",
+    "id": "auto-52-4133",
     "reference": "CONTROLE-TECHNIQUE-ET-SUIVI-DES-TRA",
     "objet": "Controle technique et suivi des travaux de construction dar talib et taliba assebbab province de guercif",
     "maitre_ouvrage": "Établissement Public",
@@ -80,11 +80,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-01",
-    "created_at": "2026-12-12T20:58:17.457789Z"
+    "deadline_date": "2027-01-02",
+    "created_at": "2026-12-13T01:35:10.978959Z"
   },
   {
-    "id": "auto-55-20408",
+    "id": "auto-55-43408",
     "reference": "TRAVAUX-DE-RECONSTRUCTION-DE-DEUX-0",
     "objet": "Travaux de reconstruction de deux (02) mosquées et leurs dépendances à Chichaoua affectées par le séisme d’Al Haouz, en lot unique. 1. Mosquée Zaouiat Sidi El Hassan Outaki - code : 161030736 commune Ait Haddou Youssef 2. Mosquée Alouss - code : 161031190 commune Ait Haddou Youssef",
     "maitre_ouvrage": "Établissement Public",
@@ -92,11 +92,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-01",
-    "created_at": "2026-12-12T20:58:17.457859Z"
+    "deadline_date": "2027-01-02",
+    "created_at": "2026-12-13T01:35:10.978995Z"
   },
   {
-    "id": "auto-58-67655",
+    "id": "auto-58-52227",
     "reference": "TRAVAUX-DE-RECHERCHE-ET-REPARATION-",
     "objet": "Travaux de recherche et réparation des fuites sur le réseau d’eau potable dans le périmètre de la direction provinciale Fahs Anjra",
     "maitre_ouvrage": "Établissement Public",
@@ -104,11 +104,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-01",
-    "created_at": "2026-12-12T20:58:17.457900Z"
+    "deadline_date": "2027-01-02",
+    "created_at": "2026-12-13T01:35:10.979019Z"
   },
   {
-    "id": "auto-62-876",
+    "id": "auto-62-76507",
     "reference": "TRACTOPELLE-4X4-EQUIPEE-L1F-1059792",
     "objet": "Tractopelle 4x4 equipee",
     "maitre_ouvrage": "Établissement Public",
@@ -116,11 +116,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-01",
-    "created_at": "2026-12-12T20:58:17.457926Z"
+    "deadline_date": "2027-01-02",
+    "created_at": "2026-12-13T01:35:10.979033Z"
   },
   {
-    "id": "auto-65-55843",
+    "id": "auto-65-67544",
     "reference": "FOURNITURE-DES-APPAREILS-DE-MESURE-",
     "objet": "Fourniture des appareils de mesure en deux (2) lots : Lot n°1 : Fourniture de matériels de recherche de fuites et de mesure pour la SRM-ORI ; Lot n°2 : Fourniture, transport et mise en service d’enregistreurs-transmetteurs de débit et de pression pour la préfecture Oujda – Angad.",
     "maitre_ouvrage": "Établissement Public",
@@ -128,11 +128,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-01",
-    "created_at": "2026-12-12T20:58:17.457978Z"
+    "deadline_date": "2027-01-02",
+    "created_at": "2026-12-13T01:35:10.979060Z"
   },
   {
-    "id": "auto-68-67685",
+    "id": "auto-68-33645",
     "reference": "FOURNITURE-INSTALLATION-ET-MISE-EN-",
     "objet": "Fourniture, installation et mise en service de débitmètres électromagnétiques sur réseau eau potable de la province de Guercif.",
     "maitre_ouvrage": "Établissement Public",
@@ -140,11 +140,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-01",
-    "created_at": "2026-12-12T20:58:17.458019Z"
+    "deadline_date": "2027-01-02",
+    "created_at": "2026-12-13T01:35:10.979082Z"
   },
   {
-    "id": "auto-71-22281",
+    "id": "auto-71-49148",
     "reference": "ACQUISITION-D-UN-CAMION-FRIGORIFIQU",
     "objet": "Acquisition d’un camion frigorifique pour le transport des viandes.",
     "maitre_ouvrage": "Établissement Public",
@@ -152,11 +152,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-01",
-    "created_at": "2026-12-12T20:58:17.458051Z"
+    "deadline_date": "2027-01-02",
+    "created_at": "2026-12-13T01:35:10.979103Z"
   },
   {
-    "id": "auto-74-29287",
+    "id": "auto-74-32813",
     "reference": "ACQUISITION-DE-DEUX-AMBULANCES-EQUI",
     "objet": "Acquisition de deux ambulances equipees et de deux fourgons mortuaires au profit de conseil de la province de jerada",
     "maitre_ouvrage": "Établissement Public",
@@ -164,11 +164,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-01",
-    "created_at": "2026-12-12T20:58:17.458078Z"
+    "deadline_date": "2027-01-02",
+    "created_at": "2026-12-13T01:35:10.979118Z"
   },
   {
-    "id": "auto-77-77857",
+    "id": "auto-77-10218",
     "reference": "ACQUISITION-D-UN-CAMION-MULTI-BENNE",
     "objet": "Acquisition d’un camion multi-bennes de transport des boues sèches pour le compte de la DP NADOR.",
     "maitre_ouvrage": "Établissement Public",
@@ -176,11 +176,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-01",
-    "created_at": "2026-12-12T20:58:17.458119Z"
+    "deadline_date": "2027-01-02",
+    "created_at": "2026-12-13T01:35:10.979136Z"
   },
   {
-    "id": "auto-81-92350",
+    "id": "auto-81-41054",
     "reference": "LA-FOURNITURE-ET-LA-MISE-EN-SERVICE",
     "objet": "La fourniture et la mise en service d'équipements informatiques broadcast pour les besoins des chaines Radio de la Société Nationale de Radiodiffusion et de Télévision",
     "maitre_ouvrage": "Établissement Public",
@@ -188,11 +188,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-01",
-    "created_at": "2026-12-12T20:58:17.458167Z"
+    "deadline_date": "2027-01-02",
+    "created_at": "2026-12-13T01:35:10.979163Z"
   },
   {
-    "id": "auto-84-82615",
+    "id": "auto-84-16127",
     "reference": "ACQUISITION-DE-MATERIEL-INFORMATIQU",
     "objet": "Acquisition de matériel informatique, de mobilier de bureau, d’équipements audiovisuels et d’instruments de mesure.",
     "maitre_ouvrage": "Établissement Public",
@@ -200,11 +200,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-01",
-    "created_at": "2026-12-12T20:58:17.458206Z"
+    "deadline_date": "2027-01-02",
+    "created_at": "2026-12-13T01:35:10.979185Z"
   },
   {
-    "id": "auto-87-83274",
+    "id": "auto-87-40692",
     "reference": "ACCOMPAGNEMENT-EN-COMMUNICATION-EN-",
     "objet": "Accompagnement en communication, en relation presse et en communication digitale",
     "maitre_ouvrage": "Établissement Public",
@@ -212,11 +212,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-01",
-    "created_at": "2026-12-12T20:58:17.458232Z"
+    "deadline_date": "2027-01-02",
+    "created_at": "2026-12-13T01:35:10.979198Z"
   },
   {
-    "id": "auto-90-12092",
+    "id": "auto-90-13846",
     "reference": "REFONTE-DES-SOLUTIONS-CYBERSECURITE",
     "objet": "Refonte des solutions cybersécurité :  Lot 1 : • Solution de contrôle des comptes à privilèges pour les accès'internes et à distance, avec 50 accès'et authentification forte. • Maintenance de la solution de contrôle des comptes à privilèges.  Lot 2 : • Relais de messagerie physiques dédiés'à la protection avancée des boîtes aux lettres. • Maintenance des relais de messagerie et des services de protection associés.  Lot 3 : • Relais Web pour la protection avancée de la navigation Internet, avec les licences nécessaires. • Maintenance des relais Web et des services de protection associés.",
     "maitre_ouvrage": "Établissement Public",
@@ -224,11 +224,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-01",
-    "created_at": "2026-12-12T20:58:17.458341Z"
+    "deadline_date": "2027-01-02",
+    "created_at": "2026-12-13T01:35:10.979259Z"
   },
   {
-    "id": "auto-93-98955",
+    "id": "auto-93-14540",
     "reference": "FOURNITURE-DE-CONSOMMABLES-D-IMPRES",
     "objet": "Fourniture de consommables d’impression pour les équipements informatiques de la plateforme logistique MITA",
     "maitre_ouvrage": "Établissement Public",
@@ -236,11 +236,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-01",
-    "created_at": "2026-12-12T20:58:17.458378Z"
+    "deadline_date": "2027-01-02",
+    "created_at": "2026-12-13T01:35:10.979280Z"
   },
   {
-    "id": "auto-96-91986",
+    "id": "auto-96-3653",
     "reference": "LA-LOCATION-DE-LONGUE-DUREE-SANS-OP",
     "objet": "La location de longue durée, sans option d'achat, de matériel informatique pour le compte de la CNSS en 2 lots distincts et en vue de conclure un marché-cadre : • Lot1: Ordinateurs de bureau, Ordinateurs portables. • Lot2: Imprimantes multifonctions Noir/Blanc et Couleur, et consommables.",
     "maitre_ouvrage": "Établissement Public",
@@ -248,11 +248,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-01",
-    "created_at": "2026-12-12T20:58:17.458441Z"
+    "deadline_date": "2027-01-02",
+    "created_at": "2026-12-13T01:35:10.979314Z"
   },
   {
-    "id": "auto-100-36702",
+    "id": "auto-100-36708",
     "reference": "GESTION-DELEGUEE-DU-SERVICE-DE-L-AB",
     "objet": "Gestion déléguée du service de l’abattoir Communal d'Ouad Amlil à Ouad Amlil- province de Taza-",
     "maitre_ouvrage": "Établissement Public",
@@ -260,11 +260,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-01",
-    "created_at": "2026-12-12T20:58:17.458478Z"
+    "deadline_date": "2027-01-02",
+    "created_at": "2026-12-13T01:35:10.979334Z"
   },
   {
-    "id": "auto-103-78820",
+    "id": "auto-103-17668",
     "reference": "REFONTE-DE-LA-PLATE-FORME-HYPERCONV",
     "objet": "Refonte de la plate-forme hyperconvergée des services internes",
     "maitre_ouvrage": "Établissement Public",
@@ -272,11 +272,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-01",
-    "created_at": "2026-12-12T20:58:17.458508Z"
+    "deadline_date": "2027-01-02",
+    "created_at": "2026-12-13T01:35:10.979350Z"
   },
   {
-    "id": "auto-106-63570",
+    "id": "auto-106-26390",
     "reference": "GESTION-DELEGUEE-DU-SERVICE-DU-SOUK",
     "objet": "Gestion déléguée du service du souk hebdomadaire de la Commune d'Ouad Amlil à Ouad Amlil- province de Taza -",
     "maitre_ouvrage": "Établissement Public",
@@ -284,11 +284,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-01",
-    "created_at": "2026-12-12T20:58:17.458544Z"
+    "deadline_date": "2027-01-02",
+    "created_at": "2026-12-13T01:35:10.979370Z"
   },
   {
-    "id": "auto-109-39359",
+    "id": "auto-109-79512",
     "reference": "ELABORATION-DU-PLAN-MODIFICATIF-DU-",
     "objet": "Elaboration du plan modificatif du plan de masse du projet résidentiel Madinat Bades sis à la Commune d’Al Hoceima, Province d’Al Hoceima",
     "maitre_ouvrage": "Établissement Public",
@@ -296,11 +296,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-01",
-    "created_at": "2026-12-12T20:58:17.458594Z"
+    "deadline_date": "2027-01-02",
+    "created_at": "2026-12-13T01:35:10.979392Z"
   },
   {
-    "id": "auto-112-64180",
+    "id": "auto-112-12496",
     "reference": "GESTION-DELEGUEE-DES-AIRES-DE-STATI",
     "objet": "Gestion déléguée des aires de stationnement pour voitures, camions et cycles relevant de la Commune d'Ouad Amlil à Ouad Amlil- province de Taza -",
     "maitre_ouvrage": "Établissement Public",
@@ -308,11 +308,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-01",
-    "created_at": "2026-12-12T20:58:17.458637Z"
+    "deadline_date": "2027-01-02",
+    "created_at": "2026-12-13T01:35:10.979415Z"
   },
   {
-    "id": "auto-115-85159",
+    "id": "auto-115-16952",
     "reference": "LOCATION-DES-DEPENDANCES-DU-SOUK-HE",
     "objet": "Location des dépendances du souk hebdomadaire tnin de Berrechid lot 1 emplacement de vente y compris les emplacements des bouchers",
     "maitre_ouvrage": "Établissement Public",
@@ -320,11 +320,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-01",
-    "created_at": "2026-12-12T20:58:17.458664Z"
+    "deadline_date": "2027-01-02",
+    "created_at": "2026-12-13T01:35:10.979430Z"
   },
   {
-    "id": "auto-119-16884",
+    "id": "auto-119-83807",
     "reference": "LA-REALISATION-DES-PRESTATIONS-DE-G",
     "objet": "La Réalisation des Prestations de gardiennage des équipements et ouvrages de la STEP-SP de la zone industrielle de Tiznit -Commune de Tiznit –Province de Tiznit",
     "maitre_ouvrage": "Établissement Public",
@@ -332,11 +332,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-01",
-    "created_at": "2026-12-12T20:58:17.458710Z"
+    "deadline_date": "2027-01-02",
+    "created_at": "2026-12-13T01:35:10.979455Z"
   },
   {
-    "id": "auto-122-94665",
+    "id": "auto-122-63964",
     "reference": "LA-REALISATION-DES-PRESTATIONS-DE-S",
     "objet": "La Réalisation des Prestations de Sécurité, de gardiennage, de maintenance, et d’entretien de l’Opération AMELEN 1ére TRANCHE, sis à La Commune territoriale TIZNIT, Province de TIZNIT.",
     "maitre_ouvrage": "Établissement Public",
@@ -344,11 +344,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-01",
-    "created_at": "2026-12-12T20:58:17.458757Z"
+    "deadline_date": "2027-01-02",
+    "created_at": "2026-12-13T01:35:10.979499Z"
   },
   {
-    "id": "auto-125-51463",
+    "id": "auto-125-5750",
     "reference": "PRESTATIONS-DE-GARDIENNAGE-ET-DE-SU",
     "objet": "Prestations de gardiennage et de surveillance des locaux de la societe al omrane tanger – tetouan – al hoceima et de ses agences territoriales",
     "maitre_ouvrage": "Établissement Public",
@@ -356,11 +356,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-01",
-    "created_at": "2026-12-12T20:58:17.458790Z"
+    "deadline_date": "2027-01-02",
+    "created_at": "2026-12-13T01:35:10.979517Z"
   },
   {
-    "id": "auto-128-34385",
+    "id": "auto-128-25817",
     "reference": "LA-REALISATION-DES-PRESTATIONS-DE-G",
     "objet": "La realisation des prestations de gardiennage et de surveillance des locaux de la commune d’el jadida",
     "maitre_ouvrage": "Établissement Public",
@@ -368,11 +368,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-01",
-    "created_at": "2026-12-12T20:58:17.458822Z"
+    "deadline_date": "2027-01-02",
+    "created_at": "2026-12-13T01:35:10.979534Z"
   },
   {
-    "id": "auto-131-59844",
+    "id": "auto-131-27567",
     "reference": "GESTION-ET-SURVEILLANCE-DES-OUVRAGE",
     "objet": "Gestion et surveillance des ouvrages de production d’eau potable relevant de l’unité de production Nord Agadir du secteur de production Agadir Inezgane",
     "maitre_ouvrage": "Établissement Public",
@@ -380,11 +380,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-01",
-    "created_at": "2026-12-12T20:58:17.458855Z"
+    "deadline_date": "2027-01-02",
+    "created_at": "2026-12-13T01:35:10.979551Z"
   },
   {
-    "id": "auto-134-52486",
+    "id": "auto-134-95824",
     "reference": "PRESTATION-DE-SECURITE-ET-DE-SURVEI",
     "objet": "Prestation de securite et de surveillance des infrastructures sportives relevant de la region rabat sale kenitra.",
     "maitre_ouvrage": "Établissement Public",
@@ -392,7 +392,7 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-01",
-    "created_at": "2026-12-12T20:58:17.458878Z"
+    "deadline_date": "2027-01-02",
+    "created_at": "2026-12-13T01:35:10.979563Z"
   }
 ]
