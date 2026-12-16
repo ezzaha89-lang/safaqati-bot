@@ -1,6 +1,6 @@
 [
   {
-    "id": "auto-21-54013",
+    "id": "auto-21-43637",
     "reference": "ACHAT-DE-MATERIEL-SCIENTIFIQUE-BDC-",
     "objet": "Ouvert Fournitures Dans 2 jours Achat de matériel scientifique. Béni Mellal Clôture 18 décembre 2026",
     "maitre_ouvrage": "Établissement Public",
@@ -9,10 +9,10 @@
     "source": "bc",
     "estimation_mad": null,
     "deadline_date": "2026-12-18",
-    "created_at": "2026-12-16T04:41:43.766156Z"
+    "created_at": "2026-12-16T08:53:07.594127Z"
   },
   {
-    "id": "auto-22-63161",
+    "id": "auto-22-84572",
     "reference": "CET-AVIS-REMPLACE-LE-BON-DE-COMMAND",
     "objet": "Ouvert Fournitures Dans 2 jours Cet avis remplace le bon de commande 141/FONC/2026 : Achat de Totem Extérieur Kénitra Clôture 18 décembre 2026",
     "maitre_ouvrage": "Établissement Public",
@@ -21,10 +21,10 @@
     "source": "bc",
     "estimation_mad": null,
     "deadline_date": "2026-12-18",
-    "created_at": "2026-12-16T04:41:43.766232Z"
+    "created_at": "2026-12-16T08:53:07.594258Z"
   },
   {
-    "id": "auto-43-29041",
+    "id": "auto-43-50433",
     "reference": "TRAVAUX-D-AMENAGEMENT-URBAIN-DE-L-A",
     "objet": "Travaux d’amenagement urbain de l’avenue des far vers aeroport al massira – prefecture d’inezgane-ait melloul - tranche 1 travaux de passage en souterrain des lignes electriques aerienne mt&bt.",
     "maitre_ouvrage": "Établissement Public",
@@ -33,10 +33,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-05",
-    "created_at": "2026-12-16T04:41:43.766308Z"
+    "created_at": "2026-12-16T08:53:07.594363Z"
   },
   {
-    "id": "auto-44-45595",
+    "id": "auto-44-64252",
     "reference": "TRAVAUX-D-AMENAGEMENT-URBAIN-DE-L-A",
     "objet": "Télécharger le DCE",
     "maitre_ouvrage": "Établissement Public",
@@ -45,10 +45,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-05",
-    "created_at": "2026-12-16T04:41:43.766374Z"
+    "created_at": "2026-12-16T08:53:07.594487Z"
   },
   {
-    "id": "auto-46-83410",
+    "id": "auto-46-23810",
     "reference": "CONCEPTION-ARCHITECTURALE-ET-SUIVI-",
     "objet": "Conception Architecturale et suivi des travaux d’aménagement du nouveau siège de la Préfecture d’Arrondissements Al Fida Mers Sultan- Casablanca.",
     "maitre_ouvrage": "Établissement Public",
@@ -57,10 +57,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-05",
-    "created_at": "2026-12-16T04:41:43.766396Z"
+    "created_at": "2026-12-16T08:53:07.594528Z"
   },
   {
-    "id": "auto-49-23915",
+    "id": "auto-49-28505",
     "reference": "TRAVAUX-D-AMENAGEMENT-DE-LA-PLACE-P",
     "objet": "Travaux d'amenagement de la place \"prince moulay abdellah\" dans la ville de sidi slimane",
     "maitre_ouvrage": "Établissement Public",
@@ -69,10 +69,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-05",
-    "created_at": "2026-12-16T04:41:43.766415Z"
+    "created_at": "2026-12-16T08:53:07.594567Z"
   },
   {
-    "id": "auto-52-63028",
+    "id": "auto-52-55400",
     "reference": "TRAVAUX-DE-REHABILITATION-DU-RESEAU",
     "objet": "Travaux de réhabilitation du réseau d’eau potable au niveau de la commune de massa province de Chtouka Ait Baha",
     "maitre_ouvrage": "Établissement Public",
@@ -81,10 +81,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-05",
-    "created_at": "2026-12-16T04:41:43.766446Z"
+    "created_at": "2026-12-16T08:53:07.594624Z"
   },
   {
-    "id": "auto-56-51857",
+    "id": "auto-56-39741",
     "reference": "TRAVAUX-D-ACHEVEMENT-DE-CONSTRUCTIO",
     "objet": "Travaux d’achevement de construction d’un groupement d’habitation en r+3 –operation jnane kert tr2 a driouch - province de driouch -.",
     "maitre_ouvrage": "Établissement Public",
@@ -93,10 +93,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-05",
-    "created_at": "2026-12-16T04:41:43.766476Z"
+    "created_at": "2026-12-16T08:53:07.594683Z"
   },
   {
-    "id": "auto-60-43492",
+    "id": "auto-60-4044",
     "reference": "SUIVI-ET-CONTROLE-DE-LA-QUALITE-DES",
     "objet": "Suivi et contrôle de la qualité des travaux d’aménagement et d’entretien du centre El Karama à la Commune de Karia Ba Mohamed et du centre de la femme à la Commune de Thar Souk, et des travaux de construction du mur de clôture et de soutènement de dar Taliba à la Commune de Bouchabel, Province de Taounate.",
     "maitre_ouvrage": "Établissement Public",
@@ -105,10 +105,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-05",
-    "created_at": "2026-12-16T04:41:43.766521Z"
+    "created_at": "2026-12-16T08:53:07.594767Z"
   },
   {
-    "id": "auto-64-65280",
+    "id": "auto-64-29640",
     "reference": "NORMALISATION-ET-MISE-A-NIVEAU-DES-",
     "objet": "Normalisation et mise à niveau des équipements des stations de pompage Eau Potable au niveau de la Province de Chtouka Ait Baha",
     "maitre_ouvrage": "Établissement Public",
@@ -117,10 +117,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-05",
-    "created_at": "2026-12-16T04:41:43.766546Z"
+    "created_at": "2026-12-16T08:53:07.594820Z"
   },
   {
-    "id": "auto-67-45269",
+    "id": "auto-67-40745",
     "reference": "LA-MISE-EN-PLACE-D-UNE-SOLUTION-DE-",
     "objet": "La mise en place d’une solution de protection contre les attaques DDOS",
     "maitre_ouvrage": "Établissement Public",
@@ -129,10 +129,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-05",
-    "created_at": "2026-12-16T04:41:43.766568Z"
+    "created_at": "2026-12-16T08:53:07.594865Z"
   },
   {
-    "id": "auto-70-57625",
+    "id": "auto-70-32065",
     "reference": "LE-RENOUVELLEMENT-DES-LICENCES-DES-",
     "objet": "Le renouvellement des licences des plateformes de sécurité, et les prestations de services y afférentes",
     "maitre_ouvrage": "Établissement Public",
@@ -141,10 +141,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-05",
-    "created_at": "2026-12-16T04:41:43.766591Z"
+    "created_at": "2026-12-16T08:53:07.594912Z"
   },
   {
-    "id": "auto-73-51749",
+    "id": "auto-73-55476",
     "reference": "CQUISITION-D-UNE-AMBULANCE-EQUIPEE-",
     "objet": "Cquisition d’une ambulance equipee au profit de la commune de beni-zoli province de zagora",
     "maitre_ouvrage": "Établissement Public",
@@ -153,10 +153,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-05",
-    "created_at": "2026-12-16T04:41:43.766628Z"
+    "created_at": "2026-12-16T08:53:07.594953Z"
   },
   {
-    "id": "auto-76-9217",
+    "id": "auto-76-3481",
     "reference": "LA-MISE-A-DISPOSITION-D-APPARTEMENT",
     "objet": "La mise a disposition d’appartements pour le relogement des menages residants dans l’habitat insalubre relevant de la prefecture de casablanca",
     "maitre_ouvrage": "Établissement Public",
@@ -165,10 +165,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-05",
-    "created_at": "2026-12-16T04:41:43.766644Z"
+    "created_at": "2026-12-16T08:53:07.594986Z"
   },
   {
-    "id": "auto-79-73443",
+    "id": "auto-79-5816",
     "reference": "LA-FOURNITURE-DE-PRODUITS-ALIMENTAI",
     "objet": "La fourniture de produits alimentaires pour usage humain : Légumes frais au profit de l’Ecole de Police de Laâyoune en lot unique.",
     "maitre_ouvrage": "Établissement Public",
@@ -177,10 +177,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-05",
-    "created_at": "2026-12-16T04:41:43.766673Z"
+    "created_at": "2026-12-16T08:53:07.595033Z"
   },
   {
-    "id": "auto-83-47686",
+    "id": "auto-83-11397",
     "reference": "ACQUISITION-DE-MATERIELS-INFORMATIQ",
     "objet": "Acquisition de matériels informatiques et d’équipements de vidéosurveillance au profit de la SOREC, en lot unique.",
     "maitre_ouvrage": "Établissement Public",
@@ -189,10 +189,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-05",
-    "created_at": "2026-12-16T04:41:43.766697Z"
+    "created_at": "2026-12-16T08:53:07.595080Z"
   },
   {
-    "id": "auto-86-52954",
+    "id": "auto-86-74799",
     "reference": "FOURNITURE-INSTALLATION-MISE-EN-SER",
     "objet": "Fourniture, installation, mise en service et maintenance d’une plateforme matérielle et logicielle de Calcul Intensif (HPC/GPU) pour le Laboratoire d’Intelligence Artificielle de l’Académie Internationale Mohammed VI de l’Aviation Civile. Tranche ferme : Fourniture installation et mise en service d’une plateforme matérielle et logicielle de Calcul Intensif (HPC/GPU) du Laboratoire d’Intelligence Artificielle de l’Académie Internationale Mohammed VI de l’Aviation Civile. Tranche conditionnelle : Maintenance d’une plateforme matérielle et logicielle de Calcul Intensif (HPC/GPU) du Laboratoire d’Intelligence Artificielle de l’Académie Internationale Mohammed VI de l’Aviation Civile",
     "maitre_ouvrage": "Établissement Public",
@@ -201,10 +201,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-05",
-    "created_at": "2026-12-16T04:41:43.766770Z"
+    "created_at": "2026-12-16T08:53:07.595203Z"
   },
   {
-    "id": "auto-89-70279",
+    "id": "auto-89-61808",
     "reference": "LA-FOURNITURE-ET-LA-MISE-EN-SERVICE",
     "objet": "La fourniture et la mise en service d'équipements informatiques broadcast pour les besoins des chaines Radio de la Société Nationale de Radiodiffusion et de Télévision",
     "maitre_ouvrage": "Établissement Public",
@@ -213,10 +213,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-05",
-    "created_at": "2026-12-16T04:41:43.766799Z"
+    "created_at": "2026-12-16T08:53:07.595257Z"
   },
   {
-    "id": "auto-92-40674",
+    "id": "auto-92-55357",
     "reference": "ACQUISITION-DE-MATERIEL-INFORMATIQU",
     "objet": "Acquisition de matériel informatique, de mobilier de bureau, d’équipements audiovisuels et d’instruments de mesure.",
     "maitre_ouvrage": "Établissement Public",
@@ -225,10 +225,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-05",
-    "created_at": "2026-12-16T04:41:43.766824Z"
+    "created_at": "2026-12-16T08:53:07.595303Z"
   },
   {
-    "id": "auto-95-17308",
+    "id": "auto-95-18945",
     "reference": "ACCOMPAGNEMENT-EN-COMMUNICATION-EN-",
     "objet": "Accompagnement en communication, en relation presse et en communication digitale",
     "maitre_ouvrage": "Établissement Public",
@@ -237,10 +237,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-05",
-    "created_at": "2026-12-16T04:41:43.766839Z"
+    "created_at": "2026-12-16T08:53:07.595341Z"
   },
   {
-    "id": "auto-98-56618",
+    "id": "auto-98-33022",
     "reference": "REFONTE-DES-SOLUTIONS-CYBERSECURITE",
     "objet": "Refonte des solutions cybersécurité :  Lot 1 : • Solution de contrôle des comptes à privilèges pour les accès'internes et à distance, avec 50 accès'et authentification forte. • Maintenance de la solution de contrôle des comptes à privilèges.  Lot 2 : • Relais de messagerie physiques dédiés'à la protection avancée des boîtes aux lettres. • Maintenance des relais de messagerie et des services de protection associés.  Lot 3 : • Relais Web pour la protection avancée de la navigation Internet, avec les licences nécessaires. • Maintenance des relais Web et des services de protection associés.",
     "maitre_ouvrage": "Établissement Public",
@@ -249,10 +249,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-05",
-    "created_at": "2026-12-16T04:41:43.766906Z"
+    "created_at": "2026-12-16T08:53:07.595474Z"
   },
   {
-    "id": "auto-102-95372",
+    "id": "auto-102-82287",
     "reference": "LA-RESTAURATION-ET-LA-RECEPTION-DE-",
     "objet": "La restauration et la réception de diverses personnalités pour le compte de la région casablanca -settat dans le cadre des activités de jumelage",
     "maitre_ouvrage": "Établissement Public",
@@ -261,10 +261,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-05",
-    "created_at": "2026-12-16T04:41:43.766922Z"
+    "created_at": "2026-12-16T08:53:07.595511Z"
   },
   {
-    "id": "auto-105-53277",
+    "id": "auto-105-14964",
     "reference": "EXTENSION-D-UNE-INFRASTRUCTURE-HYPE",
     "objet": "Extension d’une infrastructure hyperconvergée (HCI) pour le compte de la SOREC, en lot unique",
     "maitre_ouvrage": "Établissement Public",
@@ -273,10 +273,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-05",
-    "created_at": "2026-12-16T04:41:43.766945Z"
+    "created_at": "2026-12-16T08:53:07.595554Z"
   },
   {
-    "id": "auto-108-95735",
+    "id": "auto-108-72874",
     "reference": "CONTROLE-REGLEMENTAIRE-DES-EQUIPEME",
     "objet": "Contrôle réglementaire des équipements et installations techniques des différents aéroports du Royaume.",
     "maitre_ouvrage": "Établissement Public",
@@ -285,10 +285,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-05",
-    "created_at": "2026-12-16T04:41:43.766969Z"
+    "created_at": "2026-12-16T08:53:07.595602Z"
   },
   {
-    "id": "auto-111-30004",
+    "id": "auto-111-57953",
     "reference": "LA-CONCESSION-DE-LA-GESTION-DE-LA-B",
     "objet": "La concession de la gestion de la buvette, de la location de l’épicerie et du salon de coiffure à la Cité Universitaire Principale (Amerchiche, Daoudiate –Marrakech) (Lot unique).",
     "maitre_ouvrage": "Établissement Public",
@@ -297,10 +297,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-05",
-    "created_at": "2026-12-16T04:41:43.766995Z"
+    "created_at": "2026-12-16T08:53:07.595645Z"
   },
   {
-    "id": "auto-114-99516",
+    "id": "auto-114-97871",
     "reference": "EVALUATION-DU-POTENTIEL-DE-MISE-EN-",
     "objet": "Évaluation du potentiel de mise en conformité aux normes des EHT en exploitation et non classés'au niveau de la province d’El Jadida",
     "maitre_ouvrage": "Établissement Public",
@@ -309,10 +309,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-05",
-    "created_at": "2026-12-16T04:41:43.767017Z"
+    "created_at": "2026-12-16T08:53:07.595688Z"
   },
   {
-    "id": "auto-117-208",
+    "id": "auto-117-72216",
     "reference": "EVALUATION-DU-POTENTIEL-DE-MISE-EN-",
     "objet": "Évaluation du potentiel de mise en conformité aux normes des EHT en exploitation et non classés'au niveau des provinces de Béni Mellal et de Benslimane",
     "maitre_ouvrage": "Établissement Public",
@@ -321,10 +321,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-05",
-    "created_at": "2026-12-16T04:41:43.767041Z"
+    "created_at": "2026-12-16T08:53:07.595735Z"
   },
   {
-    "id": "auto-121-61137",
+    "id": "auto-121-81368",
     "reference": "PRESTATIONS-DE-GARDIENNAGE-AU-PORT-",
     "objet": "Prestations de gardiennage au port de safi ville",
     "maitre_ouvrage": "Établissement Public",
@@ -333,10 +333,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-05",
-    "created_at": "2026-12-16T04:41:43.767058Z"
+    "created_at": "2026-12-16T08:53:07.595770Z"
   },
   {
-    "id": "auto-124-76312",
+    "id": "auto-124-88872",
     "reference": "LA-REALISATION-DES-PRESTATIONS-DE-G",
     "objet": "La Réalisation des Prestations de gardiennage des équipements et ouvrages de la STEP-SP de la zone industrielle de Tiznit -Commune de Tiznit –Province de Tiznit",
     "maitre_ouvrage": "Établissement Public",
@@ -345,10 +345,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-05",
-    "created_at": "2026-12-16T04:41:43.767087Z"
+    "created_at": "2026-12-16T08:53:07.595822Z"
   },
   {
-    "id": "auto-127-97357",
+    "id": "auto-127-94883",
     "reference": "LA-REALISATION-DES-PRESTATIONS-DE-S",
     "objet": "La Réalisation des Prestations de Sécurité, de gardiennage, de maintenance, et d’entretien de l’Opération AMELEN 1ére TRANCHE, sis à La Commune territoriale TIZNIT, Province de TIZNIT.",
     "maitre_ouvrage": "Établissement Public",
@@ -357,10 +357,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-05",
-    "created_at": "2026-12-16T04:41:43.767116Z"
+    "created_at": "2026-12-16T08:53:07.595876Z"
   },
   {
-    "id": "auto-130-65974",
+    "id": "auto-130-57634",
     "reference": "PRESTATIONS-DE-GARDIENNAGE-ET-DE-SU",
     "objet": "Prestations de gardiennage et de surveillance des locaux de la societe al omrane tanger – tetouan – al hoceima et de ses agences territoriales",
     "maitre_ouvrage": "Établissement Public",
@@ -369,10 +369,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-05",
-    "created_at": "2026-12-16T04:41:43.767137Z"
+    "created_at": "2026-12-16T08:53:07.595918Z"
   },
   {
-    "id": "auto-133-36273",
+    "id": "auto-133-60220",
     "reference": "LA-REALISATION-DES-PRESTATIONS-DE-G",
     "objet": "La realisation des prestations de gardiennage et de surveillance des locaux de la commune d’el jadida",
     "maitre_ouvrage": "Établissement Public",
@@ -381,10 +381,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-05",
-    "created_at": "2026-12-16T04:41:43.767158Z"
+    "created_at": "2026-12-16T08:53:07.595958Z"
   },
   {
-    "id": "auto-136-56999",
+    "id": "auto-136-79349",
     "reference": "GESTION-ET-SURVEILLANCE-DES-OUVRAGE",
     "objet": "Gestion et surveillance des ouvrages de production d’eau potable relevant de l’unité de production Nord Agadir du secteur de production Agadir Inezgane",
     "maitre_ouvrage": "Établissement Public",
@@ -393,6 +393,6 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-05",
-    "created_at": "2026-12-16T04:41:43.767178Z"
+    "created_at": "2026-12-16T08:53:07.595997Z"
   }
 ]
