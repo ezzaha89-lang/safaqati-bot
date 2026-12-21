@@ -1,6 +1,6 @@
 [
   {
-    "id": "auto-21-66509",
+    "id": "auto-21-28588",
     "reference": "ACHAT-D-UN-VEHICULE-DE-SERVICE-BDC-",
     "objet": "Ouvert Fournitures Dans 3 jours Achat d'un véhicule de service. Essaouira Clôture 24 décembre 2026",
     "maitre_ouvrage": "Acquisition et installation d’un logiciel de calcul de la révision des prix des marchés publics au profit de l’Agence Urbaine d’Essaouira.",
@@ -9,10 +9,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-24",
-    "created_at": "2026-12-21T01:14:14.645415Z"
+    "created_at": "2026-12-21T04:56:27.901041Z"
   },
   {
-    "id": "auto-22-32611",
+    "id": "auto-22-16228",
     "reference": "ACQUISITION-ET-INSTALLATION-D-UN-LO",
     "objet": "Ouvert Informatique & digital Dans 3 jours Acquisition et installation d’un logiciel de calcul de la révision des prix des marchés publics au profit de l’Agence Urbaine d’Essaouira. Essaouira Clôture 24 décembre 2026",
     "maitre_ouvrage": "Acquisition et installation d’un logiciel de calcul de la révision des prix des marchés publics au profit de l’Agence Urbaine d’Essaouira.",
@@ -21,10 +21,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-24",
-    "created_at": "2026-12-21T01:14:14.645523Z"
+    "created_at": "2026-12-21T04:56:27.901198Z"
   },
   {
-    "id": "auto-43-80548",
+    "id": "auto-43-14160",
     "reference": "L-ENTRETIEN-DU-RESEAU-D-EAU-POTABLE",
     "objet": "L’entretien du réseau d’eau potable de la province de Tinghir.",
     "maitre_ouvrage": "Établissement Public",
@@ -33,10 +33,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T01:14:14.645585Z"
+    "created_at": "2026-12-21T04:56:27.901279Z"
   },
   {
-    "id": "auto-44-48832",
+    "id": "auto-44-43884",
     "reference": "L-ENTRETIEN-DU-RESEAU-D-EAU-POTABLE",
     "objet": "Télécharger le DCE",
     "maitre_ouvrage": "L’entretien du réseau d’eau potable de la province de Tinghir.",
@@ -45,10 +45,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-12",
-    "created_at": "2026-12-21T01:14:14.645656Z"
+    "created_at": "2026-12-21T04:56:27.901375Z"
   },
   {
-    "id": "auto-46-12487",
+    "id": "auto-46-62287",
     "reference": "LA-REALISATION-DES-NOUVEAUX-BRANCHE",
     "objet": "La réalisation des nouveaux branchements d’eau potable au niveau de la Province de Tinghir.",
     "maitre_ouvrage": "Établissement Public",
@@ -57,10 +57,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T01:14:14.645690Z"
+    "created_at": "2026-12-21T04:56:27.901424Z"
   },
   {
-    "id": "auto-50-26757",
+    "id": "auto-50-21694",
     "reference": "TRAVAUX-D-AMENAGEMENT-DU-LOCAL-SCAN",
     "objet": "Travaux d'aménagement du local scanner relevant du district sanitaire casa-anfa.",
     "maitre_ouvrage": "Établissement Public",
@@ -69,10 +69,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T01:14:14.645722Z"
+    "created_at": "2026-12-21T04:56:27.901470Z"
   },
   {
-    "id": "auto-53-69212",
+    "id": "auto-53-43001",
     "reference": "ALIMENTATION-EN-EAU-POTABLE-DU-DOUA",
     "objet": "Alimentation en eau potable du douars relevant de la commune (construction de deux chateaux d’eau de 25 m3 aux douars : elmourabitine et ait ouarkha et realisation de conduite de refoulement).",
     "maitre_ouvrage": "Établissement Public",
@@ -81,10 +81,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T01:14:14.645765Z"
+    "created_at": "2026-12-21T04:56:27.901531Z"
   },
   {
-    "id": "auto-56-78271",
+    "id": "auto-56-45561",
     "reference": "TRAVAUX-D-AMENAGEMENT-DES-PISTES-DE",
     "objet": "Travaux d'amenagement des pistes des douars suivante : azeoioi, cherita, kelaa - dehar, beridiya - hejar akab et ghefafra et du fosse betonne de la piste du douar kelouaa, commune de moulay bouchta - province de taounate",
     "maitre_ouvrage": "Établissement Public",
@@ -93,10 +93,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T01:14:14.645792Z"
+    "created_at": "2026-12-21T04:56:27.901571Z"
   },
   {
-    "id": "auto-60-3592",
+    "id": "auto-60-7505",
     "reference": "TRAVAUX-DE-CONFECTION-MISE-EN-PLACE",
     "objet": "Travaux de confection, mise en place, peinture et écriture des bornes des points de repère du réseau routier RP relevant de la S.E.T.L de Youssoufia. -Région Marrakech-Safi",
     "maitre_ouvrage": "Établissement Public",
@@ -105,10 +105,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T01:14:14.645820Z"
+    "created_at": "2026-12-21T04:56:27.901610Z"
   },
   {
-    "id": "auto-64-87219",
+    "id": "auto-64-6436",
     "reference": "FOURNITURE-DES-BOITES-DE-JONCTION-E",
     "objet": "Fourniture des boites de jonction et d’extrémité HTA pour le compte de la SRM-DT",
     "maitre_ouvrage": "Établissement Public",
@@ -117,10 +117,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T01:14:14.645847Z"
+    "created_at": "2026-12-21T04:56:27.901651Z"
   },
   {
-    "id": "auto-67-67873",
+    "id": "auto-67-87537",
     "reference": "ACQUISITION-D-UN-MINIBUS-AMENAGE-PO",
     "objet": "Acquisition d'un minibus aménagé pour le transport des jeunes joueurs du mouloudia club d'oujda.",
     "maitre_ouvrage": "Établissement Public",
@@ -129,10 +129,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T01:14:14.645870Z"
+    "created_at": "2026-12-21T04:56:27.901686Z"
   },
   {
-    "id": "auto-70-18624",
+    "id": "auto-70-12071",
     "reference": "ACQUISITION-DES-COMPTEURS-A-PREPAIE",
     "objet": "Acquisition des compteurs à prépaiement évolutifs compatibles à la norme STS (Préfecture Inezgane Ait Melloul)",
     "maitre_ouvrage": "Établissement Public",
@@ -141,10 +141,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T01:14:14.645904Z"
+    "created_at": "2026-12-21T04:56:27.901736Z"
   },
   {
-    "id": "auto-73-40325",
+    "id": "auto-73-1072",
     "reference": "FOURNITURE-TRANSPORT-ET-LIVRAISON-D",
     "objet": "Fourniture, transport et livraison de polymères cationiques sous forme de poudre et d’émulsion, destinés'aux stations d’épuration des eaux usées de L’Qliaa, Aourir et Imi Ouaddar, relevant du Grand Agadir.",
     "maitre_ouvrage": "Établissement Public",
@@ -153,10 +153,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T01:14:14.645936Z"
+    "created_at": "2026-12-21T04:56:27.901783Z"
   },
   {
-    "id": "auto-76-17844",
+    "id": "auto-76-85030",
     "reference": "FOURNITURE-TRANSPORT-ET-LIVRAISON-D",
     "objet": "Fourniture, transport et livraison d’appareils scientifiques destinés'aux laboratoires des stations d’épuration des eaux usées relevant de la région Souss Massa.",
     "maitre_ouvrage": "Établissement Public",
@@ -165,10 +165,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T01:14:14.645972Z"
+    "created_at": "2026-12-21T04:56:27.901834Z"
   },
   {
-    "id": "auto-79-97878",
+    "id": "auto-79-2343",
     "reference": "ACQUISITION-DES-EQUIPEMENTS-DES-POS",
     "objet": "Acquisition des équipements des postes sources (Préfecture Agadir Ida Outanane)",
     "maitre_ouvrage": "Établissement Public",
@@ -177,10 +177,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T01:14:14.645996Z"
+    "created_at": "2026-12-21T04:56:27.901870Z"
   },
   {
-    "id": "auto-83-76343",
+    "id": "auto-83-86675",
     "reference": "FOURNITURE-INSTALLATION-ET-MISE-EN-",
     "objet": "Fourniture, installation et mise en service des Disjoncteurs Réenclencheurs en Réseau (DRR), des Interrupteurs triphasés'Aériens Télécommandés'à ouverture dans le Creux de Tension (IAT-CT) et Détecteurs de Défauts Aériens Communicants (DDAC) pour la Société Régionale Multiservices Souss Massa (Préfecture Agadir Ida Outanane)",
     "maitre_ouvrage": "Établissement Public",
@@ -189,10 +189,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T01:14:14.646038Z"
+    "created_at": "2026-12-21T04:56:27.901925Z"
   },
   {
-    "id": "auto-86-74402",
+    "id": "auto-86-40979",
     "reference": "ENTRETIEN-ET-MAINTENANCE-DES-EQUIPE",
     "objet": "Entretien et maintenance des équipements informatiques pour le compte du Ministère de l’Industrie, du Commerce, de l’Investissement et de l’Inclusion Economique - Département de l’Investissement à Rabat en lot unique.",
     "maitre_ouvrage": "Établissement Public",
@@ -201,10 +201,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T01:14:14.646063Z"
+    "created_at": "2026-12-21T04:56:27.901962Z"
   },
   {
-    "id": "auto-89-87758",
+    "id": "auto-89-65436",
     "reference": "ACHAT-DE-PAPETERIE-DE-FOURNITURES-D",
     "objet": "Achat de papeterie, de fournitures de bureau, de fournitures informatiques et de consommables d’impression destinés'à l’organisation des examens de la 6ᵉ année de l’enseignement primaire, de la 3ᵉ année de l’enseignement secondaire collégial et des examens du baccalauréat, au profit de l’Académie régionale d’éducation et de formation de la région de Casablanca-Settat.",
     "maitre_ouvrage": "Établissement Public",
@@ -213,10 +213,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T01:14:14.646094Z"
+    "created_at": "2026-12-21T04:56:27.902007Z"
   },
   {
-    "id": "auto-92-79599",
+    "id": "auto-92-57578",
     "reference": "ACQUISITION-ET-MISE-A-NIVEAU-DES-LO",
     "objet": "Acquisition et mise à niveau des logiciels et solutions informatiques de la SOREC, en lot unique",
     "maitre_ouvrage": "Établissement Public",
@@ -225,10 +225,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T01:14:14.646127Z"
+    "created_at": "2026-12-21T04:56:27.902077Z"
   },
   {
-    "id": "auto-95-2285",
+    "id": "auto-95-5099",
     "reference": "ACQUISITION-ET-MISE-A-NIVEAU-DES-SO",
     "objet": "Acquisition et mise à niveau des solutions de sécurité informatique de la SOREC, en lot unique",
     "maitre_ouvrage": "Établissement Public",
@@ -237,10 +237,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T01:14:14.646158Z"
+    "created_at": "2026-12-21T04:56:27.902143Z"
   },
   {
-    "id": "auto-98-6633",
+    "id": "auto-98-65253",
     "reference": "MAINTENANCE-DU-SYSTEME-DE-CABLAGE-I",
     "objet": "Maintenance du systeme de cablage informatique",
     "maitre_ouvrage": "Établissement Public",
@@ -249,10 +249,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T01:14:14.646177Z"
+    "created_at": "2026-12-21T04:56:27.902174Z"
   },
   {
-    "id": "auto-102-20963",
+    "id": "auto-102-18076",
     "reference": "LOCATION-DES-ENGINS-AVEC-CHAUFFEUR-",
     "objet": "Location des engins avec chauffeur et frais de fonctionnement au profit de la commune ain harrouda",
     "maitre_ouvrage": "Établissement Public",
@@ -261,10 +261,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T01:14:14.646197Z"
+    "created_at": "2026-12-21T04:56:27.902207Z"
   },
   {
-    "id": "auto-105-87645",
+    "id": "auto-105-16315",
     "reference": "GESTION-ET-SUIVI-DE-FONCTIONNEMENT-",
     "objet": "Gestion et suivi de fonctionnement des STEP et stations de relevage aux centres d’Agdez et Tazarine Province de Zagora",
     "maitre_ouvrage": "Établissement Public",
@@ -273,10 +273,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T01:14:14.646229Z"
+    "created_at": "2026-12-21T04:56:27.902254Z"
   },
   {
-    "id": "auto-108-57485",
+    "id": "auto-108-42074",
     "reference": "OCTROI-D-EXPLOITATION-DE-LA-PISCINE",
     "objet": "Octroi d'Exploitation de la Piscine Communale et Annexes au Parc 11 Janvier à la Commune de Tinejdad Province Errachidia",
     "maitre_ouvrage": "Établissement Public",
@@ -285,10 +285,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T01:14:14.646262Z"
+    "created_at": "2026-12-21T04:56:27.902299Z"
   },
   {
-    "id": "auto-111-40458",
+    "id": "auto-111-26362",
     "reference": "MARCHE-H5R-1075301",
     "objet": "بيع العتاد واثاث المكتب المستغنى عنه والمتلاشيات",
     "maitre_ouvrage": "Établissement Public",
@@ -297,10 +297,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T01:14:14.646285Z"
+    "created_at": "2026-12-21T04:56:27.902333Z"
   },
   {
-    "id": "auto-114-59549",
+    "id": "auto-114-20053",
     "reference": "L-OCCUPATION-TEMPORAIRE-DU-DOMAINE-",
     "objet": "L'occupation temporaire du domaine public de cinq parking en cinq lot",
     "maitre_ouvrage": "Établissement Public",
@@ -309,10 +309,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T01:14:14.646304Z"
+    "created_at": "2026-12-21T04:56:27.902363Z"
   },
   {
-    "id": "auto-117-85251",
+    "id": "auto-117-70872",
     "reference": "CARACTERISATION-DE-L-EAU-POTABLE-DA",
     "objet": "Caractérisation de l’eau potable dans le périmètre d’action de la Société Régionale Multiservices Région Marrakech-Safi (SRM-MS) pour le compte du SPC-MS.",
     "maitre_ouvrage": "Établissement Public",
@@ -321,10 +321,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T01:14:14.646327Z"
+    "created_at": "2026-12-21T04:56:27.902398Z"
   },
   {
-    "id": "auto-121-40110",
+    "id": "auto-121-48482",
     "reference": "PRESTATIONS-DE-GARDIENNAGE-ET-DE-SU",
     "objet": "Prestations de gardiennage et de surveillance du grand stade de tanger et des sites d'entraînement annexes",
     "maitre_ouvrage": "Établissement Public",
@@ -333,10 +333,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T01:14:14.646361Z"
+    "created_at": "2026-12-21T04:56:27.902438Z"
   },
   {
-    "id": "auto-124-9899",
+    "id": "auto-124-44667",
     "reference": "PRESTATION-DE-SURVEILLANCE-ET-DE-GA",
     "objet": "Prestation de surveillance et de gardiennage du club Bellevue et de ses dépendances relevant de la Fondation pour la promotion des œuvres sociales au profit des fonctionnaires et agents du Ministère de la jeunesse et des sports",
     "maitre_ouvrage": "Établissement Public",
@@ -345,10 +345,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T01:14:14.646405Z"
+    "created_at": "2026-12-21T04:56:27.902500Z"
   },
   {
-    "id": "auto-127-72874",
+    "id": "auto-127-70029",
     "reference": "PRESTATIONS-DE-GARDIENNAGE-AU-PORT-",
     "objet": "Prestations de gardiennage au port de safi ville",
     "maitre_ouvrage": "Établissement Public",
@@ -357,10 +357,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T01:14:14.646424Z"
+    "created_at": "2026-12-21T04:56:27.902528Z"
   },
   {
-    "id": "auto-130-35913",
+    "id": "auto-130-38101",
     "reference": "LA-REALISATION-DES-PRESTATIONS-DE-G",
     "objet": "La Réalisation des Prestations de gardiennage des équipements et ouvrages de la STEP-SP de la zone industrielle de Tiznit -Commune de Tiznit –Province de Tiznit",
     "maitre_ouvrage": "Établissement Public",
@@ -369,10 +369,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T01:14:14.646463Z"
+    "created_at": "2026-12-21T04:56:27.902581Z"
   },
   {
-    "id": "auto-133-9085",
+    "id": "auto-133-82401",
     "reference": "LA-REALISATION-DES-PRESTATIONS-DE-S",
     "objet": "La Réalisation des Prestations de Sécurité, de gardiennage, de maintenance, et d’entretien de l’Opération AMELEN 1ére TRANCHE, sis à La Commune territoriale TIZNIT, Province de TIZNIT.",
     "maitre_ouvrage": "Établissement Public",
@@ -381,10 +381,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T01:14:14.646502Z"
+    "created_at": "2026-12-21T04:56:27.902662Z"
   },
   {
-    "id": "auto-136-10673",
+    "id": "auto-136-61424",
     "reference": "PRESTATIONS-DE-GARDIENNAGE-ET-DE-SU",
     "objet": "Prestations de gardiennage et de surveillance des locaux de la societe al omrane tanger – tetouan – al hoceima et de ses agences territoriales",
     "maitre_ouvrage": "Établissement Public",
@@ -393,6 +393,6 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T01:14:14.646527Z"
+    "created_at": "2026-12-21T04:56:27.902743Z"
   }
 ]
