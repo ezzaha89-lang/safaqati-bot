@@ -1,114 +1,126 @@
 [
   {
-    "id": "auto-21-78997",
-    "reference": "RENOUVELLEMENT-ET-EXTENSION-DES-EQU",
-    "objet": "Ouvert Fournitures Demain Renouvellement et extension des équipements de vidéosurveillance pour les besoins de la Direction de l’Exploitation au Port de Casablanca Trafics Polyvalents. Casablanca Clôture 22 décembre 2026",
+    "id": "auto-21-48276",
+    "reference": "ACHAT-DE-LA-FOURNITURE-POUR-MATERIE",
+    "objet": "Ouvert Informatique & digital Dans 2 jours ACHAT DE LA FOURNITURE POUR MATERIEL INFORMATIQUE POUR BESOIN DE LA FACULTE. Ouarzazate Clôture 24 décembre 2026",
     "maitre_ouvrage": "Établissement Public",
-    "ville": "Casablanca",
-    "category": "travaux",
-    "source": "pmmp",
-    "estimation_mad": null,
-    "deadline_date": "2026-12-22",
-    "created_at": "2026-12-21T22:54:22.453972Z"
-  },
-  {
-    "id": "auto-22-30137",
-    "reference": "EXTENSION-DU-RESEAU-WIFI-A-MARSA-MA",
-    "objet": "Ouvert Services généraux Demain Extension du réseau WIFI à Marsa Maroc au port d’Agadir Agadir Clôture 22 décembre 2026",
-    "maitre_ouvrage": "Établissement Public",
-    "ville": "Casablanca",
-    "category": "travaux",
-    "source": "pmmp",
-    "estimation_mad": null,
-    "deadline_date": "2026-12-22",
-    "created_at": "2026-12-21T22:54:22.454053Z"
-  },
-  {
-    "id": "auto-43-343",
-    "reference": "TRAVAUX-D-APPLICATION-DU-REVETEMENT",
-    "objet": "Travaux d’application du revetement anticorrosion sur la structure metallique du pont falaise de marsa maroc au port de mohammedia",
-    "maitre_ouvrage": "Établissement Public",
-    "ville": "Mohammedia",
-    "category": "travaux",
-    "source": "pmmp",
-    "estimation_mad": null,
-    "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T22:54:22.454127Z"
-  },
-  {
-    "id": "auto-44-77912",
-    "reference": "TRAVAUX-D-APPLICATION-DU-REVETEMENT",
-    "objet": "Télécharger le DCE",
-    "maitre_ouvrage": "MARSA / DEPM - DIRECTION DE L'EXPLOITATION AU PORT DE MOHAMMEDIA",
-    "ville": "Mohammedia",
+    "ville": "Maroc",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-24",
-    "created_at": "2026-12-21T22:54:22.454212Z"
+    "created_at": "2026-12-22T06:16:47.125971Z"
   },
   {
-    "id": "auto-46-71723",
-    "reference": "TRAVAUX-DE-REMISE-EN-ETAT-DES-MATS-",
-    "objet": "Travaux de remise en état des mäts et poteaux d’eclairage de marsa maroc au port de mohammedia",
+    "id": "auto-22-9888",
+    "reference": "ACHAT-DE-PETIT-OUTILLAGE-ET-VERRERI",
+    "objet": "Ouvert Fournitures Dans 2 jours ACHAT DE PETIT OUTILLAGE ET VERRERIE POUR LE LABORATOIRE DE CHIMIE DE FACULTE Ouarzazate Clôture 24 décembre 2026",
     "maitre_ouvrage": "Établissement Public",
-    "ville": "Mohammedia",
+    "ville": "Maroc",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T22:54:22.454246Z"
+    "deadline_date": "2026-12-24",
+    "created_at": "2026-12-22T06:16:47.126097Z"
   },
   {
-    "id": "auto-50-23666",
-    "reference": "TRAVAUX-DE-CONSTRUCTION-DE-DEUX-BAT",
-    "objet": "Travaux de construction de deux batiments de fouilles au niveau du port de nador",
+    "id": "auto-43-57288",
+    "reference": "TRAVAUX-D-AMENAGEMENT-DU-DATACENTER",
+    "objet": "Travaux d’aménagement du Datacenter CHA et mise à niveau des systèmes Vidéosurveillance et WIFI - (Marché à tranches conditionnelles).",
     "maitre_ouvrage": "Établissement Public",
-    "ville": "Nador",
+    "ville": "Maroc",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T22:54:22.454271Z"
+    "deadline_date": "2027-01-11",
+    "created_at": "2026-12-22T06:16:47.126199Z"
   },
   {
-    "id": "auto-53-9960",
-    "reference": "TRAVAUX-D-AMENAGEMENT-D-UNE-SALLE-D",
-    "objet": "Travaux d’aménagement d’une salle d’archives techniques au port de Nador.",
+    "id": "auto-44-13487",
+    "reference": "TRAVAUX-D-AMENAGEMENT-DU-DATACENTER",
+    "objet": "Télécharger le DCE",
     "maitre_ouvrage": "Établissement Public",
-    "ville": "Nador",
+    "ville": "Agadir",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T22:54:22.454299Z"
+    "deadline_date": "2027-01-12",
+    "created_at": "2026-12-22T06:16:47.126302Z"
   },
   {
-    "id": "auto-57-37102",
-    "reference": "TRAVAUX-DE-RENFORCEMENT-DE-LA-CHAUS",
-    "objet": "Travaux de renforcement de la chaussee au mole de commerce du port de nador",
+    "id": "auto-47-61202",
+    "reference": "TRAVAUX-D-ENTRETIEN-ET-DE-REPARATIO",
+    "objet": "Travaux d’entretien et de réparation des infrastructures d’irrigation au niveau de la zone de la Grande Hydraulique de l’ORMVA d’Ouarzazate (Vallée du Drâa et Périmètre d’Idelsan), Provinces de Zagora et Ouarzazate.",
     "maitre_ouvrage": "Établissement Public",
-    "ville": "Nador",
+    "ville": "Maroc",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T22:54:22.454320Z"
+    "deadline_date": "2027-01-11",
+    "created_at": "2026-12-22T06:16:47.126361Z"
   },
   {
-    "id": "auto-60-7361",
-    "reference": "TRAVAUX-D-AMENAGEMENT-ET-DE-MISE-EN",
-    "objet": "Travaux d’amenagement et de mise en conformite des issues de secours du tunnel fixe en beton de la gare maritime du port de nador",
+    "id": "auto-51-42318",
+    "reference": "TRAVAUX-DE-CONSTRUCTION-DES-OUVRAGE",
+    "objet": "Travaux de construction des ouvrages d'art suivantes : 2 entre douar doum et douar maizia commune ouled fares elhalla province de settat",
     "maitre_ouvrage": "Établissement Public",
-    "ville": "Nador",
+    "ville": "Settat",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T22:54:22.454352Z"
+    "deadline_date": "2027-01-11",
+    "created_at": "2026-12-22T06:16:47.126388Z"
   },
   {
-    "id": "auto-64-23560",
+    "id": "auto-55-68804",
+    "reference": "REALISATION-DES-ETUDES-TECHNIQUES-D",
+    "objet": "Réalisation des études techniques d’exécution des travaux de construction des pistes pastorales au niveau des communes territoriales d’Ait Hani et Ait Sedrate, province de Tinghir, et N'Kob province de Zagora dans le cadre du programme de développement des parcours.",
+    "maitre_ouvrage": "Établissement Public",
+    "ville": "Maroc",
+    "category": "travaux",
+    "source": "pmmp",
+    "estimation_mad": null,
+    "deadline_date": "2027-01-11",
+    "created_at": "2026-12-22T06:16:47.126449Z"
+  },
+  {
+    "id": "auto-58-20257",
+    "reference": "ETUDES-TECHNIQUES-ET-SUIVI-DES-TRAV",
+    "objet": "Etudes techniques et suivi des travaux de mise a niveau urbaine a la ville de tetouan - amenagement de l'entree de l'aeroport de tetouan -",
+    "maitre_ouvrage": "Établissement Public",
+    "ville": "Maroc",
+    "category": "travaux",
+    "source": "pmmp",
+    "estimation_mad": null,
+    "deadline_date": "2027-01-11",
+    "created_at": "2026-12-22T06:16:47.126476Z"
+  },
+  {
+    "id": "auto-61-6779",
+    "reference": "TRAVAUX-DE-REHABILITATION-DE-L-ETAN",
+    "objet": "Travaux de réhabilitation de l’étanchéité de la station d’épuration des eaux usées du centre Ouled Frej type lagunage naturel",
+    "maitre_ouvrage": "Établissement Public",
+    "ville": "Maroc",
+    "category": "travaux",
+    "source": "pmmp",
+    "estimation_mad": null,
+    "deadline_date": "2027-01-11",
+    "created_at": "2026-12-22T06:16:47.126515Z"
+  },
+  {
+    "id": "auto-65-13484",
+    "reference": "LA-FOURNITURE-ET-LA-LIVRAISON-DE-GA",
+    "objet": "La fourniture et la livraison de gasoil usine destiné aux différents sites ONEE-BE hors provinces du Sud",
+    "maitre_ouvrage": "Établissement Public",
+    "ville": "Maroc",
+    "category": "travaux",
+    "source": "pmmp",
+    "estimation_mad": null,
+    "deadline_date": "2027-01-11",
+    "created_at": "2026-12-22T06:16:47.126551Z"
+  },
+  {
+    "id": "auto-68-40532",
     "reference": "RENOUVELLEMENT-ET-EXTENSION-DES-EQU",
     "objet": "Renouvellement et extension des équipements de vidéosurveillance pour les besoins de la Direction de l’Exploitation au Port de Casablanca Trafics Polyvalents.",
     "maitre_ouvrage": "Établissement Public",
@@ -116,11 +128,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T22:54:22.454374Z"
+    "deadline_date": "2027-01-11",
+    "created_at": "2026-12-22T06:16:47.126576Z"
   },
   {
-    "id": "auto-67-52394",
+    "id": "auto-71-93013",
     "reference": "FOURNITURE-DES-DEFENSES-POUR-LE-COM",
     "objet": "Fourniture des défenses pour le compte de Marsa Maroc à la Direction de l’Exploitation au Port de Casablanca Trafics Polyvalents",
     "maitre_ouvrage": "Établissement Public",
@@ -128,11 +140,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T22:54:22.454394Z"
+    "deadline_date": "2027-01-11",
+    "created_at": "2026-12-22T06:16:47.126599Z"
   },
   {
-    "id": "auto-70-28703",
+    "id": "auto-74-61011",
     "reference": "MODERNISATION-SECURISATION-ET-OPTIM",
     "objet": "Modernisation, Sécurisation et Optimisation de la plateforme Microsoft de Marsa Maroc",
     "maitre_ouvrage": "Établissement Public",
@@ -140,11 +152,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T22:54:22.454421Z"
+    "deadline_date": "2027-01-11",
+    "created_at": "2026-12-22T06:16:47.126631Z"
   },
   {
-    "id": "auto-73-90946",
+    "id": "auto-77-26663",
     "reference": "FOURNITURE-DE-MODULES-ET-PIECES-DE-",
     "objet": "Fourniture de modules et pièces de rechange pour les engins de manutention aux ports de nador, de tanger med, de casablanca, de jorf lasfar, de safi et d’agadir .",
     "maitre_ouvrage": "Établissement Public",
@@ -152,11 +164,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T22:54:22.454443Z"
+    "deadline_date": "2027-01-11",
+    "created_at": "2026-12-22T06:16:47.126655Z"
   },
   {
-    "id": "auto-76-67695",
+    "id": "auto-80-96689",
     "reference": "LA-VENTE-D-UN-ELEVATEUR-REFORME-DE-",
     "objet": "La vente d’un élévateur réformé de marsa maroc au port de mohammedia",
     "maitre_ouvrage": "Établissement Public",
@@ -164,23 +176,23 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T22:54:22.454471Z"
+    "deadline_date": "2027-01-11",
+    "created_at": "2026-12-22T06:16:47.126684Z"
   },
   {
-    "id": "auto-79-47459",
-    "reference": "FOURNITURE-DE-PELLE-HYDRAULIQUE-POU",
-    "objet": "Fourniture de pelle hydraulique pour le compte de la Direction de l’Exploitation au Port de Casablanca Trafics Polyvalents",
+    "id": "auto-84-47489",
+    "reference": "LES-PRESTATIONS-DE-GESTION-MULTI-TE",
+    "objet": "Les prestations de gestion multi-techniques des locaux de l’Institut National des Postes et Télécommunications",
     "maitre_ouvrage": "Établissement Public",
-    "ville": "Casablanca",
+    "ville": "Maroc",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T22:54:22.454491Z"
+    "deadline_date": "2027-01-11",
+    "created_at": "2026-12-22T06:16:47.126724Z"
   },
   {
-    "id": "auto-83-51285",
+    "id": "auto-87-73287",
     "reference": "REDONDANCE-ET-BACKUP-DE-L-INFRASTRU",
     "objet": "Redondance et backup de l’infrastructure reseau informatique pour le compte de marsa maroc – depjl",
     "maitre_ouvrage": "Établissement Public",
@@ -188,11 +200,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T22:54:22.454520Z"
+    "deadline_date": "2027-01-11",
+    "created_at": "2026-12-22T06:16:47.126759Z"
   },
   {
-    "id": "auto-86-20389",
+    "id": "auto-90-23899",
     "reference": "VENTE-DES-EQUIPEMENTS-INFORMATIQUES",
     "objet": "Vente des équipements informatiques réformés'appartenant à la Direction de l’Exploitation au Port de Casablanca Trafics Polyvalents",
     "maitre_ouvrage": "Établissement Public",
@@ -200,11 +212,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T22:54:22.454540Z"
+    "deadline_date": "2027-01-11",
+    "created_at": "2026-12-22T06:16:47.126781Z"
   },
   {
-    "id": "auto-89-40446",
+    "id": "auto-93-5624",
     "reference": "FOURNITURE-DE-POSTES-DE-TRAVAIL-ET-",
     "objet": "Fourniture de postes de travail et équipements informatiques pour la societe west med container terminal (wmct)",
     "maitre_ouvrage": "Établissement Public",
@@ -212,11 +224,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T22:54:22.454571Z"
+    "deadline_date": "2027-01-11",
+    "created_at": "2026-12-22T06:16:47.126818Z"
   },
   {
-    "id": "auto-92-618",
+    "id": "auto-96-85667",
     "reference": "FOURNITURE-DE-MATERIEL-INFORMATIQUE",
     "objet": "Fourniture de materiel informatique, cameras et materiel divers pour la gestion de stock au port de casablanca.",
     "maitre_ouvrage": "Établissement Public",
@@ -224,11 +236,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T22:54:22.454590Z"
+    "deadline_date": "2027-01-11",
+    "created_at": "2026-12-22T06:16:47.126837Z"
   },
   {
-    "id": "auto-95-8157",
+    "id": "auto-99-52950",
     "reference": "MAINTENANCE-DES-EQUIPEMENTS-RDT-ET-",
     "objet": "Maintenance des équipements RDT et du parc micro-informatique pour le compte de la société Terminal à Conteneurs 3 du Port de Casablanca.",
     "maitre_ouvrage": "Établissement Public",
@@ -236,23 +248,23 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T22:54:22.454611Z"
+    "deadline_date": "2027-01-11",
+    "created_at": "2026-12-22T06:16:47.126863Z"
   },
   {
-    "id": "auto-98-37078",
-    "reference": "FOURNITURE-DE-MATRIEL-INFORMATIQUE-",
-    "objet": "Fourniture de matriel informatique pour la direction de l’exploitation au port de laayoune",
+    "id": "auto-103-91612",
+    "reference": "LA-REALISATION-D-UN-PANORAMA-DES-IN",
+    "objet": "La réalisation d’un panorama des investissements touristiques au Maroc.",
     "maitre_ouvrage": "Établissement Public",
     "ville": "Maroc",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T22:54:22.454641Z"
+    "deadline_date": "2027-01-11",
+    "created_at": "2026-12-22T06:16:47.126895Z"
   },
   {
-    "id": "auto-102-32812",
+    "id": "auto-106-96852",
     "reference": "EXTENSION-DU-RESEAU-WIFI-A-MARSA-MA",
     "objet": "Extension du réseau WIFI à Marsa Maroc au port d’Agadir",
     "maitre_ouvrage": "Établissement Public",
@@ -260,11 +272,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T22:54:22.454662Z"
+    "deadline_date": "2027-01-11",
+    "created_at": "2026-12-22T06:16:47.126919Z"
   },
   {
-    "id": "auto-105-27258",
+    "id": "auto-109-30870",
     "reference": "L-ASSISTANCE-POUR-LA-REALISATION-DE",
     "objet": "L’assistance pour la réalisation des opérations accessoires liées à la manutention et transit des marchandises traitées des navires vraquiers et divers, aux Terminaux Polyvalents de Marsa Maroc à la Direction de l'Exploitation au Port de Casablanca Trafics Polyvalents.",
     "maitre_ouvrage": "Établissement Public",
@@ -272,11 +284,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T22:54:22.454702Z"
+    "deadline_date": "2027-01-11",
+    "created_at": "2026-12-22T06:16:47.126948Z"
   },
   {
-    "id": "auto-108-93201",
+    "id": "auto-112-4670",
     "reference": "PRESTATION-DE-MISE-A-DISPOSITION-DE",
     "objet": "Prestation de mise a disposition de matelots lamaneurs pour la direction de l’exploitation au port de nador.",
     "maitre_ouvrage": "Établissement Public",
@@ -284,11 +296,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T22:54:22.454732Z"
+    "deadline_date": "2027-01-11",
+    "created_at": "2026-12-22T06:16:47.126981Z"
   },
   {
-    "id": "auto-111-17598",
+    "id": "auto-115-55467",
     "reference": "LA-SOUS-CONCESSION-POUR-LA-VALORISA",
     "objet": "La sous-concession pour la valorisation des réserves foncières sur le réseau autoroutier / Réserves foncières ( Tranche n°1 )",
     "maitre_ouvrage": "Établissement Public",
@@ -296,11 +308,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T22:54:22.454771Z"
+    "deadline_date": "2027-01-11",
+    "created_at": "2026-12-22T06:16:47.127020Z"
   },
   {
-    "id": "auto-114-84285",
+    "id": "auto-118-12785",
     "reference": "PRESTATIONS-DE-JARDINAGE-DES-ESPACE",
     "objet": "Prestations de jardinage des espaces verts au profit de la Faculté de Médecine et de Pharmacie de Casablanca, en lot Unique",
     "maitre_ouvrage": "Établissement Public",
@@ -308,23 +320,23 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T22:54:22.454794Z"
+    "deadline_date": "2027-01-11",
+    "created_at": "2026-12-22T06:16:47.127043Z"
   },
   {
-    "id": "auto-117-69100",
-    "reference": "ADJUDICATION-AUX-ENCHERES-PUBLIQUES",
-    "objet": "Adjudication aux enchères publiques pour la vente en lot unique des motocycles",
+    "id": "auto-122-96758",
+    "reference": "LES-PRESTATIONS-DE-GARDIENNAGE-ET-D",
+    "objet": "Les prestations de gardiennage et de surveillance des locaux administratifs de la Société Al Omrane Souss Massa.",
     "maitre_ouvrage": "Établissement Public",
     "ville": "Maroc",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T22:54:22.454822Z"
+    "deadline_date": "2027-01-11",
+    "created_at": "2026-12-22T06:16:47.127079Z"
   },
   {
-    "id": "auto-121-66286",
+    "id": "auto-125-53184",
     "reference": "PRESTATIONS-DE-GARDIENNAGE-ET-DE-SU",
     "objet": "Prestations de gardiennage et de surveillance du grand stade de tanger et des sites d'entraînement annexes",
     "maitre_ouvrage": "Établissement Public",
@@ -332,11 +344,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T22:54:22.454845Z"
+    "deadline_date": "2027-01-11",
+    "created_at": "2026-12-22T06:16:47.127107Z"
   },
   {
-    "id": "auto-124-77703",
+    "id": "auto-128-49518",
     "reference": "PRESTATION-DE-SURVEILLANCE-ET-DE-GA",
     "objet": "Prestation de surveillance et de gardiennage du club Bellevue et de ses dépendances relevant de la Fondation pour la promotion des œuvres sociales au profit des fonctionnaires et agents du Ministère de la jeunesse et des sports",
     "maitre_ouvrage": "Établissement Public",
@@ -344,11 +356,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T22:54:22.454890Z"
+    "deadline_date": "2027-01-11",
+    "created_at": "2026-12-22T06:16:47.127158Z"
   },
   {
-    "id": "auto-127-44770",
+    "id": "auto-131-84406",
     "reference": "PRESTATIONS-DE-GARDIENNAGE-AU-PORT-",
     "objet": "Prestations de gardiennage au port de safi ville",
     "maitre_ouvrage": "Établissement Public",
@@ -356,11 +368,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T22:54:22.454908Z"
+    "deadline_date": "2027-01-11",
+    "created_at": "2026-12-22T06:16:47.127199Z"
   },
   {
-    "id": "auto-130-46397",
+    "id": "auto-134-46832",
     "reference": "LA-REALISATION-DES-PRESTATIONS-DE-G",
     "objet": "La Réalisation des Prestations de gardiennage des équipements et ouvrages de la STEP-SP de la zone industrielle de Tiznit -Commune de Tiznit –Province de Tiznit",
     "maitre_ouvrage": "Établissement Public",
@@ -368,11 +380,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T22:54:22.454945Z"
+    "deadline_date": "2027-01-11",
+    "created_at": "2026-12-22T06:16:47.127243Z"
   },
   {
-    "id": "auto-133-84809",
+    "id": "auto-137-3637",
     "reference": "LA-REALISATION-DES-PRESTATIONS-DE-S",
     "objet": "La Réalisation des Prestations de Sécurité, de gardiennage, de maintenance, et d’entretien de l’Opération AMELEN 1ére TRANCHE, sis à La Commune territoriale TIZNIT, Province de TIZNIT.",
     "maitre_ouvrage": "Établissement Public",
@@ -380,19 +392,7 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T22:54:22.454986Z"
-  },
-  {
-    "id": "auto-136-71927",
-    "reference": "PRESTATIONS-DE-GARDIENNAGE-ET-DE-SU",
-    "objet": "Prestations de gardiennage et de surveillance des locaux de la societe al omrane tanger – tetouan – al hoceima et de ses agences territoriales",
-    "maitre_ouvrage": "Établissement Public",
-    "ville": "Tanger",
-    "category": "travaux",
-    "source": "pmmp",
-    "estimation_mad": null,
-    "deadline_date": "2027-01-10",
-    "created_at": "2026-12-21T22:54:22.455013Z"
+    "deadline_date": "2027-01-11",
+    "created_at": "2026-12-22T06:16:47.127291Z"
   }
 ]
