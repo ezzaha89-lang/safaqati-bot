@@ -1,186 +1,210 @@
 [
   {
-    "id": "auto-21-95320",
-    "reference": "LA-REALISATION-DES-TRAVAUX-D-ECLAIR",
-    "objet": "Ouvert BTP / Travaux Dans 5 jours La réalisation des travaux d’éclairage public et de distribution d’énergie au niveau des gares de péage et aires de repos de l’autoroute Rabat – Casablanca Continentale Casablanca Clôture 29 décembre 2026",
-    "maitre_ouvrage": "Établissement Public",
-    "ville": "Casablanca",
+    "id": "auto-21-79503",
+    "reference": "ACHAT-DE-FOURNITURE-DE-BUREAU-AU-PR",
+    "objet": "Ouvert Fournitures Dans 4 jours Achat de fourniture de bureau au profit de Présidence de l’Université Chouaib Doukkali d’El Jadida El Jadida Clôture 28 décembre 2026",
+    "maitre_ouvrage": "Achat de fourniture de bureau au profit de Présidence de l’Université Chouaib Doukkali d’El Jadida",
+    "ville": "El Jadida",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2026-12-29",
-    "created_at": "2026-12-24T05:40:47.478984Z"
+    "deadline_date": "2026-12-28",
+    "created_at": "2026-12-24T15:34:56.163346Z"
   },
   {
-    "id": "auto-22-56409",
-    "reference": "ETUDE-GEOTECHNIQUE-NECESSAIRE-POUR-",
-    "objet": "Ouvert BTP / Travaux Dans 28 jours ETUDE GEOTECHNIQUE NECESSAIRE POUR LA CONSTRUCTION DES ROUTES SUIVANTES : • La route reliant RR204 et Douar TYAMIM via Douar KOUABLIA – Sur 1.7 Km • La route reliant RR204 et Douar OULAD YAEICH – Sur 1.5 Km • La route reliant Douar LGHOUALEM et RNC menant vers JNAN BOUIH – Sur 2 Km • La route reliant Douar LKHWALEF et la limite de la commune JNAN BOUIH – Sur 2.4 Km • La route reliant RP2341 et Douar TAIBI BEN LAMINE – Sur 7.5 Km • La route reliant RP2327 et Douar OULAD DOUKALI – Sur 3.65 KM (PROVINCE DE YOUSSOUFIA). REGION MARRAKECH-SAFI Youssoufia Clôture 21 janvier 2027",
-    "maitre_ouvrage": "Établissement Public",
-    "ville": "Casablanca",
+    "id": "auto-22-50295",
+    "reference": "TRAVAUX-DE-REPARATION-ET-DE-REMISE-",
+    "objet": "Ouvert BTP / Travaux Dans 4 jours Travaux de réparation et de remise en état des pompes et équipements techniques Al Hoceïma Clôture 28 décembre 2026",
+    "maitre_ouvrage": "Achat de fourniture de bureau au profit de Présidence de l’Université Chouaib Doukkali d’El Jadida",
+    "ville": "El Jadida",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2026-12-29",
-    "created_at": "2026-12-24T05:40:47.479061Z"
+    "deadline_date": "2026-12-28",
+    "created_at": "2026-12-24T15:34:56.163413Z"
   },
   {
-    "id": "auto-44-75505",
-    "reference": "LA-REALISATION-DES-TRAVAUX-D-ECLAIR",
-    "objet": "La réalisation des travaux d’éclairage public et de distribution d’énergie au niveau des gares de péage et aires de repos de l’autoroute Rabat – Casablanca Continentale",
+    "id": "auto-43-36866",
+    "reference": "AMENAGEMENT-DES-BUREAUX-DES-BATIMEN",
+    "objet": "Aménagement des bureaux des bâtiments c et d'au siège de masen",
     "maitre_ouvrage": "Établissement Public",
-    "ville": "Casablanca",
+    "ville": "Maroc",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-13",
-    "created_at": "2026-12-24T05:40:47.479119Z"
+    "created_at": "2026-12-24T15:34:56.163468Z"
   },
   {
-    "id": "auto-45-39445",
-    "reference": "LA-REALISATION-DES-TRAVAUX-D-ECLAIR",
+    "id": "auto-44-94380",
+    "reference": "AMENAGEMENT-DES-BUREAUX-DES-BATIMEN",
     "objet": "Télécharger le DCE",
     "maitre_ouvrage": "Établissement Public",
-    "ville": "Casablanca",
+    "ville": "Rabat",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2026-12-29",
-    "created_at": "2026-12-24T05:40:47.479172Z"
+    "deadline_date": "2027-01-19",
+    "created_at": "2026-12-24T15:34:56.163509Z"
   },
   {
-    "id": "auto-48-34864",
-    "reference": "ETUDE-GEOTECHNIQUE-NECESSAIRE-POUR-",
-    "objet": "Etude geotechnique necessaire pour la construction des routes suivantes : • la route reliant RR204 et douar tyamim via douar kouablia – sur 1.7 km • la route reliant RR204 et douar oulad yaeich – sur 1.5 km • la route reliant douar lghoualem et rnc menant vers jnan bouih – sur 2 km • la route reliant douar lkhwalef et la limite de la commune jnan bouih – sur 2.4 km • la route reliant RP2341 et douar taibi ben lamine – sur 7.5 km • la route reliant RP2327 et douar oulad doukali – sur 3.65 km (province de youssoufia). region marrakech-safi",
-    "maitre_ouvrage": "Établissement Public",
-    "ville": "Marrakech",
-    "category": "travaux",
-    "source": "pmmp",
-    "estimation_mad": null,
-    "deadline_date": "2027-01-13",
-    "created_at": "2026-12-24T05:40:47.479219Z"
-  },
-  {
-    "id": "auto-52-14426",
-    "reference": "ACHEVEMENT-DES-TRAVAUX-D-EXTENSION-",
-    "objet": "‘’achevement des travaux d’extension du cimetiere fernani et rehabilitation des cimetieres sahraoua et sidi guemmoune de la ville de sidi kacem commune de sidi kacem -lot unique-‘’",
+    "id": "auto-47-76082",
+    "reference": "GROS-TRAVAUX-DE-MAINTENANCE-DES-VOI",
+    "objet": "Gros travaux de maintenance des voies urbaines à la commune de khemisset.",
     "maitre_ouvrage": "Établissement Public",
     "ville": "Maroc",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-13",
-    "created_at": "2026-12-24T05:40:47.479259Z"
+    "created_at": "2026-12-24T15:34:56.163534Z"
   },
   {
-    "id": "auto-56-50165",
-    "reference": "TRAVAUX-D-ENTRETIEN-COURANT-DES-ESP",
-    "objet": "‘’travaux d’entretien courant des espaces verts de la commune de sidi kacem -lot unique-’’",
+    "id": "auto-50-49446",
+    "reference": "EXTENSION-DE-RESEAU-D-ALIMENTATION-",
+    "objet": "Extension de reseau d’alimentation en eau potable et ajout de bornes fontaines",
     "maitre_ouvrage": "Établissement Public",
     "ville": "Maroc",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-13",
-    "created_at": "2026-12-24T05:40:47.479287Z"
+    "created_at": "2026-12-24T15:34:56.163557Z"
   },
   {
-    "id": "auto-60-96884",
-    "reference": "TRAVAUX-DE-MISE-A-NIVEAU-DE-LA-RP20",
-    "objet": "Travaux de mise à niveau de la RP2030 entre PK31+000 et PK44+850 (lot 1 : travaux d’aménagement), province d’al haouz",
+    "id": "auto-54-77539",
+    "reference": "TRAVAUX-D-AMENAGEMENT-URBAIN-DES-QU",
+    "objet": "Travaux d’aménagement urbain des quartiers du centre de la Commune territoriale de Tagante, province de Guelmim.",
     "maitre_ouvrage": "Établissement Public",
     "ville": "Maroc",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-13",
-    "created_at": "2026-12-24T05:40:47.479321Z"
+    "created_at": "2026-12-24T15:34:56.163585Z"
   },
   {
-    "id": "auto-63-33542",
-    "reference": "TRAVAUX-DE-REALISATION-DES-LOTS-TEC",
-    "objet": "Travaux de réalisation des lots techniques et architecturaux d’un équipement à la Marina de Bouregreg",
+    "id": "auto-58-54903",
+    "reference": "TRAVAUX-DE-RECONSTRUCTION-DU-SIEGE-",
+    "objet": "Travaux de reconstruction du siege de la commune ain harrouda",
     "maitre_ouvrage": "Établissement Public",
     "ville": "Maroc",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-13",
-    "created_at": "2026-12-24T05:40:47.479348Z"
+    "created_at": "2026-12-24T15:34:56.163600Z"
   },
   {
-    "id": "auto-67-43187",
-    "reference": "ACHAT-DE-MATERIEL-SPORTIF-DESTINE-A",
-    "objet": "Achat de materiel sportif destine aux maisons des jeunes relevant de la direction de la jeunesse : lot n°1 : tanger–tetouan–el hoceima ; l’oriental ; fes – meknes ; rabat – sale – kenitra ; draa tafilalet ; beni mellal – khenifra. lot n°2 : casablanca – settat ; marrakech – safi ; souss – massa ; guelmim – oued noun ; laayoune – sakia al hamra ; dakhla – oued eddahab.",
-    "maitre_ouvrage": "Établissement Public",
-    "ville": "Casablanca",
-    "category": "travaux",
-    "source": "pmmp",
-    "estimation_mad": null,
-    "deadline_date": "2027-01-13",
-    "created_at": "2026-12-24T05:40:47.479392Z"
-  },
-  {
-    "id": "auto-70-79415",
-    "reference": "FORD-FOCUS-EXPRESS-RENAULT-Z9K-1075",
-    "objet": "في حالة خردة تابعتين للجماعة الترابية بني وكيل ford focus و express Renault بيع سيارتين من نوع",
+    "id": "auto-61-44640",
+    "reference": "TRAVAUX-DE-CONSTRUCTION-D-UN-ABRI-P",
+    "objet": "Travaux de construction d’un abri pour les engins de la Commune de Chahda.",
     "maitre_ouvrage": "Établissement Public",
     "ville": "Maroc",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-13",
-    "created_at": "2026-12-24T05:40:47.479418Z"
+    "created_at": "2026-12-24T15:34:56.163621Z"
   },
   {
-    "id": "auto-73-46914",
-    "reference": "ACQUISITION-DU-MOBILIER-DE-BUREAU-A",
-    "objet": "Acquisition du mobilier de bureau au profit de la prison locale chichaoua en lot unique",
+    "id": "auto-65-66122",
+    "reference": "ACQUISITION-D-UN-CAMION-AVEC-PLATEA",
+    "objet": "Acquisition d’un camion avec plateau basculant et d’un vehicule de service pour le compte de la commune d’ourtzarh",
     "maitre_ouvrage": "Établissement Public",
     "ville": "Maroc",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-13",
-    "created_at": "2026-12-24T05:40:47.479439Z"
+    "created_at": "2026-12-24T15:34:56.163644Z"
   },
   {
-    "id": "auto-76-24788",
-    "reference": "ACQUISITION-DE-MATERIEL-DE-BUREAU-A",
-    "objet": "Acquisition de matériel de bureau au profit du centre régional des examens et des centres provinciaux des examens relevant de l’Académie Régionale d’Education et de Formation de la région de Rabat-Salé-Kénitra, en lot unique",
+    "id": "auto-68-81320",
+    "reference": "ACQUISITION-DES-TENUES-DE-TRAVAIL-P",
+    "objet": "Acquisition des tenues de travail pour les agents de la Direction Régionale de Production Fès - Meknès",
+    "maitre_ouvrage": "Établissement Public",
+    "ville": "Fès",
+    "category": "travaux",
+    "source": "pmmp",
+    "estimation_mad": null,
+    "deadline_date": "2027-01-13",
+    "created_at": "2026-12-24T15:34:56.163659Z"
+  },
+  {
+    "id": "auto-71-7109",
+    "reference": "FOURNITURE-ET-DISTRIBUTION-A-BORD-D",
+    "objet": "Fourniture et distribution à bord des trains des dattes et bouteilles d’eau aux voyageurs et des collations aux brigades de trains PV-PFL ET PS.",
+    "maitre_ouvrage": "Établissement Public",
+    "ville": "Maroc",
+    "category": "travaux",
+    "source": "pmmp",
+    "estimation_mad": null,
+    "deadline_date": "2027-01-13",
+    "created_at": "2026-12-24T15:34:56.163708Z"
+  },
+  {
+    "id": "auto-74-34558",
+    "reference": "ACHAT-DE-FOURNITURES-DE-BUREAU-PROD",
+    "objet": "Achat de fournitures de bureau, produits d’impression, papeterie et imprimés'au profit du Groupe ISCAE",
+    "maitre_ouvrage": "Établissement Public",
+    "ville": "Maroc",
+    "category": "travaux",
+    "source": "pmmp",
+    "estimation_mad": null,
+    "deadline_date": "2027-01-13",
+    "created_at": "2026-12-24T15:34:56.163730Z"
+  },
+  {
+    "id": "auto-77-73094",
+    "reference": "ACHAT-ET-DISTRIBUTION-DE-16-700-QUI",
+    "objet": "Achat et distribution de 16 700 quintaux d’orge subventionnée pour l’alimentation du bétail au profit des éleveurs de la province d’Azilal",
+    "maitre_ouvrage": "Établissement Public",
+    "ville": "Maroc",
+    "category": "travaux",
+    "source": "pmmp",
+    "estimation_mad": null,
+    "deadline_date": "2027-01-13",
+    "created_at": "2026-12-24T15:34:56.163755Z"
+  },
+  {
+    "id": "auto-80-50588",
+    "reference": "L-ACQUISITION-DE-VEHICULES-AUTOMOBI",
+    "objet": "L’acquisition de véhicules automobiles au profit du Ministère de l'Emploi et du Dialogue Social, en trois (03) lots : - Lot n° 1 : Acquisition d’une (01) voiture berline neuve de fonction de conduite intérieure, - Lot n° 2 : Acquisition d’une (01) voiture SUV neuve de fonction de conduite intérieure, - Lot n° 3 : Acquisition de dix (10) voitures berlines économiques neuves de service de conduite intérieure.",
+    "maitre_ouvrage": "Établissement Public",
+    "ville": "Maroc",
+    "category": "travaux",
+    "source": "pmmp",
+    "estimation_mad": null,
+    "deadline_date": "2027-01-13",
+    "created_at": "2026-12-24T15:34:56.163801Z"
+  },
+  {
+    "id": "auto-84-77234",
+    "reference": "ENTRETIEN-ET-MAINTENANCE-MATERIEL-E",
+    "objet": "Entretien et maintenance matériel et logiciel des passerelles VOIP (Voice Over IP) pour la plateforme de téléphonie IP du Ministère de l'Intérieur à Rabat ( avec pièces de rechange) (lot unique).",
     "maitre_ouvrage": "Établissement Public",
     "ville": "Rabat",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-13",
-    "created_at": "2026-12-24T05:40:47.479462Z"
+    "created_at": "2026-12-24T15:34:56.163818Z"
   },
   {
-    "id": "auto-79-23324",
-    "reference": "LA-FOURNITURE-DE-FONGIBLES-MEDICAUX",
-    "objet": "La fourniture de fongibles médicaux et réactifs destinés'à l’Agence Marocaine du Sang et de ses Dérivés- Rabat en quatorze (14) lots",
-    "maitre_ouvrage": "Établissement Public",
-    "ville": "Rabat",
-    "category": "travaux",
-    "source": "pmmp",
-    "estimation_mad": null,
-    "deadline_date": "2027-01-13",
-    "created_at": "2026-12-24T05:40:47.479480Z"
-  },
-  {
-    "id": "auto-82-5761",
-    "reference": "ACQUISITION-DES-TELEVISEURS-AU-PROF",
-    "objet": "Acquisition des Téléviseurs au profit de divers établissements pénitentiaires livrable au Magasin Arjat 1, en lot unique.",
+    "id": "auto-87-49668",
+    "reference": "ACHAT-DE-FOURNITURE-POUR-MATERIEL-I",
+    "objet": "Achat de fourniture pour matériel informatique, pour le compte du Ministère de l’Industrie, du Commerce, de l’Investissement et de l’Inclusion Economique, en lot unique.",
     "maitre_ouvrage": "Établissement Public",
     "ville": "Maroc",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-13",
-    "created_at": "2026-12-24T05:40:47.479510Z"
+    "created_at": "2026-12-24T15:34:56.163847Z"
   },
   {
-    "id": "auto-86-83795",
+    "id": "auto-90-3809",
     "reference": "L-ACQUISITION-DE-LICENCES-DE-LOGICI",
     "objet": "L’acquisition de licences de logiciels Microsoft pour le compte de l’Administration des Douanes et Impôts Indirects (Lot unique).",
     "maitre_ouvrage": "Établissement Public",
@@ -189,10 +213,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-13",
-    "created_at": "2026-12-24T05:40:47.479541Z"
+    "created_at": "2026-12-24T15:34:56.163872Z"
   },
   {
-    "id": "auto-89-10855",
+    "id": "auto-93-64963",
     "reference": "ACHAT-DE-FOURNITURES-TECHNIQUES-ET-",
     "objet": "Achat de fournitures techniques et informatiques.",
     "maitre_ouvrage": "Établissement Public",
@@ -201,10 +225,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-13",
-    "created_at": "2026-12-24T05:40:47.479559Z"
+    "created_at": "2026-12-24T15:34:56.163886Z"
   },
   {
-    "id": "auto-92-40490",
+    "id": "auto-96-79614",
     "reference": "LA-FOURNITURE-L-INSTALLATION-ET-LA-",
     "objet": "La fourniture, l'installation et la mise en service d'une solution matérielle et logicielle de gestion de file d’attente et orchestration intelligente des flux et parcours patients a l'Hôpital Ibn Sina relevant du GST-RSK.",
     "maitre_ouvrage": "Établissement Public",
@@ -213,10 +237,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-13",
-    "created_at": "2026-12-24T05:40:47.479598Z"
+    "created_at": "2026-12-24T15:34:56.163920Z"
   },
   {
-    "id": "auto-95-64446",
+    "id": "auto-99-31427",
     "reference": "FOURNITURE-DE-MATERIEL-INFORMATIQUE",
     "objet": "Fourniture de matériel informatique.",
     "maitre_ouvrage": "Établissement Public",
@@ -225,34 +249,46 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-13",
-    "created_at": "2026-12-24T05:40:47.479622Z"
+    "created_at": "2026-12-24T15:34:56.163935Z"
   },
   {
-    "id": "auto-98-54016",
-    "reference": "LES-PRESTATIONS-DE-GESTION-MULTI-TE",
-    "objet": "Les prestations de gestion multi-techniques des locaux de l’Institut National des Postes et Télécommunications",
+    "id": "auto-103-50418",
+    "reference": "AFFERMAGE-DU-SOUK-HEBDOMADAIRE-LAKH",
+    "objet": "Affermage du souk hebdomadaire ( lakhmis ) et les emplacements de vente de betails relatifs au aid aladha situe au route sidi lhaj larbi pour l’annee 2027",
     "maitre_ouvrage": "Établissement Public",
     "ville": "Maroc",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-13",
-    "created_at": "2026-12-24T05:40:47.479649Z"
+    "created_at": "2026-12-24T15:34:56.163961Z"
   },
   {
-    "id": "auto-101-69739",
-    "reference": "MAINTENANCE-DES-EQUIPEMENTS-RDT-ET-",
-    "objet": "Maintenance des équipements RDT et du parc micro-informatique pour le compte de la société Terminal à Conteneurs 3 du Port de Casablanca.",
+    "id": "auto-106-48136",
+    "reference": "ASSISTANCE-ET-ACCOMPAGNEMENT-DE-L-A",
+    "objet": "Assistance et accompagnement de l’Agence Marocaine du Sang et de ses Dérivés dans le processus de recrutement au titre de l’année 2026 – Lot unique.",
     "maitre_ouvrage": "Établissement Public",
-    "ville": "Casablanca",
+    "ville": "Maroc",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-13",
-    "created_at": "2026-12-24T05:40:47.479668Z"
+    "created_at": "2026-12-24T15:34:56.163986Z"
   },
   {
-    "id": "auto-105-13101",
+    "id": "auto-109-63816",
+    "reference": "MARCHE-H5R-1076151",
+    "objet": "كراء اربعة محلات تجارية بالمركب التجاري بحي بام جماعة أولاد امراح",
+    "maitre_ouvrage": "Établissement Public",
+    "ville": "Maroc",
+    "category": "travaux",
+    "source": "pmmp",
+    "estimation_mad": null,
+    "deadline_date": "2027-01-13",
+    "created_at": "2026-12-24T15:34:56.164005Z"
+  },
+  {
+    "id": "auto-112-69017",
     "reference": "PRESTATION-DE-SERVICE-DE-CENTRE-D-A",
     "objet": "Prestation de service de centre d’appel : Prestations de mise en place du Centre national de relation multicanale outillé de gestion de la relation avec les usagers et les établissements de soins publics et privés de l’Agence Marocaine du Sang et de ses Dérivés'en lot unique.",
     "maitre_ouvrage": "Établissement Public",
@@ -261,10 +297,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-13",
-    "created_at": "2026-12-24T05:40:47.479714Z"
+    "created_at": "2026-12-24T15:34:56.164041Z"
   },
   {
-    "id": "auto-108-37181",
+    "id": "auto-115-58821",
     "reference": "ENCHERE-PUBLIC-PAR-APPEL-D-OFFRE-OU",
     "objet": "Enchère public par appel d’offre ouvert relatif à l’affermage en lots séparés du : - souk hebdomadaire tnine Tabouda sauf abattoir ; au titre de l’exercice : 2027 - abattoir sise centre Tabouda ; au titre de l’exercice : 2027",
     "maitre_ouvrage": "Établissement Public",
@@ -273,10 +309,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-13",
-    "created_at": "2026-12-24T05:40:47.479763Z"
+    "created_at": "2026-12-24T15:34:56.164071Z"
   },
   {
-    "id": "auto-111-61691",
+    "id": "auto-118-38055",
     "reference": "EXPLOITATION-KIOSQUE-DE-LA-COMMUNE-",
     "objet": "Exploitation Kiosque de la commune d'aoulouz",
     "maitre_ouvrage": "Établissement Public",
@@ -285,46 +321,22 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-13",
-    "created_at": "2026-12-24T05:40:47.479783Z"
+    "created_at": "2026-12-24T15:34:56.164085Z"
   },
   {
-    "id": "auto-114-37169",
-    "reference": "GESTION-DELEGUEE-DE-LA-GARE-ROUTIER",
-    "objet": "Gestion déléguée de la gare routière de la commune de Midelt et les magasins commerciaux lui afférant",
+    "id": "auto-122-43513",
+    "reference": "GESTION-ET-SURVEILLANCE-DES-OUVRAGE",
+    "objet": "Gestion et surveillance des ouvrages de production d’eau potable relevant de l’unité de production Sud Agadir du Secteur de Production Agadir Inezgane",
     "maitre_ouvrage": "Établissement Public",
-    "ville": "Maroc",
+    "ville": "Agadir",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-13",
-    "created_at": "2026-12-24T05:40:47.479811Z"
+    "created_at": "2026-12-24T15:34:56.164104Z"
   },
   {
-    "id": "auto-117-35046",
-    "reference": "L-ACQUISITION-D-UNE-AMBULANCE-POUR-",
-    "objet": "L’acquisition d’une ambulance pour le profit de la collectivité ethnique Haidara, commune F’nideq, préfecture de M’diq - F’nideq",
-    "maitre_ouvrage": "Établissement Public",
-    "ville": "Maroc",
-    "category": "travaux",
-    "source": "pmmp",
-    "estimation_mad": null,
-    "deadline_date": "2027-01-13",
-    "created_at": "2026-12-24T05:40:47.479843Z"
-  },
-  {
-    "id": "auto-120-35000",
-    "reference": "PRESTATIONS-D-ANALYSES-COMPLEMENTAI",
-    "objet": "Prestations d'analyses complémentaires des eaux potables au niveau de la région Souss Massa",
-    "maitre_ouvrage": "Établissement Public",
-    "ville": "Maroc",
-    "category": "travaux",
-    "source": "pmmp",
-    "estimation_mad": null,
-    "deadline_date": "2027-01-13",
-    "created_at": "2026-12-24T05:40:47.479868Z"
-  },
-  {
-    "id": "auto-124-16552",
+    "id": "auto-125-36467",
     "reference": "PRESTATIONS-DE-GARDIENNAGE-DES-PRIS",
     "objet": "Prestations de gardiennage des prises et des ouvrages d’irrigation du perimetre des doukkala",
     "maitre_ouvrage": "Établissement Public",
@@ -333,10 +345,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-13",
-    "created_at": "2026-12-24T05:40:47.479895Z"
+    "created_at": "2026-12-24T15:34:56.164133Z"
   },
   {
-    "id": "auto-127-51109",
+    "id": "auto-128-92707",
     "reference": "ACCOMPAGNEMENT-POUR-LA-SURVEILLANCE",
     "objet": "Accompagnement pour la surveillance du système management qualité ISO 17025/ V2018 installé au laboratoire d’analyses de l’Eau Potable - Préfecture Agadir Ida Outanane",
     "maitre_ouvrage": "Établissement Public",
@@ -345,10 +357,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-13",
-    "created_at": "2026-12-24T05:40:47.479922Z"
+    "created_at": "2026-12-24T15:34:56.164154Z"
   },
   {
-    "id": "auto-130-47345",
+    "id": "auto-131-89964",
     "reference": "FOURNITURE-DES-APPAREILS-DE-MESURE-",
     "objet": "Fourniture des appareils de mesure pour surveillance de la qualité d’eau potable dans la région Souss Massa",
     "maitre_ouvrage": "Établissement Public",
@@ -357,10 +369,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-13",
-    "created_at": "2026-12-24T05:40:47.479949Z"
+    "created_at": "2026-12-24T15:34:56.164175Z"
   },
   {
-    "id": "auto-133-95931",
+    "id": "auto-134-74053",
     "reference": "L-ACQUISITION-DU-MATERIEL-POUR-LA-S",
     "objet": "L’acquisition du matériel pour la surveillance des plages destiné au dépôt régional de la Protection Civile Al Arjat (03 lots) : - Lot n° 01 : Paire de jumelles et mégaphones portatifs ; - Lot n° 02 : Parasols ; - Lot n° 03 : Sifflets ;",
     "maitre_ouvrage": "Établissement Public",
@@ -369,10 +381,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-13",
-    "created_at": "2026-12-24T05:40:47.479990Z"
+    "created_at": "2026-12-24T15:34:56.164206Z"
   },
   {
-    "id": "auto-136-22927",
+    "id": "auto-137-9917",
     "reference": "LES-PRESTATIONS-DE-GARDIENNAGE-ET-D",
     "objet": "Les prestations de gardiennage et de surveillance des locaux administratifs de la Société Al Omrane Souss Massa.",
     "maitre_ouvrage": "Établissement Public",
@@ -381,18 +393,6 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-13",
-    "created_at": "2026-12-24T05:40:47.480017Z"
-  },
-  {
-    "id": "auto-139-38801",
-    "reference": "PRESTATIONS-DE-GARDIENNAGE-ET-DE-SU",
-    "objet": "Prestations de gardiennage et de surveillance du grand stade de tanger et des sites d'entraînement annexes",
-    "maitre_ouvrage": "Établissement Public",
-    "ville": "Tanger",
-    "category": "travaux",
-    "source": "pmmp",
-    "estimation_mad": null,
-    "deadline_date": "2027-01-13",
-    "created_at": "2026-12-24T05:40:47.480038Z"
+    "created_at": "2026-12-24T15:34:56.164228Z"
   }
 ]
