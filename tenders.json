@@ -1,30 +1,30 @@
 [
   {
-    "id": "auto-21-36135",
+    "id": "auto-21-97297",
+    "reference": "SOUS-TRAITANCE-DES-PRESTATIONS-ACCE",
+    "objet": "Ouvert Transport & logistique Dans 11 jours Sous-traitance des prestations accessoires liées au transit des véhicules dans l’enceinte portuaire de Marsa Maroc (Opérations de contrôle et pointage) - Direction de l’Exploitation au Port de Casablanca Trafics Conteneur et Roulier. Casablanca Clôture 7 janvier 2027",
+    "maitre_ouvrage": "Établissement Public",
+    "ville": "Casablanca",
+    "category": "travaux",
+    "source": "pmmp",
+    "estimation_mad": null,
+    "deadline_date": "2027-01-07",
+    "created_at": "2026-12-27T05:13:51.400903Z"
+  },
+  {
+    "id": "auto-22-84531",
     "reference": "TRAVAUX-D-AMENAGEMENT-DE-LA-CHEVRER",
-    "objet": "Ouvert BTP / Travaux Dans 2 jours Travaux d’aménagement de la chèvrerie expérimentale de Bougdour Tanger Clôture 28 décembre 2026",
-    "maitre_ouvrage": "Travaux de remplacement des poteaux HTA dégradés au niveau de la province Azilal",
-    "ville": "Tanger",
+    "objet": "Ouvert BTP / Travaux Demain Travaux d’aménagement de la chèvrerie expérimentale de Bougdour Tanger Clôture 28 décembre 2026",
+    "maitre_ouvrage": "Établissement Public",
+    "ville": "Casablanca",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2026-12-28",
-    "created_at": "2026-12-26T23:35:57.604618Z"
+    "deadline_date": "2027-01-07",
+    "created_at": "2026-12-27T05:13:51.400970Z"
   },
   {
-    "id": "auto-22-53430",
-    "reference": "TRAVAUX-DE-REMPLACEMENT-DES-POTEAUX",
-    "objet": "Ouvert BTP / Travaux Dans 2 jours Travaux de remplacement des poteaux HTA dégradés au niveau de la province Azilal Azilal Clôture 28 décembre 2026",
-    "maitre_ouvrage": "Travaux de remplacement des poteaux HTA dégradés au niveau de la province Azilal",
-    "ville": "Tanger",
-    "category": "travaux",
-    "source": "pmmp",
-    "estimation_mad": null,
-    "deadline_date": "2026-12-28",
-    "created_at": "2026-12-26T23:35:57.604710Z"
-  },
-  {
-    "id": "auto-43-82246",
+    "id": "auto-43-19869",
     "reference": "TRAVAUX-D-AMENAGEMENT-DE-LA-CHEVRER",
     "objet": "Travaux d’aménagement de la chèvrerie expérimentale de Bougdour",
     "maitre_ouvrage": "Établissement Public",
@@ -32,11 +32,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-15",
-    "created_at": "2026-12-26T23:35:57.604773Z"
+    "deadline_date": "2027-01-16",
+    "created_at": "2026-12-27T05:13:51.401032Z"
   },
   {
-    "id": "auto-44-3128",
+    "id": "auto-44-309",
     "reference": "TRAVAUX-D-AMENAGEMENT-DE-LA-CHEVRER",
     "objet": "Télécharger le DCE",
     "maitre_ouvrage": "M4 / INRA / CRRAT - INSTITUT NATIONAL DE LA RECHERCHE AGRONOMIQUE/ CENTRE REGIONAL DE LA RECHERCHE AGRONOMIQUE DE TANGER",
@@ -45,10 +45,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2026-12-28",
-    "created_at": "2026-12-26T23:35:57.604830Z"
+    "created_at": "2026-12-27T05:13:51.401089Z"
   },
   {
-    "id": "auto-46-22864",
+    "id": "auto-46-4261",
     "reference": "TRAVAUX-DE-REMPLACEMENT-DES-POTEAUX",
     "objet": "Travaux de remplacement des poteaux HTA dégradés'au niveau de la province Azilal",
     "maitre_ouvrage": "Établissement Public",
@@ -56,11 +56,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-15",
-    "created_at": "2026-12-26T23:35:57.604858Z"
+    "deadline_date": "2027-01-16",
+    "created_at": "2026-12-27T05:13:51.401115Z"
   },
   {
-    "id": "auto-49-77677",
+    "id": "auto-49-81075",
     "reference": "TRAVAUX-D-AMENAGEMENT-DE-LA-STATION",
     "objet": "Travaux d’aménagement de la station SIBO au domaine expérimental de Boukhalef",
     "maitre_ouvrage": "Établissement Public",
@@ -68,11 +68,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-15",
-    "created_at": "2026-12-26T23:35:57.604886Z"
+    "deadline_date": "2027-01-16",
+    "created_at": "2026-12-27T05:13:51.401141Z"
   },
   {
-    "id": "auto-53-43252",
+    "id": "auto-53-26897",
     "reference": "TRAVAUX-DE-MISE-A-NIVEAU-DU-CENTRE-",
     "objet": "Travaux de mise a niveau du centre de la commune sidi mbarek - province de sidi ifni",
     "maitre_ouvrage": "Établissement Public",
@@ -80,11 +80,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-15",
-    "created_at": "2026-12-26T23:35:57.604907Z"
+    "deadline_date": "2027-01-16",
+    "created_at": "2026-12-27T05:13:51.401159Z"
   },
   {
-    "id": "auto-56-67815",
+    "id": "auto-56-86490",
     "reference": "REMPLACEMENT-DES-BOITES-D-EXTREMITE",
     "objet": "Remplacement des boites d'extrémités dégradées sur le réseau HTA de la préfecture OUJDA-ANGAD.",
     "maitre_ouvrage": "Établissement Public",
@@ -92,11 +92,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-15",
-    "created_at": "2026-12-26T23:35:57.604930Z"
+    "deadline_date": "2027-01-16",
+    "created_at": "2026-12-27T05:13:51.401178Z"
   },
   {
-    "id": "auto-59-67029",
+    "id": "auto-59-87952",
     "reference": "RENFORCEMENT-ET-REHABILITATION-DES-",
     "objet": "Renforcement et réhabilitation des réservoirs, stations de pompage et de reprises d’eau potable au niveau de la province de Nador.",
     "maitre_ouvrage": "Établissement Public",
@@ -104,11 +104,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-15",
-    "created_at": "2026-12-26T23:35:57.604957Z"
+    "deadline_date": "2027-01-16",
+    "created_at": "2026-12-27T05:13:51.401203Z"
   },
   {
-    "id": "auto-63-29635",
+    "id": "auto-63-48881",
     "reference": "ACQUISITION-DES-TRANSFORMATEURS-DE-",
     "objet": "Acquisition des transformateurs de puissance HTA/BT pour le compte de la SRM-ORI.",
     "maitre_ouvrage": "Établissement Public",
@@ -116,11 +116,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-15",
-    "created_at": "2026-12-26T23:35:57.604976Z"
+    "deadline_date": "2027-01-16",
+    "created_at": "2026-12-27T05:13:51.401220Z"
   },
   {
-    "id": "auto-66-60398",
+    "id": "auto-66-90109",
     "reference": "ACQUISITION-DES-TRACTEURS-EQUIPES-P",
     "objet": "Acquisition des tracteurs equipes par des citernes d’eau mobile au profit de la cooperative agricole « tanmiate tissergate » composee des membres de la collectivite ethnique : armed, tassoukte ait lkherj, erroudate, elberj, tiguite et iguemouden. au caidat tansift a la province de zagora.et de la cooperative agricole « ternata agricole » composee des membres de la collectivite ethnique : tissergate, rebat lahjer, zaouite elqadi, seradna, elkhraza et hart elfassi. au caidat ternata a la province de zagora.",
     "maitre_ouvrage": "Établissement Public",
@@ -128,11 +128,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-15",
-    "created_at": "2026-12-26T23:35:57.605042Z"
+    "deadline_date": "2027-01-16",
+    "created_at": "2026-12-27T05:13:51.401279Z"
   },
   {
-    "id": "auto-69-49799",
+    "id": "auto-69-54729",
     "reference": "ACQUISITION-DE-PETIT-MATERIEL-ET-OU",
     "objet": "Acquisition de petit matériel et outillage pour le compte du parc des engins de la societe de developpement régional oriental services",
     "maitre_ouvrage": "Établissement Public",
@@ -140,11 +140,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-15",
-    "created_at": "2026-12-26T23:35:57.605071Z"
+    "deadline_date": "2027-01-16",
+    "created_at": "2026-12-27T05:13:51.401305Z"
   },
   {
-    "id": "auto-72-87604",
+    "id": "auto-72-18139",
     "reference": "L-ACQUISITION-L-INSTALLATION-ET-LA-",
     "objet": "L’Acquisition, l’installation et la mise en service des équipements de la cuisine destinés'aux internats des EFP de l’OFPPT, répartie en lots suivants :  LOT N°01 : BATTERIE DE CUISINE, USTENSILES ET MANUTENTION PLASTIQUE POUR ISTA SEFROU  LOT N°02 : BATTERIE DE CUISINE, USTENSILES ET MANUTENTION PLASTIQUE POUR ISTA ERRACHIDIA",
     "maitre_ouvrage": "Établissement Public",
@@ -152,11 +152,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-15",
-    "created_at": "2026-12-26T23:35:57.605119Z"
+    "deadline_date": "2027-01-16",
+    "created_at": "2026-12-27T05:13:51.401347Z"
   },
   {
-    "id": "auto-75-85970",
+    "id": "auto-75-8752",
     "reference": "ACHAT-DE-FOURNITURES-DE-BUREAU-MOBI",
     "objet": "Achat de fournitures de bureau, mobiliers et matériels destinées au fonctionnement de la Division de l'Action Sociale et du Comité Local de Développement Humain- Province de Khénifra.",
     "maitre_ouvrage": "Établissement Public",
@@ -164,11 +164,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-15",
-    "created_at": "2026-12-26T23:35:57.605151Z"
+    "deadline_date": "2027-01-16",
+    "created_at": "2026-12-27T05:13:51.401375Z"
   },
   {
-    "id": "auto-78-93309",
+    "id": "auto-78-14485",
     "reference": "L-ACHAT-DES-ARTICLES-DE-SPORT-J0W-1",
     "objet": "L’achat des articles de sport",
     "maitre_ouvrage": "Établissement Public",
@@ -176,11 +176,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-15",
-    "created_at": "2026-12-26T23:35:57.605172Z"
+    "deadline_date": "2027-01-16",
+    "created_at": "2026-12-27T05:13:51.401394Z"
   },
   {
-    "id": "auto-82-29952",
+    "id": "auto-82-12260",
     "reference": "ENTRETIEN-ET-MAINTENANCE-DES-EQUIPE",
     "objet": "« Entretien et Maintenance des équipements informatiques du Département de l'Énergie et des Mines en deux lots : • Lot n° 1 : Entretien et Maintenance des équipements utilisateur ; • Lot n° 2 : Entretien et Maintenance des équipements infrastructure ».",
     "maitre_ouvrage": "Établissement Public",
@@ -188,11 +188,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-15",
-    "created_at": "2026-12-26T23:35:57.605216Z"
+    "deadline_date": "2027-01-16",
+    "created_at": "2026-12-27T05:13:51.401431Z"
   },
   {
-    "id": "auto-85-94882",
+    "id": "auto-85-19381",
     "reference": "ACQUISITION-DE-MATERIEL-INFORMATIQU",
     "objet": "Acquisition de matériel informatique et technique au profit de la commune territorial d’El Hajeb, alloti, en 2 lots . • LOT n°1 : Achat de matériel informatique. • LOT n°2 : Achat de matériel technique",
     "maitre_ouvrage": "Établissement Public",
@@ -200,11 +200,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-15",
-    "created_at": "2026-12-26T23:35:57.605252Z"
+    "deadline_date": "2027-01-16",
+    "created_at": "2026-12-27T05:13:51.401472Z"
   },
   {
-    "id": "auto-88-84669",
+    "id": "auto-88-48023",
     "reference": "ACHAT-DE-MATERIEL-INFORMATIQUE-DE-L",
     "objet": "Achat de matériel informatique, de logiciels et de progiciels",
     "maitre_ouvrage": "Établissement Public",
@@ -212,11 +212,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-15",
-    "created_at": "2026-12-26T23:35:57.605276Z"
+    "deadline_date": "2027-01-16",
+    "created_at": "2026-12-27T05:13:51.401490Z"
   },
   {
-    "id": "auto-91-25297",
+    "id": "auto-91-45498",
     "reference": "LE-RENOUVELLEMENT-DES-LICENCES-DE-S",
     "objet": "Le renouvellement des licences de sécurité informatique du GST-RSK en (04) quatre lots séparés.",
     "maitre_ouvrage": "Établissement Public",
@@ -224,11 +224,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-15",
-    "created_at": "2026-12-26T23:35:57.605303Z"
+    "deadline_date": "2027-01-16",
+    "created_at": "2026-12-27T05:13:51.401511Z"
   },
   {
-    "id": "auto-94-93171",
+    "id": "auto-94-93587",
     "reference": "L-AQUISITION-DES-MATERIELS-INFORMAT",
     "objet": "L’aquisition des materiels informatiques au profit de l’apdn",
     "maitre_ouvrage": "Établissement Public",
@@ -236,11 +236,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-15",
-    "created_at": "2026-12-26T23:35:57.605326Z"
+    "deadline_date": "2027-01-16",
+    "created_at": "2026-12-27T05:13:51.401533Z"
   },
   {
-    "id": "auto-97-46225",
+    "id": "auto-97-7306",
     "reference": "ACQUISITION-DU-MATERIEL-INFORMATIQU",
     "objet": "Acquisition du matériel informatique (pc portable) destine aux services de l’administration centrale du ministère de l'éducation nationale, du préscolaire, de la formation professionnelle et de la qualification en lot unique..",
     "maitre_ouvrage": "Établissement Public",
@@ -248,11 +248,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-15",
-    "created_at": "2026-12-26T23:35:57.605364Z"
+    "deadline_date": "2027-01-16",
+    "created_at": "2026-12-27T05:13:51.401566Z"
   },
   {
-    "id": "auto-101-9697",
+    "id": "auto-101-11467",
     "reference": "MARCHE-Q1S-1071437",
     "objet": "خدمة تقديم الطعام للمتدربين",
     "maitre_ouvrage": "Établissement Public",
@@ -260,11 +260,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-15",
-    "created_at": "2026-12-26T23:35:57.605383Z"
+    "deadline_date": "2027-01-16",
+    "created_at": "2026-12-27T05:13:51.401583Z"
   },
   {
-    "id": "auto-107-53221",
+    "id": "auto-107-34034",
     "reference": "AFFERMAGE-DE-L-ABATTOIR-DE-TILOUGGU",
     "objet": "Affermage de l'abattoir de tilougguite au titre de l’exercice 2027",
     "maitre_ouvrage": "Établissement Public",
@@ -272,11 +272,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-15",
-    "created_at": "2026-12-26T23:35:57.605411Z"
+    "deadline_date": "2027-01-16",
+    "created_at": "2026-12-27T05:13:51.401606Z"
   },
   {
-    "id": "auto-110-92666",
+    "id": "auto-110-12141",
     "reference": "CONCESSION-ET-GESTION-DES-DEUX-BUVE",
     "objet": "Concession et gestion des deux buvettes de La Faculté Des Sciences Juridiques Et Politiques De Settat, en lot unique.",
     "maitre_ouvrage": "Établissement Public",
@@ -284,11 +284,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-15",
-    "created_at": "2026-12-26T23:35:57.605430Z"
+    "deadline_date": "2027-01-16",
+    "created_at": "2026-12-27T05:13:51.401624Z"
   },
   {
-    "id": "auto-113-3550",
+    "id": "auto-113-74609",
     "reference": "DELEGATION-DE-LA-GESTION-DES-DEUX-S",
     "objet": "Délégation de la gestion des deux souks hebdomadaires Tnine Nouirate et Khamiss Sidi Kacem Harrouch à l'exception de l' abattoir au titre de l' année 2027",
     "maitre_ouvrage": "Établissement Public",
@@ -296,11 +296,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-15",
-    "created_at": "2026-12-26T23:35:57.605460Z"
+    "deadline_date": "2027-01-16",
+    "created_at": "2026-12-27T05:13:51.401649Z"
   },
   {
-    "id": "auto-116-44501",
+    "id": "auto-116-71075",
     "reference": "GESTION-ET-SUIVI-DU-FONCTIONNEMENT-",
     "objet": "Gestion et suivi du fonctionnement des réservoirs, des stations de reprise et des ouvrages d’eau potable au niveau de la province de Taourirt en deux lots: Lot N°1 : Cercle Taourirt : communes Taourirt, Melgue El Ouidane, Ahl Oued Za et Gtiter Lot N°2 : Cercle Debdou : communes Debdou, Sidi Ali Belkacem, Sidi Lahcen, El Atef et Ouled M’Hamed",
     "maitre_ouvrage": "Établissement Public",
@@ -308,11 +308,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-15",
-    "created_at": "2026-12-26T23:35:57.605508Z"
+    "deadline_date": "2027-01-16",
+    "created_at": "2026-12-27T05:13:51.401692Z"
   },
   {
-    "id": "auto-120-23386",
+    "id": "auto-120-7039",
     "reference": "GARDIENNAGE-ET-SURVEILLANCE-DES-LOC",
     "objet": "Gardiennage et Surveillance des locaux administratifs de l’arrondissement de sidi Moumen",
     "maitre_ouvrage": "Établissement Public",
@@ -320,11 +320,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-15",
-    "created_at": "2026-12-26T23:35:57.605534Z"
+    "deadline_date": "2027-01-16",
+    "created_at": "2026-12-27T05:13:51.401714Z"
   },
   {
-    "id": "auto-123-9556",
+    "id": "auto-123-50239",
     "reference": "GARDIENNAGE-SURVEILLANCE-ET-SECURIT",
     "objet": "Gardiennage, surveillance et sécurité de l’hôpital de proximité de demnate relevant du centre hospitalier provincial d’azilal.",
     "maitre_ouvrage": "Établissement Public",
@@ -332,11 +332,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-15",
-    "created_at": "2026-12-26T23:35:57.605563Z"
+    "deadline_date": "2027-01-16",
+    "created_at": "2026-12-27T05:13:51.401738Z"
   },
   {
-    "id": "auto-126-804",
+    "id": "auto-126-65380",
     "reference": "PRESTATION-DE-GARDIENNAGE-DE-TROIS-",
     "objet": "Prestation de gardiennage de trois sites en trois lots sépares : Lot n°01 : Gardiennage du Conservatoire de Casablanca Lot n°02 : Gardiennage de l’Ecole Supérieure des beaux -Arts Lot n°03 : Gardiennage Espace Sacré Cœur",
     "maitre_ouvrage": "Établissement Public",
@@ -344,11 +344,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-15",
-    "created_at": "2026-12-26T23:35:57.605583Z"
+    "deadline_date": "2027-01-16",
+    "created_at": "2026-12-27T05:13:51.401756Z"
   },
   {
-    "id": "auto-129-26558",
+    "id": "auto-129-23507",
     "reference": "GARDIENNAGE-ET-LA-SURVEILLANCE-PHYS",
     "objet": "Gardiennage et la surveillance physique des locaux, des biens et des personnes ainsi que la prévention et la maîtrise des incendies de la Cité des Métiers et des Compétences Fès-Meknès.",
     "maitre_ouvrage": "Établissement Public",
@@ -356,11 +356,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-15",
-    "created_at": "2026-12-26T23:35:57.605607Z"
+    "deadline_date": "2027-01-16",
+    "created_at": "2026-12-27T05:13:51.401774Z"
   },
   {
-    "id": "auto-132-60348",
+    "id": "auto-132-93570",
     "reference": "LA-REALISATION-DES-PRESTATIONS-DE-G",
     "objet": "La réalisation des Prestations de gardiennage et surveillance des locaux de la chambre d’agriculture de la région Guelmim Oued Noun",
     "maitre_ouvrage": "Établissement Public",
@@ -368,11 +368,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-15",
-    "created_at": "2026-12-26T23:35:57.605636Z"
+    "deadline_date": "2027-01-16",
+    "created_at": "2026-12-27T05:13:51.401801Z"
   },
   {
-    "id": "auto-135-72518",
+    "id": "auto-135-79885",
     "reference": "GARDIENNAGE-ET-SURVEILLANCE-DE-LA-G",
     "objet": "Gardiennage, et Surveillance de la Gare Routière de Rabat",
     "maitre_ouvrage": "Établissement Public",
@@ -380,7 +380,7 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-15",
-    "created_at": "2026-12-26T23:35:57.605669Z"
+    "deadline_date": "2027-01-16",
+    "created_at": "2026-12-27T05:13:51.401814Z"
   }
 ]
