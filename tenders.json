@@ -1,30 +1,30 @@
 [
   {
-    "id": "auto-21-75451",
+    "id": "auto-21-99142",
     "reference": "LES-ETUDES-ARCHITECTURALES-ET-SUIVI",
-    "objet": "Ouvert BTP / Travaux Dans 21 jours : LES ÉTUDES ARCHITECTURALES ET SUIVI DES TRAVAUX de construction de vingt-quatre (24) salles de préscolaire dans dix (10) établissements scolaires relevant de la Direction Provinciale de Berrechid AREF Casablanca-Settat : École Primaire Alimam Chafii (4 salles), École Primaire Deroua Jadida (6 salles) et École Primaire Abou Houraira (2 salles) - commune de Deroua ; École Primaire Ibn Khaldoun (2 salles) - commune d’El Gara ; École Primaire Essalam 1 (2 salles) - commune de Berrechid ; Lakrarma Centre (2 salles) et Larbaa Ejdida Centre (2 salles) - commune de Jaqma ; École Primaire Abdelkhalek Torres (1 salle), École Primaire Dar Elhaddad (1 salle) et École Primaire Had Soualem (pionnière) (2 salles) - commune de Had Soualem. Berrechid Clôture 21 janvier 2027",
+    "objet": "Ouvert BTP / Travaux Dans 20 jours : LES ÉTUDES ARCHITECTURALES ET SUIVI DES TRAVAUX de construction de vingt-quatre (24) salles de préscolaire dans dix (10) établissements scolaires relevant de la Direction Provinciale de Berrechid AREF Casablanca-Settat : École Primaire Alimam Chafii (4 salles), École Primaire Deroua Jadida (6 salles) et École Primaire Abou Houraira (2 salles) - commune de Deroua ; École Primaire Ibn Khaldoun (2 salles) - commune d’El Gara ; École Primaire Essalam 1 (2 salles) - commune de Berrechid ; Lakrarma Centre (2 salles) et Larbaa Ejdida Centre (2 salles) - commune de Jaqma ; École Primaire Abdelkhalek Torres (1 salle), École Primaire Dar Elhaddad (1 salle) et École Primaire Had Soualem (pionnière) (2 salles) - commune de Had Soualem. Berrechid Clôture 21 janvier 2027",
     "maitre_ouvrage": "Établissement Public",
     "ville": "Casablanca",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-21",
-    "created_at": "2026-12-31T16:11:33.974584Z"
+    "created_at": "2027-01-01T01:18:53.300040Z"
   },
   {
-    "id": "auto-22-58964",
+    "id": "auto-22-14019",
     "reference": "FOURNITURE-ET-TRANSPORT-DE-TOUT-VEN",
-    "objet": "Ouvert BTP / Travaux Dans 4 jours Fourniture et transport de tout-venant pour l’aménagement et maintenance des pistes relevant de la commune OULED CEBBAH Objet programme d’emploi n°01/2026 Berrechid Clôture 4 janvier 2027",
+    "objet": "Ouvert BTP / Travaux Dans 3 jours Fourniture et transport de tout-venant pour l’aménagement et maintenance des pistes relevant de la commune OULED CEBBAH Objet programme d’emploi n°01/2026 Berrechid Clôture 4 janvier 2027",
     "maitre_ouvrage": "Établissement Public",
     "ville": "Casablanca",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-21",
-    "created_at": "2026-12-31T16:11:33.974699Z"
+    "created_at": "2027-01-01T01:18:53.300165Z"
   },
   {
-    "id": "auto-43-881",
+    "id": "auto-43-90656",
     "reference": "LES-ETUDES-ARCHITECTURALES-ET-SUIVI",
     "objet": ": LES ÉTUDES ARCHITECTURALES ET SUIVI DES TRAVAUX de construction de vingt-quatre (24) salles de préscolaire dans dix (10) établissements scolaires relevant de la Direction Provinciale de Berrechid AREF Casablanca-Settat : École Primaire Alimam Chafii (4 salles), École Primaire Deroua Jadida (6 salles) et École Primaire Abou Houraira (2 salles) - commune de Deroua ; École Primaire Ibn Khaldoun (2 salles) - commune d’El Gara ; École Primaire Essalam 1 (2 salles) - commune de Berrechid ; Lakrarma Centre (2 salles) et Larbaa Ejdida Centre (2 salles) - commune de Jaqma ; École Primaire Abdelkhalek Torres (1 salle), École Primaire Dar Elhaddad (1 salle) et École Primaire Had Soualem (pionnière) (2 salles) - commune de Had Soualem.",
     "maitre_ouvrage": "Établissement Public",
@@ -32,11 +32,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-20",
-    "created_at": "2026-12-31T16:11:33.974793Z"
+    "deadline_date": "2027-01-21",
+    "created_at": "2027-01-01T01:18:53.300271Z"
   },
   {
-    "id": "auto-44-80087",
+    "id": "auto-44-85752",
     "reference": "LES-ETUDES-ARCHITECTURALES-ET-SUIVI",
     "objet": "Télécharger le DCE",
     "maitre_ouvrage": "MENESFC / DMENB - DIRECTION PROVINCIALE DE L’EDUCATION NATIONALE DE BERCHID",
@@ -45,10 +45,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-21",
-    "created_at": "2026-12-31T16:11:33.974867Z"
+    "created_at": "2027-01-01T01:18:53.300358Z"
   },
   {
-    "id": "auto-46-25554",
+    "id": "auto-46-98346",
     "reference": "FOURNITURE-ET-TRANSPORT-DE-TOUT-VEN",
     "objet": "Fourniture et transport de tout-venant pour l’aménagement et maintenance des pistes relevant de la commune OULED CEBBAH Objet programme d’emploi n°01/2026",
     "maitre_ouvrage": "Établissement Public",
@@ -56,11 +56,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-20",
-    "created_at": "2026-12-31T16:11:33.974918Z"
+    "deadline_date": "2027-01-21",
+    "created_at": "2027-01-01T01:18:53.300417Z"
   },
   {
-    "id": "auto-49-2953",
+    "id": "auto-49-97093",
     "reference": "TRAVAUX-DE-CREUSEMENT-D-UN-FORAGE-P",
     "objet": "Travaux de creusement d'un forage pour irrigation des espaces verts à la commune d'Aklim- province de Berkane.",
     "maitre_ouvrage": "Établissement Public",
@@ -68,11 +68,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-20",
-    "created_at": "2026-12-31T16:11:33.974963Z"
+    "deadline_date": "2027-01-21",
+    "created_at": "2027-01-01T01:18:53.300470Z"
   },
   {
-    "id": "auto-52-39373",
+    "id": "auto-52-64526",
     "reference": "TRAVAUX-DE-REHABILITATION-ET-D-ENTR",
     "objet": "Travaux de rehabilitation et d’entretien du local technique au tribunal de premiere instance d’agadir, en lot unique",
     "maitre_ouvrage": "Établissement Public",
@@ -80,11 +80,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-20",
-    "created_at": "2026-12-31T16:11:33.974996Z"
+    "deadline_date": "2027-01-21",
+    "created_at": "2027-01-01T01:18:53.300512Z"
   },
   {
-    "id": "auto-55-64374",
+    "id": "auto-55-72919",
     "reference": "TRAVAUX-D-AMENAGEMENT-ET-D-ENTRETIE",
     "objet": "Travaux d'aménagement et d'entretien du local du 3eme arrondissement de police du district provincial benguerir relevant de la prefecture de police de marrakech",
     "maitre_ouvrage": "Établissement Public",
@@ -92,11 +92,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-20",
-    "created_at": "2026-12-31T16:11:33.975031Z"
+    "deadline_date": "2027-01-21",
+    "created_at": "2027-01-01T01:18:53.300554Z"
   },
   {
-    "id": "auto-58-92310",
+    "id": "auto-58-35653",
     "reference": "TRAVAUX-DE-DALLAGE-DES-VOIES-AU-DOU",
     "objet": "Travaux de dallage des voies au douar \" DKHISSA \" a la Commune de Charqaoua -préfecture de Meknès-.",
     "maitre_ouvrage": "Établissement Public",
@@ -104,11 +104,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-20",
-    "created_at": "2026-12-31T16:11:33.975061Z"
+    "deadline_date": "2027-01-21",
+    "created_at": "2027-01-01T01:18:53.300594Z"
   },
   {
-    "id": "auto-62-12834",
+    "id": "auto-62-14017",
     "reference": "FOURNITURE-DES-PRODUITS-DE-TRAITEME",
     "objet": "Fourniture des produits de traitement de la step d’ifrane",
     "maitre_ouvrage": "Établissement Public",
@@ -116,11 +116,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-20",
-    "created_at": "2026-12-31T16:11:33.975092Z"
+    "deadline_date": "2027-01-21",
+    "created_at": "2027-01-01T01:18:53.300634Z"
   },
   {
-    "id": "auto-65-2945",
+    "id": "auto-65-21453",
     "reference": "ALIMENTATION-BT-DES-LOCAUX-DES-RESE",
     "objet": "Alimentation BT des locaux des réservoirs d'eau à la Province d’IFRANE",
     "maitre_ouvrage": "Établissement Public",
@@ -128,11 +128,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-20",
-    "created_at": "2026-12-31T16:11:33.975123Z"
+    "deadline_date": "2027-01-21",
+    "created_at": "2027-01-01T01:18:53.300674Z"
   },
   {
-    "id": "auto-68-9338",
+    "id": "auto-68-52584",
     "reference": "ACQUISITION-D-UN-FOURGON-MORTUAIRE-",
     "objet": "Acquisition d’un fourgon mortuaire au profiit de la commune oulad aissa. province de khouribga",
     "maitre_ouvrage": "Établissement Public",
@@ -140,11 +140,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-20",
-    "created_at": "2026-12-31T16:11:33.975158Z"
+    "deadline_date": "2027-01-21",
+    "created_at": "2027-01-01T01:18:53.300717Z"
   },
   {
-    "id": "auto-71-10586",
+    "id": "auto-71-12487",
     "reference": "ACQUISITION-DES-ORDINATEURS-PORTABL",
     "objet": "Acquisition des Ordinateurs Portables Pour le Compte de la Délégation Générale à l’Administration Pénitentiaire et à la Réinsertion En Lot Unique.",
     "maitre_ouvrage": "Établissement Public",
@@ -152,11 +152,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-20",
-    "created_at": "2026-12-31T16:11:33.975203Z"
+    "deadline_date": "2027-01-21",
+    "created_at": "2027-01-01T01:18:53.300768Z"
   },
   {
-    "id": "auto-74-98142",
+    "id": "auto-74-9733",
     "reference": "FOURNITURE-ET-TRANSPORT-DE-L-EAU-DE",
     "objet": "Fourniture et transport de l’eau de javel pour le compte de la Direction Provinciale d’El Jadida relevant de la SRM-CS",
     "maitre_ouvrage": "Établissement Public",
@@ -164,11 +164,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-20",
-    "created_at": "2026-12-31T16:11:33.975236Z"
+    "deadline_date": "2027-01-21",
+    "created_at": "2027-01-01T01:18:53.300845Z"
   },
   {
-    "id": "auto-77-66506",
+    "id": "auto-77-75863",
     "reference": "FOURNITURE-ET-INSTALLATION-DES-SYST",
     "objet": "Fourniture et installation des systèmes de comptages statistiques BT dans les postes de distribution publique de la Direction Provinciale d‘El Jadida",
     "maitre_ouvrage": "Établissement Public",
@@ -176,11 +176,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-20",
-    "created_at": "2026-12-31T16:11:33.975273Z"
+    "deadline_date": "2027-01-21",
+    "created_at": "2027-01-01T01:18:53.300893Z"
   },
   {
-    "id": "auto-81-37613",
+    "id": "auto-81-6791",
     "reference": "ACQUISITION-ET-INSTALLATION-DU-MATE",
     "objet": "Acquisition et installation du matériel informatique au profit du Groupe ISCAE",
     "maitre_ouvrage": "Établissement Public",
@@ -188,11 +188,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-20",
-    "created_at": "2026-12-31T16:11:33.975305Z"
+    "deadline_date": "2027-01-21",
+    "created_at": "2027-01-01T01:18:53.300935Z"
   },
   {
-    "id": "auto-84-72896",
+    "id": "auto-84-70686",
     "reference": "FOURNITURE-DE-CONSOMMABLES-INFORMAT",
     "objet": "Fourniture de consommables informatiques pour le compte de la sdl tanja mobilite",
     "maitre_ouvrage": "Établissement Public",
@@ -200,11 +200,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-20",
-    "created_at": "2026-12-31T16:11:33.975329Z"
+    "deadline_date": "2027-01-21",
+    "created_at": "2027-01-01T01:18:53.300966Z"
   },
   {
-    "id": "auto-87-26743",
+    "id": "auto-87-79010",
     "reference": "ACQUISITION-DU-MATERIEL-INFORMATIQU",
     "objet": "Acquisition du materiel informatique au profit des galeries d’arts moulay el hassan et ancienne medina dans la ville d’oujda-prefecture oujda-angad",
     "maitre_ouvrage": "Établissement Public",
@@ -212,11 +212,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-20",
-    "created_at": "2026-12-31T16:11:33.975364Z"
+    "deadline_date": "2027-01-21",
+    "created_at": "2027-01-01T01:18:53.301011Z"
   },
   {
-    "id": "auto-90-49947",
+    "id": "auto-90-39673",
     "reference": "MAINTENANCE-ET-REPARATION-DU-MATERI",
     "objet": "Maintenance et réparation du matériel informatique et de logiciels pour le compte de l’Institut Royal de la Culture Amazighe en lot unique.",
     "maitre_ouvrage": "Établissement Public",
@@ -224,11 +224,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-20",
-    "created_at": "2026-12-31T16:11:33.975405Z"
+    "deadline_date": "2027-01-21",
+    "created_at": "2027-01-01T01:18:53.301065Z"
   },
   {
-    "id": "auto-93-14436",
+    "id": "auto-93-86685",
     "reference": "LE-RENOUVELLEMENT-ET-LA-MAINTENANCE",
     "objet": "Le renouvellement et la maintenance de logiciels oracle pour le compte de la societe nationale de garantie et du financement de l’entreprise",
     "maitre_ouvrage": "Établissement Public",
@@ -236,11 +236,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-20",
-    "created_at": "2026-12-31T16:11:33.975454Z"
+    "deadline_date": "2027-01-21",
+    "created_at": "2027-01-01T01:18:53.301118Z"
   },
   {
-    "id": "auto-96-19664",
+    "id": "auto-96-53217",
     "reference": "ACQUISITION-DE-LICENCES-DE-LOGICIEL",
     "objet": "Acquisition de licences de logiciels pour la Direction chargée des Systèmes d’Information du Ministère de l’Enseignement Supérieur, de la Recherche Scientifique et de l’Innovation, à Rabat en lot unique.",
     "maitre_ouvrage": "Établissement Public",
@@ -248,11 +248,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-20",
-    "created_at": "2026-12-31T16:11:33.975486Z"
+    "deadline_date": "2027-01-21",
+    "created_at": "2027-01-01T01:18:53.301156Z"
   },
   {
-    "id": "auto-100-97411",
+    "id": "auto-100-12832",
     "reference": "PRESTATIONS-DE-RESTAURATION-AU-PROF",
     "objet": "Prestations de restauration au profit des beneficiaires et participants aux diverses activites organisees par la direction provinciale de l’areffm a moulay yacoub en lot unique.",
     "maitre_ouvrage": "Établissement Public",
@@ -260,11 +260,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-20",
-    "created_at": "2026-12-31T16:11:33.975537Z"
+    "deadline_date": "2027-01-21",
+    "created_at": "2027-01-01T01:18:53.301213Z"
   },
   {
-    "id": "auto-103-15482",
+    "id": "auto-103-60705",
     "reference": "LES-PRESTATIONS-DE-RECEPTION-AU-PRO",
     "objet": "Les prestations de reception au profit des beneficiaires des differentes manifestations organisees par la circonscription judiciaire de taroudant en lot unique.",
     "maitre_ouvrage": "Établissement Public",
@@ -272,11 +272,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-20",
-    "created_at": "2026-12-31T16:11:33.975567Z"
+    "deadline_date": "2027-01-21",
+    "created_at": "2027-01-01T01:18:53.301248Z"
   },
   {
-    "id": "auto-106-21625",
+    "id": "auto-106-45863",
     "reference": "LA-CONCESSION-DE-L-EXPLOITATION-DES",
     "objet": "La concession de l’exploitation des deux buvettes des etudiants et des enseignants a l’ ecole superieure de technologie de meknes",
     "maitre_ouvrage": "Établissement Public",
@@ -284,11 +284,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-20",
-    "created_at": "2026-12-31T16:11:33.975606Z"
+    "deadline_date": "2027-01-21",
+    "created_at": "2027-01-01T01:18:53.301295Z"
   },
   {
-    "id": "auto-109-15180",
+    "id": "auto-109-3290",
     "reference": "MARCHE-F8Y-1075487",
     "objet": "كراء فضاء الطفولة والشباب ومرافقه والمأوى السياحي بعين الشواطراقليم قجيج",
     "maitre_ouvrage": "Établissement Public",
@@ -296,11 +296,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-20",
-    "created_at": "2026-12-31T16:11:33.975636Z"
+    "deadline_date": "2027-01-21",
+    "created_at": "2027-01-01T01:18:53.301332Z"
   },
   {
-    "id": "auto-112-29810",
+    "id": "auto-112-79917",
     "reference": "MARCHE-2027-Z9K-1076568",
     "objet": "استغلال مرافق السوق الاسبوعي التابع لجماعة فم أودي برسم سنة 2027",
     "maitre_ouvrage": "Établissement Public",
@@ -308,11 +308,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-20",
-    "created_at": "2026-12-31T16:11:33.975665Z"
+    "deadline_date": "2027-01-21",
+    "created_at": "2027-01-01T01:18:53.301369Z"
   },
   {
-    "id": "auto-115-41183",
+    "id": "auto-115-793",
     "reference": "OCCUPATION-TEMPORAIRE-DE-SOUK-HEBDO",
     "objet": "Occupation temporaire de souk hebdomadaire ''sebt rhouna\" 2027",
     "maitre_ouvrage": "Établissement Public",
@@ -320,11 +320,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-20",
-    "created_at": "2026-12-31T16:11:33.975689Z"
+    "deadline_date": "2027-01-21",
+    "created_at": "2027-01-01T01:18:53.301399Z"
   },
   {
-    "id": "auto-119-12843",
+    "id": "auto-119-71221",
     "reference": "LA-REALISATION-DES-ANALYSES-DES-EAU",
     "objet": "La Réalisation des analyses des eaux de baignade et du sable des plages des provinces et préfectures situées entre Berkane et M'diq-Fnideq et entre Mohammedia et Oued Eddahab au profit du Laboratoire National des Études et de Surveillance de la Pollution relevant du Département du Développement Durable (en lot unique).",
     "maitre_ouvrage": "Établissement Public",
@@ -332,11 +332,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-20",
-    "created_at": "2026-12-31T16:11:33.975760Z"
+    "deadline_date": "2027-01-21",
+    "created_at": "2027-01-01T01:18:53.301480Z"
   },
   {
-    "id": "auto-122-70465",
+    "id": "auto-122-58833",
     "reference": "PRESTATION-DE-GARDIENNAGE-DE-LA-STA",
     "objet": "Prestation de Gardiennage de la Station solaire de la société Marrakech Mobility à Marrakech",
     "maitre_ouvrage": "Établissement Public",
@@ -344,11 +344,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-20",
-    "created_at": "2026-12-31T16:11:33.975786Z"
+    "deadline_date": "2027-01-21",
+    "created_at": "2027-01-01T01:18:53.301514Z"
   },
   {
-    "id": "auto-125-60205",
+    "id": "auto-125-87975",
     "reference": "LA-PRESTATION-DE-SERVICE-DE-SURVEIL",
     "objet": "La Prestation de service de surveillance et gardiennage au profit de la polyclinique CNSS EL JADIDA en lot unique, en vue de conclure un marché reconductible",
     "maitre_ouvrage": "Établissement Public",
@@ -356,11 +356,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-20",
-    "created_at": "2026-12-31T16:11:33.975825Z"
+    "deadline_date": "2027-01-21",
+    "created_at": "2027-01-01T01:18:53.301566Z"
   },
   {
-    "id": "auto-128-20568",
+    "id": "auto-128-90038",
     "reference": "EXECUTION-DES-PRESTATIONS-DE-SURVEI",
     "objet": "Exécution des prestations de surveillance et gardiennage de la Station d’acclimatation de Safia sise à la commune territoriale de Bir Gandouz province Aousserd et de la Sebkha d’Imlili sise à la commune territoriale d’Imlili province Oued Eddahab (lot unique).",
     "maitre_ouvrage": "Établissement Public",
@@ -368,11 +368,11 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-20",
-    "created_at": "2026-12-31T16:11:33.975881Z"
+    "deadline_date": "2027-01-21",
+    "created_at": "2027-01-01T01:18:53.301632Z"
   },
   {
-    "id": "auto-131-36857",
+    "id": "auto-131-53257",
     "reference": "LA-SECURITE-LA-SURVEILLANCE-ET-LE-G",
     "objet": "La securite, la surveillance et le gardiennage des locaux administratifs relevant de la direction regionale de la culture region casablanca settat (lot unique).",
     "maitre_ouvrage": "Établissement Public",
@@ -380,7 +380,7 @@
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
-    "deadline_date": "2027-01-20",
-    "created_at": "2026-12-31T16:11:33.975903Z"
+    "deadline_date": "2027-01-21",
+    "created_at": "2027-01-01T01:18:53.301661Z"
   }
 ]
