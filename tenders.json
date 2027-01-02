@@ -1,90 +1,126 @@
 [
   {
-    "id": "auto-21-66320",
-    "reference": "ETUDES-TOPOGRAPHIQUE-DU-TERRAIN-ABR",
-    "objet": "Ouvert BTP / Travaux Dans 10 jours ETUDES TOPOGRAPHIQUE DU TERRAIN ABRITANT LES TRAVAUX DE CONSTRUCTUIN DE L'ECOLE COMMUNAUTAIRE MESSASSA A LA COMMUNE MESSASSA RELEVANT DE LA DIRECTION PROVINCIALE DE TAOUNATE. Taounate Clôture 12 janvier 2027",
+    "id": "auto-21-63546",
+    "reference": "TRAVAUX-DE-CONSTRUCTION-D-UN-DALOT-",
+    "objet": "Ouvert BTP / Travaux Dans 10 jours TRAVAUX DE CONSTRUCTION D'UN DALOT SUR OUED SID MAAFA PRES DE L'ECOLE GREEN VIEW SCHOOL DANS LA VILLE D’OUJDA Oujda Clôture 12 janvier 2027",
     "maitre_ouvrage": "Établissement Public",
-    "ville": "Maroc",
+    "ville": "Casablanca",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-12",
-    "created_at": "2027-01-02T05:40:53.322649Z"
+    "created_at": "2027-01-02T15:13:52.206354Z"
   },
   {
-    "id": "auto-22-42887",
-    "reference": "ETUDES-GEOTECHNIQUES-ET-SUIVI-DES-T",
-    "objet": "Ouvert BTP / Travaux Dans 10 jours ETUDES GEOTECHNIQUES ET SUIVI DES TRAVAUX DE CONSTRUCTUIN DE L'ECOLE COMMUNAUTAIRE MESSASSA A LA COMMUNE MESSASSA RELEVANT DE LA DIRECTION PROVINCIALE DE TAOUNATE. Taounate Clôture 12 janvier 2027",
+    "id": "auto-22-6410",
+    "reference": "LA-MAINTENANCE-PREVENTIVE-ET-CORREC",
+    "objet": "Ouvert Maintenance Dans 10 jours LA MAINTENANCE PREVENTIVE ET CORRECTIVE DES FAUTEUILS DENTAIRE DU CENTRE DE DIAGNOSTIC RELEVANT DE L’HOPITAL AL HASSANI Casablanca Clôture 12 janvier 2027",
     "maitre_ouvrage": "Établissement Public",
-    "ville": "Maroc",
+    "ville": "Casablanca",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-12",
-    "created_at": "2027-01-02T05:40:53.322772Z"
+    "created_at": "2027-01-02T15:13:52.206473Z"
   },
   {
-    "id": "auto-43-99950",
-    "reference": "ETUDES-TOPOGRAPHIQUE-DU-TERRAIN-ABR",
-    "objet": "Etudes topographique du terrain abritant les travaux de constructuin de l'ecole communautaire messassa a la commune messassa relevant de la direction provinciale de taounate.",
+    "id": "auto-43-26868",
+    "reference": "TRAVAUX-DE-CONSTRUCTION-D-UN-DALOT-",
+    "objet": "Travaux de construction d'un dalot sur oued sid maafa pres de l'ecole green view school dans la ville d’oujda",
     "maitre_ouvrage": "Établissement Public",
-    "ville": "Maroc",
+    "ville": "Oujda",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-22",
-    "created_at": "2027-01-02T05:40:53.322837Z"
+    "created_at": "2027-01-02T15:13:52.206556Z"
   },
   {
-    "id": "auto-44-30211",
-    "reference": "ETUDES-TOPOGRAPHIQUE-DU-TERRAIN-ABR",
+    "id": "auto-44-33933",
+    "reference": "TRAVAUX-DE-CONSTRUCTION-D-UN-DALOT-",
     "objet": "Télécharger le DCE",
-    "maitre_ouvrage": "MENESFC / AREFFMDPMT - AREF FES-MEKNES / Direction Provinciale du Men TAOUNATE",
-    "ville": "Maroc",
+    "maitre_ouvrage": "M6 / SDOLT - SOCIETE DE DEVELOPPEMENT OUJDA LI TAHYIAA. SA",
+    "ville": "Oujda",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-12",
-    "created_at": "2027-01-02T05:40:53.322928Z"
+    "created_at": "2027-01-02T15:13:52.206675Z"
   },
   {
-    "id": "auto-46-10763",
-    "reference": "ETUDES-GEOTECHNIQUES-ET-SUIVI-DES-T",
-    "objet": "Etudes geotechniques et suivi des travaux de constructuin de l'ecole communautaire messassa a la commune messassa relevant de la direction provinciale de taounate.",
-    "maitre_ouvrage": "Établissement Public",
-    "ville": "Maroc",
-    "category": "travaux",
-    "source": "pmmp",
-    "estimation_mad": null,
-    "deadline_date": "2027-01-22",
-    "created_at": "2027-01-02T05:40:53.322958Z"
-  },
-  {
-    "id": "auto-49-82420",
+    "id": "auto-46-77962",
     "reference": "ETUDES-TECHNIQUES-ET-SUIVI-DES-TRAV",
-    "objet": "Etudes techniques et suivi des travaux d'amenagement et de rehabilitation des ecoles primaire dans les communes (ghouazi, mkansa, bouchabel, moulay bouchta) cercle karia ba mohamed relevant de la direction provincial de taounate",
+    "objet": "Études techniques et suivi des travaux de construction de lycee collegiale bni berber a la commune bouhouda relevant de la direction provinciale de taounate",
     "maitre_ouvrage": "Établissement Public",
     "ville": "Maroc",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-22",
-    "created_at": "2027-01-02T05:40:53.322991Z"
+    "created_at": "2027-01-02T15:13:52.206739Z"
   },
   {
-    "id": "auto-52-20597",
+    "id": "auto-49-26268",
     "reference": "ETUDES-TECHNIQUES-ET-SUIVI-DES-TRAV",
-    "objet": "Etudes techniques et suivi des travaux d'amenagement et de rehabilitation des ecoles primaire dans les communes (jbabra, bni snous, sidi el abed, loulja) cercle karia ba mohamed relevant de la direction provincial de taounate.",
+    "objet": "Études techniques et suivi des travaux d’aménagement et de réhabilitation de treize (13) collèges, situés dans les différentes communes de la province de taounate, relevant de la direction provinciale de l’AREF fès-meknès'à taounate",
+    "maitre_ouvrage": "Établissement Public",
+    "ville": "Fès",
+    "category": "travaux",
+    "source": "pmmp",
+    "estimation_mad": null,
+    "deadline_date": "2027-01-22",
+    "created_at": "2027-01-02T15:13:52.206789Z"
+  },
+  {
+    "id": "auto-52-63726",
+    "reference": "TRAVAUX-D-AMENAGEMENT-DES-TRONCONS-",
+    "objet": "Travaux d’Aménagement des tronçons des pistes aux différents douars au territoires de la commune.",
     "maitre_ouvrage": "Établissement Public",
     "ville": "Maroc",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-22",
-    "created_at": "2027-01-02T05:40:53.323020Z"
+    "created_at": "2027-01-02T15:13:52.206834Z"
   },
   {
-    "id": "auto-62-49588",
+    "id": "auto-55-55166",
+    "reference": "TRAVAUX-D-OUVERTURE-DES-TRONCONS-DE",
+    "objet": "Travaux d’ouverture des tronçons des pistes aux différents douars de la commune.",
+    "maitre_ouvrage": "Établissement Public",
+    "ville": "Maroc",
+    "category": "travaux",
+    "source": "pmmp",
+    "estimation_mad": null,
+    "deadline_date": "2027-01-22",
+    "created_at": "2027-01-02T15:13:52.206874Z"
+  },
+  {
+    "id": "auto-59-10081",
+    "reference": "REALISATION-DES-TRAVAUX-DE-REHABILI",
+    "objet": "Réalisation des travaux de réhabilitation et d’aménagement de voies de la Zone Urbaine Nouvelle (ZUN) de Lahraouyine – Province de Médiouna.",
+    "maitre_ouvrage": "Établissement Public",
+    "ville": "Maroc",
+    "category": "travaux",
+    "source": "pmmp",
+    "estimation_mad": null,
+    "deadline_date": "2027-01-22",
+    "created_at": "2027-01-02T15:13:52.206923Z"
+  },
+  {
+    "id": "auto-63-47821",
+    "reference": "ACQUISITION-D-ENGINS-POUR-LE-COMPTE",
+    "objet": "Acquisition d'engins pour le compte de eci zemour zayane pour la solidarite - province khemisset",
+    "maitre_ouvrage": "Établissement Public",
+    "ville": "Maroc",
+    "category": "travaux",
+    "source": "pmmp",
+    "estimation_mad": null,
+    "deadline_date": "2027-01-22",
+    "created_at": "2027-01-02T15:13:52.206956Z"
+  },
+  {
+    "id": "auto-66-37781",
     "reference": "LA-FOURNITURE-DE-PAPIER-A-EN-TETE-D",
     "objet": "La fourniture de papier à en-tête, d’enveloppes, de cachets administratifs de parapheurs et de rouleaux au profit de la SRM-TTA",
     "maitre_ouvrage": "Établissement Public",
@@ -93,10 +129,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-22",
-    "created_at": "2027-01-02T05:40:53.323078Z"
+    "created_at": "2027-01-02T15:13:52.207007Z"
   },
   {
-    "id": "auto-65-35333",
+    "id": "auto-69-92271",
     "reference": "ACQUISITION-D-UN-FOURGON-MORTUAIRE-",
     "objet": "Acquisition d’un fourgon mortuaire équipée au profit du Conseil Provincial de Taza",
     "maitre_ouvrage": "Établissement Public",
@@ -105,10 +141,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-22",
-    "created_at": "2027-01-02T05:40:53.323109Z"
+    "created_at": "2027-01-02T15:13:52.207046Z"
   },
   {
-    "id": "auto-68-2594",
+    "id": "auto-72-33707",
     "reference": "FOURNITURE-DES-PIECES-DE-RECHANGE-P",
     "objet": "Fourniture des pièces de rechange pour l'entretien des stations de pompage des eaux usées de la ville de Marrakech.",
     "maitre_ouvrage": "Établissement Public",
@@ -117,10 +153,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-22",
-    "created_at": "2027-01-02T05:40:53.323136Z"
+    "created_at": "2027-01-02T15:13:52.207083Z"
   },
   {
-    "id": "auto-71-35491",
+    "id": "auto-75-88688",
     "reference": "FOURNITURE-ET-INSTALLATION-DE-MOBIL",
     "objet": "Fourniture et installation de mobilier de bureau - Ville de Marrakech",
     "maitre_ouvrage": "Établissement Public",
@@ -129,10 +165,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-22",
-    "created_at": "2027-01-02T05:40:53.323153Z"
+    "created_at": "2027-01-02T15:13:52.207142Z"
   },
   {
-    "id": "auto-74-96047",
+    "id": "auto-78-27198",
     "reference": "FOURNITURE-DE-COMPTEURS-D-EAU-PETIT",
     "objet": "Fourniture de compteurs d'eau petits calibres DN 30 et 40 mm-DP REHAMNA",
     "maitre_ouvrage": "Établissement Public",
@@ -141,22 +177,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-22",
-    "created_at": "2027-01-02T05:40:53.323176Z"
+    "created_at": "2027-01-02T15:13:52.207202Z"
   },
   {
-    "id": "auto-77-52374",
-    "reference": "FOURNITURE-DES-DOCUMENTS-POUR-LE-CO",
-    "objet": "Fourniture des documents pour le compte de la SRM-FM",
-    "maitre_ouvrage": "Établissement Public",
-    "ville": "Maroc",
-    "category": "travaux",
-    "source": "pmmp",
-    "estimation_mad": null,
-    "deadline_date": "2027-01-22",
-    "created_at": "2027-01-02T05:40:53.323194Z"
-  },
-  {
-    "id": "auto-81-72659",
+    "id": "auto-82-67457",
     "reference": "ACQUISITION-DU-MATERIEL-INFORMATIQU",
     "objet": "Acquisition du matériel informatique pour la SRM-TTA - PC FIXES -",
     "maitre_ouvrage": "Établissement Public",
@@ -165,10 +189,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-22",
-    "created_at": "2027-01-02T05:40:53.323223Z"
+    "created_at": "2027-01-02T15:13:52.207277Z"
   },
   {
-    "id": "auto-84-39741",
+    "id": "auto-85-55",
     "reference": "ACHAT-DE-FOURNITURE-DE-BUREAU-DES-I",
     "objet": "Achat de fourniture de bureau, des imprimes et fournitures pour materiel informatique (toner) pour le compte de la commune d'essaouira .",
     "maitre_ouvrage": "Établissement Public",
@@ -177,10 +201,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-22",
-    "created_at": "2027-01-02T05:40:53.323248Z"
+    "created_at": "2027-01-02T15:13:52.207367Z"
   },
   {
-    "id": "auto-87-96228",
+    "id": "auto-88-45363",
     "reference": "PRESTATION-DE-DEPLOIEMENT-DES-INFRA",
     "objet": "Prestation de déploiement des infrastructures de câblage informatique multisites de la SRM-MS",
     "maitre_ouvrage": "Établissement Public",
@@ -189,10 +213,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-22",
-    "created_at": "2027-01-02T05:40:53.323280Z"
+    "created_at": "2027-01-02T15:13:52.207475Z"
   },
   {
-    "id": "auto-90-71607",
+    "id": "auto-91-25465",
     "reference": "LOCATION-DES-LICENCES-D-UTILISATION",
     "objet": "Location des licences d’utilisation des logiciels informatiques pour le compte de l’Agence Nationale du Soutien Social en cinq lots : - Lot n°1 : Licences IntelliJ IDEA Ultimate - Lot n°2 : Licences logicielles de sécurité et d’administration des systèmes d’information - Lot n°03 : Licences Microsoft 365 et Kaspersky - Lot n°04 : Licences Toad for Oracle – Pro DB Admin - Lot n°5 : Licences Talend ETL",
     "maitre_ouvrage": "Établissement Public",
@@ -201,10 +225,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-22",
-    "created_at": "2027-01-02T05:40:53.323351Z"
+    "created_at": "2027-01-02T15:13:52.207679Z"
   },
   {
-    "id": "auto-93-36957",
+    "id": "auto-94-43850",
     "reference": "ACQUISITION-DE-MATERIEL-INFORMATIQU",
     "objet": "Acquisition de matériel informatique pour le compte du Ministère de l’Intelligence artificielle, de la Transformation numérique et de la Réforme de l’Administration à Rabat.",
     "maitre_ouvrage": "Établissement Public",
@@ -213,10 +237,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-22",
-    "created_at": "2027-01-02T05:40:53.323376Z"
+    "created_at": "2027-01-02T15:13:52.207757Z"
   },
   {
-    "id": "auto-96-90216",
+    "id": "auto-97-13948",
     "reference": "LOCATION-DE-LICENCES-D-UTILISATION-",
     "objet": "Location de licences d’utilisation des logiciels microsoft",
     "maitre_ouvrage": "Établissement Public",
@@ -225,10 +249,22 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-22",
-    "created_at": "2027-01-02T05:40:53.323404Z"
+    "created_at": "2027-01-02T15:13:52.207822Z"
   },
   {
-    "id": "auto-100-55890",
+    "id": "auto-101-99405",
+    "reference": "AFFERMAGE-DU-SOUK-HEBDOMADAIRE-SEBT",
+    "objet": "Affermage du souk hebdomadaire - Sebt Dar Bel Amri- à l’exception de l’abattoir",
+    "maitre_ouvrage": "Établissement Public",
+    "ville": "Maroc",
+    "category": "travaux",
+    "source": "pmmp",
+    "estimation_mad": null,
+    "deadline_date": "2027-01-22",
+    "created_at": "2027-01-02T15:13:52.207891Z"
+  },
+  {
+    "id": "auto-104-99266",
     "reference": "MARCHE-P1V-1078150",
     "objet": "إعلان عن مزايدة عمومية لأجل الإستغلال المؤقت لمرافق السوق الأسبوعي واليومي لجماعة بني هلال.",
     "maitre_ouvrage": "Établissement Public",
@@ -237,10 +273,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-22",
-    "created_at": "2027-01-02T05:40:53.323435Z"
+    "created_at": "2027-01-02T15:13:52.207955Z"
   },
   {
-    "id": "auto-103-38650",
+    "id": "auto-107-88152",
     "reference": "PRESTATION-D-INFOGERANCE-DE-LA-PLAT",
     "objet": "Prestation d’infogérance de la plateforme principale du système d’information de l’Agence Nationale du Soutien Social",
     "maitre_ouvrage": "Établissement Public",
@@ -249,10 +285,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-22",
-    "created_at": "2027-01-02T05:40:53.323470Z"
+    "created_at": "2027-01-02T15:13:52.208025Z"
   },
   {
-    "id": "auto-106-5938",
+    "id": "auto-110-43746",
     "reference": "EXPLOITATION-DES-STATIONS-DE-REPRIS",
     "objet": "Exploitation des stations de reprises et Réservoirs d'Eau Potable relevant de la direction Provinciale Youssoufia.",
     "maitre_ouvrage": "Établissement Public",
@@ -261,10 +297,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-22",
-    "created_at": "2027-01-02T05:40:53.323502Z"
+    "created_at": "2027-01-02T15:13:52.208096Z"
   },
   {
-    "id": "auto-109-16575",
+    "id": "auto-113-64403",
     "reference": "RECHERCHE-ET-DETECTION-DES-FUITES-S",
     "objet": "Recherche et détection des fuites sur le réseau de distribution d'AEP pour la province de Rehamna.",
     "maitre_ouvrage": "Établissement Public",
@@ -273,10 +309,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-22",
-    "created_at": "2027-01-02T05:40:53.323552Z"
+    "created_at": "2027-01-02T15:13:52.208163Z"
   },
   {
-    "id": "auto-112-23599",
+    "id": "auto-116-63381",
     "reference": "ACCOMPAGNEMENT-ET-MISE-EN-PLACE-D-U",
     "objet": "Accompagnement et mise en place d'un Système de Management de la Qualité (SMQ) pour le compte de la SOREC- en deux (02) lots séparés.",
     "maitre_ouvrage": "Établissement Public",
@@ -285,22 +321,22 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-22",
-    "created_at": "2027-01-02T05:40:53.323590Z"
+    "created_at": "2027-01-02T15:13:52.208239Z"
   },
   {
-    "id": "auto-115-80411",
-    "reference": "LA-PARTICIPATION-DE-L-AMDIE-A-DES-S",
-    "objet": "La participation de l’AMDIE à des salons à l’international.",
+    "id": "auto-120-2225",
+    "reference": "GARDIENNAGE-DES-OUVRAGES-DU-PROJET-",
+    "objet": "Gardiennage des ouvrages du projet d’interconnexion SEBOU et BOUREGREG.",
     "maitre_ouvrage": "Établissement Public",
     "ville": "Maroc",
     "category": "travaux",
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-22",
-    "created_at": "2027-01-02T05:40:53.323616Z"
+    "created_at": "2027-01-02T15:13:52.208297Z"
   },
   {
-    "id": "auto-119-4676",
+    "id": "auto-123-38597",
     "reference": "GESTION-ET-SURVEILLANCE-DES-STATION",
     "objet": "Gestion et surveillance des stations et réservoirs relevant de la direction exploitation eau potable - province errachidia- SRM-dt (2 lots) : lot 1 : unités de services : lkheng, aoufous, jorf, plain tafilalet, rissani, merzouga et sidi ali lot 2 : unités de services : errachidia, boudnib, goulmima, tadigouste, amellagou, tinjdad et melaab",
     "maitre_ouvrage": "Établissement Public",
@@ -309,10 +345,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-22",
-    "created_at": "2027-01-02T05:40:53.323678Z"
+    "created_at": "2027-01-02T15:13:52.208435Z"
   },
   {
-    "id": "auto-122-89691",
+    "id": "auto-126-3939",
     "reference": "PRESTATION-DE-GARDIENNAGE-ET-DE-SUR",
     "objet": "Prestation de gardiennage et de surveillance des locaux administratifs et techniques relevant de la SRM-MS (2 Lots)",
     "maitre_ouvrage": "Établissement Public",
@@ -321,10 +357,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-22",
-    "created_at": "2027-01-02T05:40:53.323703Z"
+    "created_at": "2027-01-02T15:13:52.208480Z"
   },
   {
-    "id": "auto-125-30631",
+    "id": "auto-129-67206",
     "reference": "PRESTATIONS-DE-GARDIENNAGE-DES-PISC",
     "objet": "Prestations de gardiennage des piscines couvertes relevant du segma « service de contrôle des établissements et des salles sportives ».",
     "maitre_ouvrage": "Établissement Public",
@@ -333,10 +369,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-22",
-    "created_at": "2027-01-02T05:40:53.323740Z"
+    "created_at": "2027-01-02T15:13:52.208556Z"
   },
   {
-    "id": "auto-128-96512",
+    "id": "auto-132-85683",
     "reference": "LA-REALISATION-DES-ANALYSES-DES-EAU",
     "objet": "La Réalisation des analyses des eaux de baignade et du sable des plages des provinces et préfectures situées entre Berkane et M'diq-Fnideq et entre Mohammedia et Oued Eddahab au profit du Laboratoire National des Études et de Surveillance de la Pollution relevant du Département du Développement Durable (en lot unique).",
     "maitre_ouvrage": "Établissement Public",
@@ -345,10 +381,10 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-22",
-    "created_at": "2027-01-02T05:40:53.323799Z"
+    "created_at": "2027-01-02T15:13:52.208703Z"
   },
   {
-    "id": "auto-131-9961",
+    "id": "auto-135-25038",
     "reference": "PRESTATION-DE-GARDIENNAGE-DE-LA-STA",
     "objet": "Prestation de Gardiennage de la Station solaire de la société Marrakech Mobility à Marrakech",
     "maitre_ouvrage": "Établissement Public",
@@ -357,18 +393,6 @@
     "source": "pmmp",
     "estimation_mad": null,
     "deadline_date": "2027-01-22",
-    "created_at": "2027-01-02T05:40:53.323820Z"
-  },
-  {
-    "id": "auto-134-36298",
-    "reference": "LA-PRESTATION-DE-SERVICE-DE-SURVEIL",
-    "objet": "La Prestation de service de surveillance et gardiennage au profit de la polyclinique CNSS EL JADIDA en lot unique, en vue de conclure un marché reconductible",
-    "maitre_ouvrage": "Établissement Public",
-    "ville": "El Jadida",
-    "category": "travaux",
-    "source": "pmmp",
-    "estimation_mad": null,
-    "deadline_date": "2027-01-22",
-    "created_at": "2027-01-02T05:40:53.323856Z"
+    "created_at": "2027-01-02T15:13:52.208749Z"
   }
 ]
